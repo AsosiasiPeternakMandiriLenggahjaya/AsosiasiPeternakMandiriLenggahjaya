@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Asosiasi Peternak Mandiri Lenggahjaya</title>
+<meta name="description" content="Profil, anggota, kegiatan, portofolio, dan program kerja Asosiasi Peternak Mandiri Lenggahjaya.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐄</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --hijau:#1d4a2c; --hijau2:#2f6b42; --jerami:#e4b33d; --tanah:#33261b;
+  --rumput:#f1f5ea; --putih:#fcfdf9; --garis:#d5dec8; --teks:#26301f; --redup:#5c6853;
+  --fd:"Bricolage Grotesque","Trebuchet MS",sans-serif; --fb:"Source Sans 3","Segoe UI",sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{font-family:var(--fb);color:var(--teks);background:var(--putih);line-height:1.65;font-size:1.05rem}
+img{max-width:100%;display:block}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--jerami);outline-offset:2px}
+h1,h2,h3{font-family:var(--fd);line-height:1.15;color:var(--hijau)}
+.wrap{width:min(1080px,92%);margin-inline:auto}
+section{padding:72px 0}
+section:nth-of-type(even){background:var(--rumput)}
+h2{font-size:clamp(1.8rem,4vw,2.5rem);margin-bottom:12px;font-weight:800}
+.lead{color:var(--redup);max-width:60ch;margin-bottom:32px}
+
+/* navigasi */
+header{position:sticky;top:0;z-index:10;background:var(--hijau);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:56px;flex-wrap:wrap}
+.brand{font-family:var(--fd);font-weight:800;text-decoration:none;display:flex;align-items:center;gap:10px}
+.brand img{height:32px;width:32px;object-fit:contain;border-radius:50%}
+nav ul{list-style:none;padding:0;display:flex;gap:4px;flex-wrap:wrap}
+nav a{display:block;padding:6px 10px;text-decoration:none;border-radius:6px;font-size:.95rem}
+nav a:hover{background:var(--hijau2)}
+
+/* hero */
+.hero{background:var(--hijau);color:#fff;padding:0;position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;padding:64px 0}
+.hero h1{color:#fff;font-size:clamp(2.2rem,6vw,4.2rem);font-weight:800;letter-spacing:-.02em}
+.hero p{margin:18px 0 28px;font-size:1.2rem;max-width:34ch;color:#dfe9d6}
+.tombol{display:inline-block;background:var(--jerami);color:var(--tanah);font-weight:600;text-decoration:none;padding:12px 22px;border-radius:8px}
+.tombol:hover{filter:brightness(1.08)}
+.hero-foto{aspect-ratio:4/3;border-radius:8px;background:var(--hijau2);overflow:hidden;display:grid;place-items:center;font-size:6rem}
+.hero-foto img{width:100%;height:100%;object-fit:cover}
+.hero::after{content:"";position:absolute;left:0;right:0;bottom:0;height:8px;background:repeating-linear-gradient(90deg,var(--jerami) 0 24px,transparent 24px 36px)}
+
+/* profil */
+.dua{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.visi{font-family:var(--fd);font-size:1.5rem;color:var(--hijau);line-height:1.35;border-left:6px solid var(--jerami);padding-left:18px;margin:8px 0 24px}
+.misi{padding-left:1.2em}.misi li{margin-bottom:8px}
+.angka{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:14px;margin-top:28px}
+.angka div{border:2px solid var(--hijau);border-radius:6px;padding:14px;background:#fff}
+.angka b{display:block;font-family:var(--fd);font-size:1.9rem;color:var(--hijau)}
+.angka span{color:var(--redup);font-size:.95rem}
+h3.sub{font-size:1.3rem;margin:36px 0 14px}
+
+/* kartu orang */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:18px}
+.orang{background:#fff;border:1px solid var(--garis);border-radius:6px;padding:16px;display:flex;gap:14px;align-items:center}
+.avatar{flex:none;width:56px;height:56px;border-radius:50%;background:var(--hijau);color:#fff;display:grid;place-items:center;font-family:var(--fd);font-weight:800;font-size:1.2rem;overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.orang b{display:block;line-height:1.25}
+.orang small{color:var(--redup)}
+.pengurus .orang{border-color:var(--hijau);border-width:2px}
+.pengurus .avatar{background:var(--jerami);color:var(--tanah)}
+
+/* kegiatan: linimasa */
+.linimasa{list-style:none;padding:0;border-left:3px solid var(--hijau2);margin-left:6px}
+.linimasa li{position:relative;padding:0 0 32px 28px}
+.linimasa li::before{content:"";position:absolute;left:-10px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--jerami);border:3px solid var(--hijau)}
+.linimasa time{color:var(--redup);font-size:.95rem}
+.linimasa h3{font-size:1.25rem;margin:2px 0 6px}
+.linimasa img{margin-top:12px;border-radius:6px;max-height:260px;width:auto}
+
+/* kartu portofolio */
+.kartu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px}
+.kartu{background:#fff;border:1px solid var(--garis);border-radius:6px;overflow:hidden}
+.kartu .gambar{aspect-ratio:16/10;background:var(--hijau2);display:grid;place-items:center;font-size:3rem;color:#fff}
+.kartu .gambar img{width:100%;height:100%;object-fit:cover}
+.kartu .isi{padding:16px 18px 20px}
+.kartu h3{font-size:1.2rem;margin-bottom:6px}
+.tahun{display:inline-block;background:var(--jerami);color:var(--tanah);font-weight:600;font-size:.85rem;padding:1px 10px;border-radius:99px;margin-bottom:8px}
+
+/* program */
+.program{display:grid;gap:14px}
+.prog{background:#fff;border:1px solid var(--garis);border-left:6px solid var(--hijau2);border-radius:6px;padding:16px 20px;display:grid;grid-template-columns:1fr auto;gap:4px 16px}
+.prog h3{font-size:1.15rem}
+.prog p{grid-column:1/2}
+.prog .waktu{color:var(--redup);font-size:.95rem}
+.status{align-self:start;font-weight:600;font-size:.85rem;padding:3px 12px;border-radius:99px;background:var(--rumput);border:1px solid var(--hijau2);color:var(--hijau)}
+.status.berjalan{background:var(--jerami);border-color:var(--jerami);color:var(--tanah)}
+.status.selesai{background:var(--hijau);border-color:var(--hijau);color:#fff}
+.prog.berjalan{border-left-color:var(--jerami)}.prog.selesai{border-left-color:var(--hijau)}
+
+/* kontak & footer */
+.kontak a.tombol{margin:6px 8px 0 0}
+.kontak p{margin-bottom:8px}
+footer{background:var(--tanah);color:#d9d3c9;padding:28px 0;text-align:center;font-size:.95rem}
+
+.kosong{color:var(--redup);font-style:italic}
+@media(max-width:760px){
+  .hero .wrap,.dua{grid-template-columns:1fr}
+  section{padding:52px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#atas" id="brand"></a>
+    <nav aria-label="Menu utama">
+      <ul>
+        <li><a href="#profil">Profil</a></li>
+        <li><a href="#anggota">Anggota</a></li>
+        <li><a href="#kegiatan">Kegiatan</a></li>
+        <li><a href="#portofolio">Portofolio</a></li>
+        <li><a href="#program">Program Kerja</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="atas">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <h1 id="judul"></h1>
+        <p id="tagline"></p>
+        <a class="tombol" href="#profil">Kenali kami</a>
+      </div>
+      <div class="hero-foto" id="heroFoto" role="img" aria-label="Foto kegiatan peternakan"></div>
+    </div>
+  </div>
+
+  <section id="profil">
+    <div class="wrap">
+      <h2>Profil</h2>
+      <div class="dua">
+        <div>
+          <h3 class="sub" style="margin-top:0">Sejarah</h3>
+          <p id="sejarah"></p>
+          <div class="angka" id="angka"></div>
+        </div>
+        <div>
+          <h3 class="sub" style="margin-top:0">Visi</h3>
+          <p class="visi" id="visi"></p>
+          <h3 class="sub">Misi</h3>
+          <ul class="misi" id="misi"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="anggota">
+    <div class="wrap">
+      <h2>Anggota</h2>
+      <p class="lead" id="leadAnggota"></p>
+      <h3 class="sub" style="margin-top:0">Pengurus</h3>
+      <div class="grid pengurus" id="pengurus"></div>
+      <h3 class="sub">Daftar anggota</h3>
+      <div class="grid" id="anggotaList"></div>
+    </div>
+  </section>
+
+  <section id="kegiatan">
+    <div class="wrap">
+      <h2>Kegiatan</h2>
+      <p class="lead">Yang sudah kami kerjakan bersama, dari yang terbaru.</p>
+      <ol class="linimasa" id="kegiatanList"></ol>
+    </div>
+  </section>
+
+  <section id="portofolio">
+    <div class="wrap">
+      <h2>Portofolio</h2>
+      <p class="lead">Hasil kerja dan capaian asosiasi.</p>
+      <div class="kartu-grid" id="portoList"></div>
+    </div>
+  </section>
+
+  <section id="program">
+    <div class="wrap">
+      <h2>Program Kerja</h2>
+      <p class="lead">Rencana dan program yang sedang kami jalankan.</p>
+      <div class="program" id="programList"></div>
+    </div>
+  </section>
+
+  <section id="kontak" class="kontak">
+    <div class="wrap">
+      <h2>Kontak</h2>
+      <p id="alamat"></p>
+      <div id="tautan"></div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap" id="footer"></div></footer>
+
+<script src="data.js"></script>
+<script>
+(function(){
+  var $=function(id){return document.getElementById(id)};
+  var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
+  var inisial=function(n){return esc(String(n).replace(/^(Bapak|Ibu|Bpk|Pak|Bu|H\.|Hj\.)\s+/i,"").trim().split(/\s+/).slice(0,2).map(function(w){return w[0]}).join("").toUpperCase())};
+  var foto=function(src,alt){return src?'<img src="'+esc(src)+'" alt="'+esc(alt)+'" loading="lazy">':""};
+  var bulan=["Januari","Februari","Maret","April","Mei","Juni","Juli","Agustus","September","Oktober","November","Desember"];
+  var tgl=function(s){var d=new Date(s+"T00:00:00");return isNaN(d)?esc(s):d.getDate()+" "+bulan[d.getMonth()]+" "+d.getFullYear()};
+  var daftar=function(a,fn,pesan){return a&&a.length?a.map(fn).join(""):'<p class="kosong">'+pesan+'</p>'};
+
+  document.title=SITE.nama;
+  $("brand").innerHTML=(SITE.logo?'<img src="'+esc(SITE.logo)+'" alt="">':"")+esc(SITE.singkatan||SITE.nama);
+  $("judul").textContent=SITE.nama;
+  $("tagline").textContent=SITE.tagline;
+  $("heroFoto").innerHTML=SITE.fotoUtama?foto(SITE.fotoUtama,SITE.nama):"🐄";
+
+  var P=SITE.profil;
+  $("sejarah").textContent=P.sejarah;
+  $("visi").textContent=P.visi;
+  $("misi").innerHTML=P.misi.map(function(m){return "<li>"+esc(m)+"</li>"}).join("");
+  var angka=[{label:"Anggota",nilai:SITE.anggota.length}].concat(P.angka||[]);
+  $("angka").innerHTML=angka.map(function(a){return "<div><b>"+esc(a.nilai)+"</b><span>"+esc(a.label)+"</span></div>"}).join("");
+
+  var orang=function(sub){return function(o){
+    return '<div class="orang"><div class="avatar">'+(o.foto?foto(o.foto,o.nama):inisial(o.nama))+'</div><div><b>'+esc(o.nama)+'</b><small>'+esc(o[sub])+'</small></div></div>'}};
+  $("leadAnggota").textContent=SITE.anggota.length+" peternak tergabung dalam "+SITE.nama+".";
+  $("pengurus").innerHTML=daftar(SITE.pengurus,orang("jabatan"),"Pengurus belum diisi.");
+  $("anggotaList").innerHTML=daftar(SITE.anggota,orang("ternak"),"Daftar anggota belum diisi.");
+
+  var keg=(SITE.kegiatan||[]).slice().sort(function(a,b){return String(b.tanggal).localeCompare(String(a.tanggal))});
+  $("kegiatanList").innerHTML=daftar(keg,function(k){
+    return '<li><time datetime="'+esc(k.tanggal)+'">'+tgl(k.tanggal)+'</time><h3>'+esc(k.judul)+'</h3><p>'+esc(k.deskripsi)+'</p>'+foto(k.foto,k.judul)+'</li>'},"Belum ada kegiatan.");
+
+  $("portoList").innerHTML=daftar(SITE.portofolio,function(p){
+    return '<article class="kartu"><div class="gambar">'+(p.foto?foto(p.foto,p.judul):"🌾")+'</div><div class="isi">'+(p.tahun?'<span class="tahun">'+esc(p.tahun)+'</span>':"")+'<h3>'+esc(p.judul)+'</h3><p>'+esc(p.deskripsi)+'</p></div></article>'},"Portofolio belum diisi.");
+
+  $("programList").innerHTML=daftar(SITE.programKerja,function(g){
+    var s=String(g.status||"").toLowerCase().replace(/[^a-z]/g,"");
+    var cls=s==="berjalan"||s==="selesai"?s:"";
+    return '<article class="prog '+cls+'"><h3>'+esc(g.judul)+'</h3><span class="status '+cls+'">'+esc(g.status)+'</span><p>'+esc(g.deskripsi)+'</p><span class="waktu">'+esc(g.waktu)+'</span></article>'},"Program kerja belum diisi.");
+
+  var K=SITE.kontak,t="";
+  $("alamat").textContent=K.alamat||"";
+  if(K.whatsapp)t+='<a class="tombol" href="https://wa.me/'+esc(K.whatsapp)+'" target="_blank" rel="noopener">Chat WhatsApp</a>';
+  if(K.email)t+='<a class="tombol" href="mailto:'+esc(K.email)+'">Kirim email</a>';
+  if(K.instagram)t+='<a class="tombol" href="https://instagram.com/'+esc(K.instagram)+'" target="_blank" rel="noopener">Instagram</a>';
+  if(K.facebook)t+='<a class="tombol" href="'+esc(K.facebook)+'" target="_blank" rel="noopener">Facebook</a>';
+  $("tautan").innerHTML=t;
+  $("footer").textContent="© "+new Date().getFullYear()+" "+SITE.nama+". "+(SITE.lokasi||"");
+})();
+</script>
+</body>
+</html>
