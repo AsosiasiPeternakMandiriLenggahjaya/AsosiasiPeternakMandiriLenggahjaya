@@ -212,9 +212,9 @@ footer{background:var(--tanah);color:#d9d3c9;padding:28px 0;text-align:center;fo
 <footer><div class="wrap" id="footer"></div></footer>
 <dialog class="lb" id="lb" aria-label="Foto kegiatan"><img alt=""><button type="button" class="tombol">Tutup</button></dialog>
 
-<script src="data.js"></script>
 <script>
 (function(){
+function main(){
   var $=function(id){return document.getElementById(id)};
   var esc=function(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})};
   var inisial=function(n){return esc(String(n).replace(/^(Bapak|Ibu|Bpk|Pak|Bu|H\.|Hj\.)\s+/i,"").trim().split(/\s+/).slice(0,2).map(function(w){return w[0]}).join("").toUpperCase())};
@@ -268,6 +268,13 @@ footer{background:var(--tanah);color:#d9d3c9;padding:28px 0;text-align:center;fo
     if(a&&lb.showModal){e.preventDefault();var im=lb.querySelector("img");im.src=a.href;im.alt=a.querySelector("img").alt;lb.showModal()}});
   lb.addEventListener("click",function(){lb.close()});
   $("footer").textContent="© "+new Date().getFullYear()+" "+SITE.nama+". "+(SITE.lokasi||"");
+}
+/* Muat data.js dengan penanda waktu agar browser selalu mengambil versi terbaru */
+var s=document.createElement("script");
+s.src="data.js?v="+Date.now();
+s.onload=main;
+s.onerror=function(){var j=document.getElementById("judul");if(j)j.textContent="Isi situs gagal dimuat. Muat ulang halaman."};
+document.head.appendChild(s);
 })();
 </script>
 </body>
