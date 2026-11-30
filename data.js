@@ -17,12 +17,16 @@ const SITE = {
     ],
     "angka": [
       {
-        "label": "Tahun berdiri",
-        "nilai": "2020"
+        "label": "2026",
+        "nilai": "2026"
       },
       {
         "label": "Populasi ternak",
-        "nilai": "350+"
+        "nilai": "1000+"
+      },
+      {
+        "label": "",
+        "nilai": ""
       }
     ]
   },
