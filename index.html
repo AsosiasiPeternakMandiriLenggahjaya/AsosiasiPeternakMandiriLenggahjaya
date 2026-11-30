@@ -74,7 +74,14 @@ h3.sub{font-size:1.3rem;margin:36px 0 14px}
 .linimasa li::before{content:"";position:absolute;left:-10px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--jerami);border:3px solid var(--hijau)}
 .linimasa time{color:var(--redup);font-size:.95rem}
 .linimasa h3{font-size:1.25rem;margin:2px 0 6px}
-.linimasa img{margin-top:12px;border-radius:6px;max-height:260px;width:auto}
+.galeri{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin-top:12px;max-width:640px}
+.galeri a{display:block;aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:var(--garis)}
+.galeri img{width:100%;height:100%;object-fit:cover;transition:transform .2s}
+.galeri a:hover img{transform:scale(1.05)}
+dialog.lb{border:0;background:transparent;max-width:96vw;max-height:96vh;padding:0;overflow:visible}
+dialog.lb::backdrop{background:rgba(20,28,16,.9)}
+dialog.lb img{max-width:96vw;max-height:84vh;border-radius:6px;display:block;margin:0 auto}
+dialog.lb .tombol{display:block;margin:12px auto 0;border:0;font:inherit;font-weight:600;cursor:pointer}
 
 /* kartu portofolio */
 .kartu-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:22px}
@@ -203,6 +210,7 @@ footer{background:var(--tanah);color:#d9d3c9;padding:28px 0;text-align:center;fo
 </main>
 
 <footer><div class="wrap" id="footer"></div></footer>
+<dialog class="lb" id="lb" aria-label="Foto kegiatan"><img alt=""><button type="button" class="tombol">Tutup</button></dialog>
 
 <script src="data.js"></script>
 <script>
@@ -234,9 +242,11 @@ footer{background:var(--tanah);color:#d9d3c9;padding:28px 0;text-align:center;fo
   $("pengurus").innerHTML=daftar(SITE.pengurus,orang("jabatan"),"Pengurus belum diisi.");
   $("anggotaList").innerHTML=daftar(SITE.anggota,orang("ternak"),"Daftar anggota belum diisi.");
 
+  var gal=function(k){var a=(k.galeri||[]).slice();if(k.foto&&a.indexOf(k.foto)<0)a.unshift(k.foto);
+    return a.length?'<div class="galeri">'+a.map(function(s,i){return '<a href="'+esc(s)+'" data-lb><img src="'+esc(s)+'" alt="Foto '+(i+1)+' kegiatan '+esc(k.judul)+'" loading="lazy"></a>'}).join("")+'</div>':""};
   var keg=(SITE.kegiatan||[]).slice().sort(function(a,b){return String(b.tanggal).localeCompare(String(a.tanggal))});
   $("kegiatanList").innerHTML=daftar(keg,function(k){
-    return '<li><time datetime="'+esc(k.tanggal)+'">'+tgl(k.tanggal)+'</time><h3>'+esc(k.judul)+'</h3><p>'+esc(k.deskripsi)+'</p>'+foto(k.foto,k.judul)+'</li>'},"Belum ada kegiatan.");
+    return '<li><time datetime="'+esc(k.tanggal)+'">'+tgl(k.tanggal)+'</time><h3>'+esc(k.judul)+'</h3><p>'+esc(k.deskripsi)+'</p>'+gal(k)+'</li>'},"Belum ada kegiatan.");
 
   $("portoList").innerHTML=daftar(SITE.portofolio,function(p){
     return '<article class="kartu"><div class="gambar">'+(p.foto?foto(p.foto,p.judul):"🌾")+'</div><div class="isi">'+(p.tahun?'<span class="tahun">'+esc(p.tahun)+'</span>':"")+'<h3>'+esc(p.judul)+'</h3><p>'+esc(p.deskripsi)+'</p></div></article>'},"Portofolio belum diisi.");
@@ -253,6 +263,10 @@ footer{background:var(--tanah);color:#d9d3c9;padding:28px 0;text-align:center;fo
   if(K.instagram)t+='<a class="tombol" href="https://instagram.com/'+esc(K.instagram)+'" target="_blank" rel="noopener">Instagram</a>';
   if(K.facebook)t+='<a class="tombol" href="'+esc(K.facebook)+'" target="_blank" rel="noopener">Facebook</a>';
   $("tautan").innerHTML=t;
+  var lb=$("lb");
+  document.addEventListener("click",function(e){var a=e.target.closest("a[data-lb]");
+    if(a&&lb.showModal){e.preventDefault();var im=lb.querySelector("img");im.src=a.href;im.alt=a.querySelector("img").alt;lb.showModal()}});
+  lb.addEventListener("click",function(){lb.close()});
   $("footer").textContent="© "+new Date().getFullYear()+" "+SITE.nama+". "+(SITE.lokasi||"");
 })();
 </script>
