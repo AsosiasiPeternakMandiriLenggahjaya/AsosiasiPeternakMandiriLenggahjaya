@@ -134,16 +134,16 @@ const SITE = {
       "galeri": []
     },
     {
-      "tanggal": "2026-10-05",
-      "judul": "Vaksinasi dan Pemeriksaan Kesehatan Ternak",
-      "deskripsi": "Bersama petugas kesehatan hewan, seluruh ternak anggota diperiksa dan divaksin.",
+      "tanggal": "2026-10-17",
+      "judul": "Musyawarah pertama ",
+      "deskripsi": "Menyampaikan visi dan misi Asosiasi Peternak Mandiri Lenggahjaya",
       "foto": "",
       "galeri": []
     },
     {
-      "tanggal": "2026-08-17",
-      "judul": "Pertemuan Rutin Anggota",
-      "deskripsi": "Evaluasi kegiatan semester berjalan dan penyusunan rencana berikutnya.",
+      "tanggal": "2026-11-27",
+      "judul": "Musyawarah Pembentukan Pengurus",
+      "deskripsi": "musyawarah pembentukan organisasi dan memilih pengurus periode 2026-2029",
       "foto": "",
       "galeri": []
     }
