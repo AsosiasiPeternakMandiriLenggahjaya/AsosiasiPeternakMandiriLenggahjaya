@@ -46,3 +46,39 @@ Hampir selalu penyebabnya koma atau tanda kutip yang hilang di `data.js`. Periks
 ## Domain sendiri (opsional)
 
 Di **Settings → Pages → Custom domain**, isi domain Anda (misalnya `apmlenggahjaya.or.id`), lalu atur DNS di penyedia domain sesuai petunjuk GitHub.
+
+---
+
+# Dashboard admin (`admin.html`)
+
+Dengan `admin.html`, semua isi website bisa diubah lewat formulir, tanpa membuka `data.js`. Halaman ini menyimpan perubahan langsung ke repository GitHub Anda, jadi situs ikut berubah dalam 1–2 menit.
+
+## Pemasangan
+
+Unggah `admin.html` ke repository, di tempat yang sama dengan `index.html`. Alamatnya: `https://NAMA-AKUN.github.io/NAMA-REPO/admin.html`
+
+## Membuat token (sekali saja)
+
+Token adalah "kunci" agar dashboard boleh mengubah repository Anda.
+
+1. Di github.com: klik foto profil → **Settings** → **Developer settings** → **Personal access tokens** → **Fine-grained tokens** → **Generate new token**.
+2. Isi nama (misalnya `admin-situs`) dan masa berlaku.
+3. **Repository access**: pilih **Only select repositories**, lalu pilih repository website ini.
+4. **Repository permissions** → **Contents** → **Read and write**.
+5. Klik **Generate token**, lalu salin. Token hanya tampil sekali.
+
+## Cara memakai
+
+1. Buka `admin.html`. Nama akun dan repository terisi otomatis. Tempel token, klik **Masuk**.
+2. Pilih tab (Umum, Profil, Pengurus, Anggota, Kegiatan, Portofolio, Program Kerja, Kontak) lalu ubah isinya.
+3. Tombol **+ Tambah** menambah item baru. Tombol ↑ ↓ mengubah urutan, ✕ menghapus.
+4. Foto: klik **Pilih foto**. Foto otomatis dikecilkan dan diunggah ke folder `foto/`.
+5. Klik **Simpan perubahan**. Tunggu 1–2 menit, lalu muat ulang situs.
+
+## Keamanan
+
+- Siapa pun bisa membuka halaman `admin.html`, tetapi tanpa token tidak bisa mengubah apa pun.
+- Jangan membagikan token. Jika bocor atau hilang, hapus di GitHub (Settings → Developer settings → token → Delete) dan buat yang baru.
+- Jangan centang "Ingat di perangkat ini" di komputer umum.
+- Untuk pengurus lain yang ikut mengelola: tambahkan sebagai Collaborator di repository (Settings → Collaborators), lalu masing-masing membuat token sendiri.
+- Saat pertama kali menyimpan dari dashboard, komentar panduan di bagian atas `data.js` akan hilang. Isi situs tidak terpengaruh.
