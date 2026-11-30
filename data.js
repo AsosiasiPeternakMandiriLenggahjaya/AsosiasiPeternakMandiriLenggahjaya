@@ -37,19 +37,19 @@ const SITE = {
       "foto": "foto/1796012972262-img-20261129-wa0040.jpg"
     },
     {
+      "nama": "Ropih Ayani",
+      "jabatan": "Wakil Ketua ",
+      "foto": "foto/1796015618220-img-20261129-wa0037.jpg"
+    },
+    {
       "nama": "Didit Apriandi ",
-      "jabatan": "Sekretaris",
-      "foto": "foto/1796013001778-img-20261129-180711.jpg"
+      "jabatan": "Sekretaris ",
+      "foto": "foto/1796015676882-img-20261129-180711.jpg"
     },
     {
       "nama": "Anton Hartono ",
-      "jabatan": "Bendahara",
-      "foto": "foto/1796013044206-img-20261129-wa0000.jpg"
-    },
-    {
-      "nama": "Ropih Ayani",
-      "jabatan": "Wakil Ketua",
-      "foto": "foto/1796013077713-img-20261129-wa0037.jpg"
+      "jabatan": "Bendahara ",
+      "foto": "foto/1796015842059-img-20261129-wa0000.jpg"
     }
   ],
   "anggota": [
