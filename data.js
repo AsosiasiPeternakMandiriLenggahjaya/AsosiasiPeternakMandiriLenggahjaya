@@ -4,8 +4,8 @@ const SITE = {
   "singkatan": "APM Lenggahjaya",
   "tagline": "Peternak yang kuat dimulai dari kelompok yang saling menopang.",
   "lokasi": "Desa Lenggahjaya",
-  "logo": "foto/1796019811297-desain-tanpa-judul-23.png",
-  "fotoUtama": "foto/1796019822007-desain-tanpa-judul-23.png",
+  "logo": "foto/1796020392039-desain-tanpa-judul-23-removebg.png",
+  "fotoUtama": "foto/1796020397771-desain-tanpa-judul-23-removebg.png",
   "profil": {
     "sejarah": "Asosiasi Peternak Mandiri Lenggahjaya berdiri atas kebersamaan para peternak desa untuk saling berbagi pengetahuan, pakan, dan akses pasar. (Ganti dengan sejarah asli, termasuk tahun berdiri dan pendirinya.)",
     "visi": "Menjadi wadah peternak yang mandiri, sejahtera, dan berdaya saing.",
