@@ -72,7 +72,7 @@ Token adalah "kunci" agar dashboard boleh mengubah repository Anda.
 1. Buka `admin.html`. Nama akun dan repository terisi otomatis. Tempel token, klik **Masuk**.
 2. Pilih tab (Umum, Profil, Pengurus, Anggota, Kegiatan, Portofolio, Program Kerja, Kontak) lalu ubah isinya.
 3. Tombol **+ Tambah** menambah item baru. Tombol ↑ ↓ mengubah urutan, ✕ menghapus.
-4. Foto: klik **Pilih foto**. Foto otomatis dikecilkan dan diunggah ke folder `foto/`.
+4. Foto: klik **Pilih foto**. Foto otomatis dikecilkan dan diunggah ke folder `foto/`. Di tab **Kegiatan**, tiap kegiatan bisa punya beberapa foto: klik **+ Tambah foto** (boleh pilih banyak sekaligus), geser urutannya dengan ← →, hapus dengan ✕. Di situs, foto kegiatan tampil sebagai kotak kecil yang bisa diklik untuk memperbesar.
 5. Klik **Simpan perubahan**. Tunggu 1–2 menit, lalu muat ulang situs.
 
 ## Keamanan
