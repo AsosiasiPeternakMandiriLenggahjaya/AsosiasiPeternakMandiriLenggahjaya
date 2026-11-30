@@ -23,10 +23,6 @@ const SITE = {
       {
         "label": "Populasi ternak",
         "nilai": "1000+"
-      },
-      {
-        "label": "",
-        "nilai": ""
       }
     ]
   },
