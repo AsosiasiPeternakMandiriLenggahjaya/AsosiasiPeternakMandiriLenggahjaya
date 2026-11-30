@@ -32,19 +32,24 @@ const SITE = {
   },
   "pengurus": [
     {
-      "nama": "Nama Ketua",
+      "nama": "Heri",
       "jabatan": "Ketua",
-      "foto": ""
+      "foto": "foto/1796012972262-img-20261129-wa0040.jpg"
     },
     {
-      "nama": "Nama Sekretaris",
+      "nama": "Didit Apriandi ",
       "jabatan": "Sekretaris",
-      "foto": ""
+      "foto": "foto/1796013001778-img-20261129-180711.jpg"
     },
     {
-      "nama": "Nama Bendahara",
+      "nama": "Anton Hartono ",
       "jabatan": "Bendahara",
-      "foto": ""
+      "foto": "foto/1796013044206-img-20261129-wa0000.jpg"
+    },
+    {
+      "nama": "Ropih Ayani",
+      "jabatan": "Wakil Ketua",
+      "foto": "foto/1796013077713-img-20261129-wa0037.jpg"
     }
   ],
   "anggota": [
