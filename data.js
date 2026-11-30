@@ -90,18 +90,18 @@ const SITE = {
       "foto": ""
     },
     {
-      "nama": "",
-      "ternak": "",
+      "nama": "Asnan Kardiman",
+      "ternak": "Kambing & Bebek Petelur",
       "foto": ""
     },
     {
-      "nama": "",
-      "ternak": "",
+      "nama": "Nunu Permana",
+      "ternak": "Ayam Kampung KUB",
       "foto": ""
     },
     {
-      "nama": "",
-      "ternak": "",
+      "nama": "Yusuf Permana",
+      "ternak": "Ayam Kampung KUB",
       "foto": ""
     },
     {
