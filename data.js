@@ -7,8 +7,8 @@ const SITE = {
   "logo": "foto/1796020392039-desain-tanpa-judul-23-removebg.png",
   "fotoUtama": "foto/1796020397771-desain-tanpa-judul-23-removebg.png",
   "profil": {
-    "sejarah": "Asosiasi Peternak Mandiri Lenggahjaya berdiri atas kebersamaan para peternak desa untuk saling berbagi pengetahuan, pakan, dan akses pasar. (Ganti dengan sejarah asli, termasuk tahun berdiri dan pendirinya.)",
-    "visi": "Menjadi wadah peternak yang mandiri, sejahtera, dan berdaya saing.",
+    "sejarah": "Peternakan memiliki peluang untuk mendukung ketersediaan pangan serta menjadi sumber pendapatan masyarakat. Namun, peternak skala kecil sering menghadapi tantangan berupa fluktuasi harga pakan, keterbatasan modal kerja, akses bahan baku, pemasaran hasil produksi, dan keterbatasan informasi teknis.\nMelalui pembentukan Asosiasi Peternak  Mandiri, Lenggahjaya peternak diharapkan dapat mengembangkan kerja sama yang saling menguntungkan. Kegiatan kelompok tidak hanya berorientasi pada pengajuan bantuan, tetapi juga membangun aktivitas ekonomi yang dapat berjalan secara mandiri.\n",
+    "visi": "•\tMenjadi wadah koordinasi dan peningkatan kapasitas peternak.\n•\tMendorong pembelian kebutuhan produksi secara kolektif.\n•\tMengembangkan pemasaran hasil peternakan secara terorganisasi.\n•\tMeningkatkan akses informasi, pelatihan, dan pendampingan.\n•\tMendorong kemitraan dan pengembangan usaha kelompok secara bertahap.\n",
     "misi": [
       "Meningkatkan kualitas dan produktivitas ternak anggota.",
       "Memperkuat pengetahuan peternak melalui pelatihan dan pendampingan.",
@@ -50,33 +50,78 @@ const SITE = {
   ],
   "anggota": [
     {
-      "nama": "Bapak Contoh Satu",
-      "ternak": "Sapi potong",
+      "nama": "Heri",
+      "ternak": "Bebek Petelur,Ayam KUB & Kambing",
       "foto": ""
     },
     {
-      "nama": "Bapak Contoh Dua",
-      "ternak": "Kambing",
+      "nama": "Didit Apriandi",
+      "ternak": "Ayam Petelur & KUB",
       "foto": ""
     },
     {
-      "nama": "Ibu Contoh Tiga",
-      "ternak": "Ayam kampung",
+      "nama": "Ropih Ayani",
+      "ternak": "Ayam kampung KUB",
       "foto": ""
     },
     {
-      "nama": "Bapak Contoh Empat",
-      "ternak": "Domba",
+      "nama": "Anton Hartono",
+      "ternak": "Bebek Petelur",
       "foto": ""
     },
     {
-      "nama": "Bapak Contoh Lima",
-      "ternak": "Sapi perah",
+      "nama": "Egi Setiawan",
+      "ternak": "Bebek Petelur",
       "foto": ""
     },
     {
-      "nama": "Ibu Contoh Enam",
-      "ternak": "Bebek",
+      "nama": "Tatang ",
+      "ternak": "Ayam Kampung",
+      "foto": ""
+    },
+    {
+      "nama": "Sugeng Prayitno",
+      "ternak": "Ayam Kampung KUB",
+      "foto": ""
+    },
+    {
+      "nama": "M.Roya",
+      "ternak": "Ayam kampung & kambing",
+      "foto": ""
+    },
+    {
+      "nama": "",
+      "ternak": "",
+      "foto": ""
+    },
+    {
+      "nama": "",
+      "ternak": "",
+      "foto": ""
+    },
+    {
+      "nama": "",
+      "ternak": "",
+      "foto": ""
+    },
+    {
+      "nama": "",
+      "ternak": "",
+      "foto": ""
+    },
+    {
+      "nama": "",
+      "ternak": "",
+      "foto": ""
+    },
+    {
+      "nama": "",
+      "ternak": "",
+      "foto": ""
+    },
+    {
+      "nama": "",
+      "ternak": "",
       "foto": ""
     }
   ],
@@ -85,19 +130,22 @@ const SITE = {
       "tanggal": "2026-11-15",
       "judul": "Pelatihan Pembuatan Pakan Fermentasi",
       "deskripsi": "Anggota belajar membuat pakan fermentasi dari limbah pertanian untuk menekan biaya pakan.",
-      "foto": ""
+      "foto": "",
+      "galeri": []
     },
     {
       "tanggal": "2026-10-05",
       "judul": "Vaksinasi dan Pemeriksaan Kesehatan Ternak",
       "deskripsi": "Bersama petugas kesehatan hewan, seluruh ternak anggota diperiksa dan divaksin.",
-      "foto": ""
+      "foto": "",
+      "galeri": []
     },
     {
       "tanggal": "2026-08-17",
       "judul": "Pertemuan Rutin Anggota",
       "deskripsi": "Evaluasi kegiatan semester berjalan dan penyusunan rencana berikutnya.",
-      "foto": ""
+      "foto": "",
+      "galeri": []
     }
   ],
   "portofolio": [
