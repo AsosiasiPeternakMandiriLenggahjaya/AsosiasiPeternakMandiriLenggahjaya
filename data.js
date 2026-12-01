@@ -147,16 +147,18 @@ const SITE = {
   ],
   "kegiatan": [
     {
-      "tanggal": "2026-11-15",
-      "judul": "Pelatihan Pembuatan Pakan Fermentasi",
-      "deskripsi": "Anggota belajar membuat pakan fermentasi dari limbah pertanian untuk menekan biaya pakan.",
-      "foto": "",
-      "galeri": []
-    },
-    {
       "tanggal": "2026-10-17",
       "judul": "Musyawarah pertama ",
       "deskripsi": "Menyampaikan visi dan misi Asosiasi Peternak Mandiri Lenggahjaya",
+      "foto": "",
+      "galeri": [
+        "foto/1796087819358-img-20261127-215047.jpg"
+      ]
+    },
+    {
+      "tanggal": "2026-11-15",
+      "judul": "Pelatihan Pembuatan Pakan Fermentasi",
+      "deskripsi": "Anggota belajar membuat pakan fermentasi dari limbah pertanian untuk menekan biaya pakan.",
       "foto": "",
       "galeri": []
     },
