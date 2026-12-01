@@ -67,62 +67,62 @@ const SITE = {
     {
       "nama": "Heri",
       "ternak": "Bebek Petelur,Ayam KUB & Kambing",
-      "foto": ""
+      "foto": "foto/1796113107700-img-20261129-wa0040.jpg"
     },
     {
       "nama": "Didit Apriandi",
       "ternak": "Ayam Petelur & KUB",
-      "foto": ""
+      "foto": "foto/1796113095851-img-20261129-wa0027.jpg"
     },
     {
       "nama": "Ropih Ayani",
       "ternak": "Ayam kampung KUB",
-      "foto": ""
+      "foto": "foto/1796113080591-img-20261129-wa0037.jpg"
     },
     {
       "nama": "Anton Hartono",
       "ternak": "Bebek Petelur",
-      "foto": ""
+      "foto": "foto/1796113067956-img-20261129-wa0000.jpg"
     },
     {
       "nama": "Egi Setiawan",
       "ternak": "Bebek Petelur",
-      "foto": ""
+      "foto": "foto/1796113033879-img-20261130-wa0006.jpg"
     },
     {
       "nama": "Tatang ",
       "ternak": "Ayam Kampung",
-      "foto": ""
+      "foto": "foto/1796113023714-img-20261129-wa0016.jpg"
     },
     {
       "nama": "Sugeng Prayitno",
       "ternak": "Ayam Kampung KUB",
-      "foto": ""
+      "foto": "foto/1796113008765-img-20261129-wa0004.jpg"
     },
     {
       "nama": "M.Roya",
       "ternak": "Ayam kampung & kambing",
-      "foto": ""
+      "foto": "foto/1796112997492-img-20261129-wa0007.jpg"
     },
     {
       "nama": "Asnan Kardiman",
       "ternak": "Kambing & Bebek Petelur",
-      "foto": ""
+      "foto": "foto/1796112982546-img-20261129-wa0003.jpg"
     },
     {
       "nama": "Nunu Permana",
       "ternak": "Ayam Kampung KUB",
-      "foto": ""
+      "foto": "foto/1796112962040-img-20261129-wa0010.jpg"
     },
     {
       "nama": "Yusuf Permana",
       "ternak": "Ayam Kampung KUB",
-      "foto": ""
+      "foto": "foto/1796112949200-img-20261129-wa0031.jpg"
     },
     {
-      "nama": "",
-      "ternak": "",
-      "foto": ""
+      "nama": "Imam Darmawan ",
+      "ternak": "Ayam Kampung KUB & Jangkrik ",
+      "foto": "foto/1796112936239-img-20261201-wa0009.jpg"
     },
     {
       "nama": "",
