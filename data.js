@@ -39,13 +39,33 @@ const SITE = {
     },
     {
       "nama": "Didit Apriandi ",
-      "jabatan": "Sekretaris ",
+      "jabatan": "Sekretaris  & SDM",
       "foto": "foto/1796015676882-img-20261129-180711.jpg"
     },
     {
       "nama": "Anton Hartono ",
       "jabatan": "Bendahara ",
       "foto": "foto/1796015842059-img-20261129-wa0000.jpg"
+    },
+    {
+      "nama": "Egi Setiawan",
+      "jabatan": "Kordinator Bidang  Humas & Unggas",
+      "foto": ""
+    },
+    {
+      "nama": "Tatang",
+      "jabatan": "Kordinator Bidang Sarana & Pengadaan Pakan",
+      "foto": ""
+    },
+    {
+      "nama": "M.Roya",
+      "jabatan": "Kordinator Bidang Ruminansia ( Sapi,Kambing, )",
+      "foto": ""
+    },
+    {
+      "nama": "Nunu P",
+      "jabatan": "",
+      "foto": ""
     }
   ],
   "anggota": [
@@ -170,6 +190,12 @@ const SITE = {
   ],
   "programKerja": [
     {
+      "judul": "Pembukuan Sederhana Anggota",
+      "deskripsi": "Pendampingan mencatat biaya dan hasil ternak.",
+      "waktu": "2026",
+      "status": "Berjalan"
+    },
+    {
       "judul": "Pelatihan Rutin Peternak",
       "deskripsi": "Pelatihan setiap triwulan tentang pakan, kesehatan, dan manajemen kandang.",
       "waktu": "Setiap triwulan 2027",
@@ -180,17 +206,11 @@ const SITE = {
       "deskripsi": "Pembelian pakan secara kolektif agar harga lebih murah bagi anggota.",
       "waktu": "2026",
       "status": "Berjalan"
-    },
-    {
-      "judul": "Pembukuan Sederhana Anggota",
-      "deskripsi": "Pendampingan mencatat biaya dan hasil ternak.",
-      "waktu": "2026",
-      "status": "Selesai"
     }
   ],
   "kontak": {
-    "alamat": "Desa Lenggahjaya (tulis alamat lengkap di sini)",
-    "whatsapp": "6281234567890",
+    "alamat": "Kp.Tapakserang Rt.007/003 Desa Lenggahjaya,kecamatan Cabangbungin,Bekasi 17720",
+    "whatsapp": "6285711801497",
     "email": "",
     "instagram": "",
     "facebook": ""
