@@ -8,7 +8,7 @@ const SITE = {
   "fotoUtama": "foto/1796020397771-desain-tanpa-judul-23-removebg.png",
   "profil": {
     "sejarah": "Peternakan memiliki peluang untuk mendukung ketersediaan pangan serta menjadi sumber pendapatan masyarakat. Namun, peternak skala kecil sering menghadapi tantangan berupa fluktuasi harga pakan, keterbatasan modal kerja, akses bahan baku, pemasaran hasil produksi, dan keterbatasan informasi teknis.\nMelalui pembentukan Asosiasi Peternak  Mandiri, Lenggahjaya peternak diharapkan dapat mengembangkan kerja sama yang saling menguntungkan. Kegiatan kelompok tidak hanya berorientasi pada pengajuan bantuan, tetapi juga membangun aktivitas ekonomi yang dapat berjalan secara mandiri.\n",
-    "visi": "•\tMenjadi wadah koordinasi dan peningkatan kapasitas peternak.\n•\tMendorong pembelian kebutuhan produksi secara kolektif.\n•\tMengembangkan pemasaran hasil peternakan secara terorganisasi.\n•\tMeningkatkan akses informasi, pelatihan, dan pendampingan.\n•\tMendorong kemitraan dan pengembangan usaha kelompok secara bertahap.\n",
+    "visi": "•\tMenjadi wadah koordinasi dan peningkatan kapasitas peternak.\n•\tMendorong pembelian kebutuhan produksi secara kolektif.\n•\tMengembangkan pemasaran hasil peternakan secara terorganisasi.\n•\tMeningkatkan akses informasi, pelatihan, dan pendampingan.\n•\tMendorong kemitraan dan pengembangan usaha kelompok secara bertahap.",
     "misi": [
       "Meningkatkan kualitas dan produktivitas ternak anggota.",
       "Memperkuat pengetahuan peternak melalui pelatihan dan pendampingan.",
