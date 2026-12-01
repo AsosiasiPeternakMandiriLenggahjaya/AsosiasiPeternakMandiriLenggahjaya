@@ -50,7 +50,7 @@ const SITE = {
     {
       "nama": "Egi Setiawan",
       "jabatan": "Kordinator Bidang  Humas & Unggas",
-      "foto": "foto/1796088061480-img-20261130-wa0006.jpg"
+      "foto": "foto/1796113238529-img-20261130-wa0006.jpg"
     },
     {
       "nama": "Tatang",
@@ -87,7 +87,7 @@ const SITE = {
     {
       "nama": "Egi Setiawan",
       "ternak": "Bebek Petelur",
-      "foto": "foto/1796113033879-img-20261130-wa0006.jpg"
+      "foto": "foto/1796113214905-img-20261130-wa0006.jpg"
     },
     {
       "nama": "Tatang ",
