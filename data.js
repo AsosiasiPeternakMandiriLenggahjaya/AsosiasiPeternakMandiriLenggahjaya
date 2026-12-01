@@ -87,7 +87,7 @@ const SITE = {
     {
       "nama": "Egi Setiawan",
       "ternak": "Bebek Petelur",
-      "foto": "foto/1796113214905-img-20261130-wa0006.jpg"
+      "foto": "foto/1796113474737-img-20261201-152347.jpg"
     },
     {
       "nama": "Tatang ",
