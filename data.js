@@ -50,22 +50,17 @@ const SITE = {
     {
       "nama": "Egi Setiawan",
       "jabatan": "Kordinator Bidang  Humas & Unggas",
-      "foto": ""
+      "foto": "foto/1796088061480-img-20261130-wa0006.jpg"
     },
     {
       "nama": "Tatang",
       "jabatan": "Kordinator Bidang Sarana & Pengadaan Pakan",
-      "foto": ""
+      "foto": "foto/1796088074865-img-20261129-wa0016.jpg"
     },
     {
       "nama": "M.Roya",
       "jabatan": "Kordinator Bidang Ruminansia ( Sapi,Kambing, )",
-      "foto": ""
-    },
-    {
-      "nama": "Nunu P",
-      "jabatan": "",
-      "foto": ""
+      "foto": "foto/1796088087512-img-20261129-wa0007.jpg"
     }
   ],
   "anggota": [
