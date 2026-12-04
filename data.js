@@ -183,9 +183,9 @@ const SITE = {
       "foto": ""
     },
     {
-      "judul": "Kemitraan Penjualan Ternak Kurban",
-      "deskripsi": "Penjualan langsung ke pembeli tanpa perantara menjelang Idul Adha.",
-      "tahun": "2025",
+      "judul": "Kemitraan Penjualan Ayam KUB,Ullu",
+      "deskripsi": "Penjualan Hasil Panen Panen Anggota tanpa Perantara ",
+      "tahun": "2026",
       "foto": ""
     },
     {
