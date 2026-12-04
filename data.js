@@ -218,8 +218,8 @@ const SITE = {
   "kontak": {
     "alamat": "Kp.Tapakserang Rt.007/003 Desa Lenggahjaya,kecamatan Cabangbungin,Bekasi 17720",
     "whatsapp": "6285711801497",
-    "email": "",
-    "instagram": "",
-    "facebook": ""
+    "email": "apmlenggahjaya@gmail.com",
+    "instagram": "apmlenggahjaya ",
+    "facebook": "https://www.facebook.com/profile.php?id=61597025437317"
   }
 };
