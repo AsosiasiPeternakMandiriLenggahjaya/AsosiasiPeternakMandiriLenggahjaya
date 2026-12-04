@@ -29,22 +29,22 @@ const SITE = {
   "pengurus": [
     {
       "nama": "Heri",
-      "jabatan": "Ketua",
+      "jabatan": "Ketua Umum",
       "foto": "foto/1796012972262-img-20261129-wa0040.jpg"
     },
     {
       "nama": "Ropih Ayani",
-      "jabatan": "Wakil Ketua ",
+      "jabatan": "Wakil Ketua Umum",
       "foto": "foto/1796015618220-img-20261129-wa0037.jpg"
     },
     {
       "nama": "Didit Apriandi ",
-      "jabatan": "Sekretaris  & SDM",
+      "jabatan": "Sekretaris Jenderal & SDM",
       "foto": "foto/1796015676882-img-20261129-180711.jpg"
     },
     {
       "nama": "Anton Hartono ",
-      "jabatan": "Bendahara ",
+      "jabatan": "Bendahara Umum ",
       "foto": "foto/1796015842059-img-20261129-wa0000.jpg"
     },
     {
