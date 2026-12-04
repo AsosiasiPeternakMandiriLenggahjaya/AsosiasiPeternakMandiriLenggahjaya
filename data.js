@@ -151,6 +151,16 @@ const SITE = {
       ]
     },
     {
+      "judul": "Diskusi Dengan Aparatur Desa Lenggahjaya ",
+      "tanggal": "2026-12-02",
+      "deskripsi": "Diskusi dan Koordinasi APML Bersama Pemerintah Desa Lenggahjaya\nMemperkuat Sinergi antara Asosiasi Peternak dan Pemerintah Desa\nSebagai bagian dari upaya membangun dan mengembangkan organisasi, Asosiasi Peternak Mandiri Lenggahjaya (APML) melaksanakan diskusi dan koordinasi bersama aparatur Pemerintah Desa Lenggahjaya, yaitu Sekretaris Desa (Sekdes) Saadih.\nPertemuan ini menjadi salah satu langkah APML dalam memperkenalkan keberadaan asosiasi, membangun komunikasi kelembagaan, serta membahas arah pengembangan organisasi dan potensi sektor peternakan di wilayah Desa Lenggahjaya.\nDalam suasana diskusi yang penuh keakraban, pembahasan juga diarahkan pada pentingnya pendataan anggota, penguatan administrasi organisasi, serta upaya membangun kemitraan antara kelompok peternak dan pemerintah desa.\nAPML berharap melalui komunikasi dan koordinasi yang baik dengan pemerintah desa, keberadaan asosiasi dapat memberikan manfaat nyata bagi masyarakat, khususnya para peternak mandiri.\nAPML Lenggahjaya — Bersatu, Mandiri, dan Berkembang untuk Kemajuan Peternakan.",
+      "galeri": [
+        "foto/1796397350612-img-20261201-wa0035.jpg",
+        "foto/1796397417267-img-20261201-wa0032.jpg",
+        "foto/1796397430467-img-20261201-wa0034.jpg"
+      ]
+    },
+    {
       "tanggal": "2026-11-15",
       "judul": "Pelatihan Pembuatan Pakan Fermentasi",
       "deskripsi": "Anggota belajar membuat pakan fermentasi dari limbah pertanian untuk menekan biaya pakan.",
