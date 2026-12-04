@@ -125,9 +125,9 @@ const SITE = {
       "foto": "foto/1796112936239-img-20261201-wa0009.jpg"
     },
     {
-      "nama": "",
-      "ternak": "",
-      "foto": ""
+      "nama": "Ujang Kelana",
+      "ternak": "Ayam Petelur ",
+      "foto": "foto/1796395418803-img-20261204-wa0013.jpg"
     },
     {
       "nama": "",
