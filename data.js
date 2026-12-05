@@ -28,6 +28,16 @@ const SITE = {
   },
   "pengurus": [
     {
+      "nama": "Sadih M Farhan ",
+      "jabatan": "Dewan Pembina",
+      "foto": ""
+    },
+    {
+      "nama": "Saadih",
+      "jabatan": "Dewan Penasehat ",
+      "foto": ""
+    },
+    {
       "nama": "Heri",
       "jabatan": "Ketua Umum",
       "foto": "foto/1796012972262-img-20261129-wa0040.jpg"
