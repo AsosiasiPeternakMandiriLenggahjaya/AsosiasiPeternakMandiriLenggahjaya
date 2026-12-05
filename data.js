@@ -140,9 +140,9 @@ const SITE = {
       "foto": "foto/1796395418803-img-20261204-wa0013.jpg"
     },
     {
-      "nama": "",
-      "ternak": "",
-      "foto": ""
+      "nama": "Bambang Hermawan",
+      "ternak": "Ayam Petelur dan Pedaging",
+      "foto": "foto/1796454706386-img-20261205-wa0033.jpg"
     },
     {
       "nama": "",
