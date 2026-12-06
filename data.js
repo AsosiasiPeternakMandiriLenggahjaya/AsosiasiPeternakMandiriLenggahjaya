@@ -10,10 +10,14 @@ const SITE = {
     "sejarah": "Peternakan memiliki peluang untuk mendukung ketersediaan pangan serta menjadi sumber pendapatan masyarakat. Namun, peternak skala kecil sering menghadapi tantangan berupa fluktuasi harga pakan, keterbatasan modal kerja, akses bahan baku, pemasaran hasil produksi, dan keterbatasan informasi teknis.\nMelalui pembentukan Asosiasi Peternak  Mandiri, Lenggahjaya peternak diharapkan dapat mengembangkan kerja sama yang saling menguntungkan. Kegiatan kelompok tidak hanya berorientasi pada pengajuan bantuan, tetapi juga membangun aktivitas ekonomi yang dapat berjalan secara mandiri.\n",
     "visi": "•\tMenjadi wadah koordinasi dan peningkatan kapasitas peternak.\n•\tMendorong pembelian kebutuhan produksi secara kolektif.\n•\tMengembangkan pemasaran hasil peternakan secara terorganisasi.\n•\tMeningkatkan akses informasi, pelatihan, dan pendampingan.\n•\tMendorong kemitraan dan pengembangan usaha kelompok secara bertahap.",
     "misi": [
-      "Meningkatkan kualitas dan produktivitas ternak anggota.",
-      "Memperkuat pengetahuan peternak melalui pelatihan dan pendampingan.",
-      "Membuka akses pasar yang adil bagi hasil ternak anggota.",
-      "Menjaga kesehatan hewan dan kelestarian lingkungan sekitar kandang."
+      "Meningkatkan Kesejahteraan Peternak Mendorong peningkatan taraf hidup dan pendapatan anggota melalui pengembangan usaha peternakan yang produktif, mandiri, dan berkelanjutan.",
+      "Meningkatkan Pengetahuan dan Keterampilan Menyelenggarakan pelatihan, penyuluhan, seminar, serta praktik langsung untuk meningkatkan kemampuan peternak dalam mengelola usaha peternakan.",
+      "Memperkuat Solidaritas dan Kerja Sama Membangun persatuan, kekeluargaan, gotong royong, dan kerja sama antarpeternak demi kemajuan bersama.",
+      "Mendorong Kemandirian Ekonomi Peternak Mengembangkan usaha peternakan melalui akses permodalan, kemitraan, pemasaran, serta pemanfaatan teknologi peternakan.",
+      "Meningkatkan Kualitas dan Produktivitas Ternak Mendorong penerapan sistem pemeliharaan yang baik, kesehatan hewan, peningkatan kualitas bibit, serta pengelolaan pakan yang efektif.",
+      "Menjalin Kemitraan dengan Pemerintah dan Swasta Membangun hubungan dan sinergi dengan pemerintah, lembaga pendidikan, dunia usaha, serta pihak terkait untuk mendukung kemajuan sektor peternakan.",
+      "Mendorong Ketahanan Pangan Berperan aktif dalam mendukung ketersediaan pangan asal hewan, khususnya telur, daging ayam, kambing, dan produk peternakan lainnya.",
+      "Memperjuangkan Aspirasi Peternak Menjadi wadah penyampaian aspirasi, perlindungan kepentingan, dan perjuangan hak-hak peternak secara adil dan bertanggung jawab."
     ],
     "angka": [
       {
