@@ -189,7 +189,7 @@ const SITE = {
     {
       "judul": "Kandang Komunal Percontohan",
       "deskripsi": "Kandang bersama berkapasitas 30 ekor sebagai tempat belajar anggota.",
-      "tahun": "2024",
+      "tahun": "2027",
       "foto": ""
     },
     {
