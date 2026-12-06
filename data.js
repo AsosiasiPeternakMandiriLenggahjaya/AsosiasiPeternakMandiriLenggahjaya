@@ -237,6 +237,12 @@ const SITE = {
       "waktu": "8 Desember 2026",
       "status": "Direncanakan",
       "deskripsi": "Budidaya Ayam Kampung Ullu 300 ekor mulai dari Doc sampe masa Panen 45 hari,Dan pemasaran Hasil Panen"
+    },
+    {
+      "judul": "Mock up Kandang Contoh",
+      "waktu": "Januari 2027",
+      "status": "Direncanakan",
+      "deskripsi": "Pembuatan Kandang Contoh untuk di kembangkan Di Anggota "
     }
   ],
   "kontak": {
