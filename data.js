@@ -25,8 +25,12 @@ const SITE = {
         "nilai": "2026"
       },
       {
-        "label": "Populasi ternak",
+        "label": "Populasi Ternak",
         "nilai": "1000+"
+      },
+      {
+        "label": "Berdiri",
+        "nilai": "2026"
       }
     ]
   },
