@@ -229,8 +229,14 @@ const SITE = {
     {
       "judul": "Koperasi Pakan Bersama",
       "deskripsi": "Pembelian pakan secara kolektif agar harga lebih murah bagi anggota.",
-      "waktu": "2026",
-      "status": "Berjalan"
+      "waktu": "2027",
+      "status": "Direncanakan"
+    },
+    {
+      "judul": "Pembelian Kolektif DOC Ayam Kampung Ullu",
+      "waktu": "8 Desember 2026",
+      "status": "Direncanakan",
+      "deskripsi": "Budidaya Ayam Kampung Ullu 300 ekor mulai dari Doc sampe masa Panen 45 hari,Dan pemasaran Hasil Panen"
     }
   ],
   "kontak": {
