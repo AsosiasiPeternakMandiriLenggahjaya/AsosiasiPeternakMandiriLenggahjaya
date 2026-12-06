@@ -145,9 +145,9 @@ const SITE = {
       "foto": "foto/1796454706386-img-20261205-wa0033.jpg"
     },
     {
-      "nama": "",
-      "ternak": "",
-      "foto": ""
+      "nama": "Haryanto ",
+      "ternak": "Kambing",
+      "foto": "foto/1796522871727-file-00000000eab48207baebea61d.png"
     }
   ],
   "kegiatan": [
