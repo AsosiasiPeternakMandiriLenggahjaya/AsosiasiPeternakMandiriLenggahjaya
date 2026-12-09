@@ -191,6 +191,16 @@ const SITE = {
       "deskripsi": "musyawarah pembentukan organisasi dan memilih pengurus periode 2026-2029",
       "foto": "",
       "galeri": []
+    },
+    {
+      "judul": "Pengurusan Administrasi Ke Desa Lenggahjaya ",
+      "tanggal": "2026-12-09",
+      "deskripsi": "Pengurus Asosiasi Peternak Mandiri Lenggahjaya (APML) dalam Hal ini Ketua, Bendahara  dan Humas APML melaksanakan kunjungan ke Kantor Desa Lenggahjaya dalam rangka koordinasi dan pengurusan administrasi organisasi. Kegiatan ini bertujuan untuk menjalin komunikasi dan sinergi dengan Pemerintah Desa, menyampaikan informasi terkait keberadaan dan program kerja APML, serta memperkuat hubungan kelembagaan dalam mendukung pengembangan sektor peternakan dan pemberdayaan peternak di Desa Lenggahjaya.\nTujuan kegiatan: Mewujudkan koordinasi yang baik antara APML dan Pemerintah Desa Lenggahjaya demi kemajuan peternak lokal.",
+      "galeri": [
+        "foto/1796803846143-img-20261209-wa0001.jpg",
+        "foto/1796803860506-img-20261209-wa0003.jpg",
+        "foto/1796803868969-img-20261209-wa0000.jpg"
+      ]
     }
   ],
   "portofolio": [
