@@ -43,7 +43,7 @@ const SITE = {
     {
       "nama": "Saadih",
       "jabatan": "Dewan Penasehat ",
-      "foto": "foto/1796570334331-file-00000000f15c81f897669d94b.png"
+      "foto": ""
     },
     {
       "nama": "Heri",
