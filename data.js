@@ -85,77 +85,77 @@ const SITE = {
     {
       "nama": "Heri",
       "ternak": "Bebek Petelur,Ayam KUB & Kambing",
-      "foto": "foto/1796113107700-img-20261129-wa0040.jpg"
+      "foto": ""
     },
     {
       "nama": "Didit Apriandi",
       "ternak": "Ayam Petelur & KUB",
-      "foto": "foto/1796113095851-img-20261129-wa0027.jpg"
+      "foto": ""
     },
     {
       "nama": "Ropih Ayani",
       "ternak": "Ayam kampung KUB",
-      "foto": "foto/1796113080591-img-20261129-wa0037.jpg"
+      "foto": ""
     },
     {
       "nama": "Anton Hartono",
       "ternak": "Bebek Petelur",
-      "foto": "foto/1796113067956-img-20261129-wa0000.jpg"
+      "foto": ""
     },
     {
       "nama": "Egi Setiawan",
       "ternak": "Bebek Petelur",
-      "foto": "foto/1796113474737-img-20261201-152347.jpg"
+      "foto": ""
     },
     {
       "nama": "Tatang ",
       "ternak": "Ayam Kampung",
-      "foto": "foto/1796113023714-img-20261129-wa0016.jpg"
+      "foto": ""
     },
     {
       "nama": "Sugeng Prayitno",
       "ternak": "Ayam Kampung KUB",
-      "foto": "foto/1796113008765-img-20261129-wa0004.jpg"
+      "foto": ""
     },
     {
       "nama": "M.Roya",
       "ternak": "Ayam kampung & kambing",
-      "foto": "foto/1796112997492-img-20261129-wa0007.jpg"
+      "foto": ""
     },
     {
       "nama": "Asnan Kardiman",
       "ternak": "Kambing & Bebek Petelur",
-      "foto": "foto/1796112982546-img-20261129-wa0003.jpg"
+      "foto": ""
     },
     {
       "nama": "Nunu Permana",
       "ternak": "Ayam Kampung KUB",
-      "foto": "foto/1796112962040-img-20261129-wa0010.jpg"
+      "foto": ""
     },
     {
       "nama": "Yusuf Permana",
       "ternak": "Ayam Kampung KUB",
-      "foto": "foto/1796112949200-img-20261129-wa0031.jpg"
+      "foto": ""
     },
     {
       "nama": "Imam Darmawan ",
       "ternak": "Ayam Kampung KUB & Jangkrik ",
-      "foto": "foto/1796112936239-img-20261201-wa0009.jpg"
+      "foto": ""
     },
     {
       "nama": "Ujang Kelana",
       "ternak": "Ayam Petelur ",
-      "foto": "foto/1796395418803-img-20261204-wa0013.jpg"
+      "foto": ""
     },
     {
       "nama": "Bambang Hermawan",
       "ternak": "Ayam Petelur dan Pedaging",
-      "foto": "foto/1796454706386-img-20261205-wa0033.jpg"
+      "foto": ""
     },
     {
       "nama": "Haryanto ",
       "ternak": "Kambing",
-      "foto": "foto/1796522871727-file-00000000eab48207baebea61d.png"
+      "foto": ""
     }
   ],
   "kegiatan": [
