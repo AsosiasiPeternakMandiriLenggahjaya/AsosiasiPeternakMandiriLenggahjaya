@@ -162,7 +162,7 @@ const SITE = {
     {
       "judul": "Pengurusan Administrasi Ke Desa Lenggahjaya ",
       "tanggal": "2026-12-09",
-      "deskripsi": "Pengurus Asosiasi Peternak Mandiri Lenggahjaya (APML) dalam Hal ini Ketua, Bendahara  dan Humas APML melaksanakan kunjungan ke Kantor Desa Lenggahjaya dalam rangka koordinasi dan pengurusan administrasi organisasi. Kegiatan ini bertujuan untuk menjalin komunikasi dan sinergi dengan Pemerintah Desa, menyampaikan informasi terkait keberadaan dan program kerja APML, serta memperkuat hubungan kelembagaan dalam mendukung pengembangan sektor peternakan dan pemberdayaan peternak di Desa Lenggahjaya.\nTujuan kegiatan: Mewujudkan koordinasi yang baik antara APML dan Pemerintah Desa Lenggahjaya demi kemajuan peternak lokal.",
+      "deskripsi": "Pengurus Asosiasi Peternak Mandiri Lenggahjaya (APML) dalam Hal ini Bapak Heri selaku Ketua, Bapak Anton Hartono Bendahara  dan Bapak Egi Setiawan Humas APML melaksanakan kunjungan ke Kantor Desa Lenggahjaya dalam rangka koordinasi dan pengurusan administrasi organisasi. Kegiatan ini bertujuan untuk menjalin komunikasi dan sinergi dengan Pemerintah Desa, Rombongan APML  Diterima Oleh Bapak Saadih selaku Sekretaris Desa Lenggahjaya.dalam Kesempatan ini pihak Dari APML menyampaikan informasi terkait keberadaan dan program kerja APML, serta memperkuat hubungan kelembagaan dalam mendukung pengembangan sektor peternakan dan pemberdayaan peternak di Desa Lenggahjaya.\nTujuan kegiatan: Mewujudkan koordinasi yang baik antara APML dan Pemerintah Desa Lenggahjaya demi kemajuan peternak lokal.",
       "galeri": [
         "foto/1796803846143-img-20261209-wa0001.jpg",
         "foto/1796803860506-img-20261209-wa0003.jpg",
