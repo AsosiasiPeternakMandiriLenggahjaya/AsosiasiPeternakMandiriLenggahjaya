@@ -3,9 +3,9 @@ const SITE = {
   "nama": "Asosiasi Peternak Mandiri Lenggahjaya",
   "singkatan": "APM Lenggahjaya",
   "tagline": "Peternak yang kuat dimulai dari kelompok yang saling menopang.",
-  "lokasi": "Desa Lenggahjaya",
-  "logo": "foto/1796020392039-desain-tanpa-judul-23-removebg.png",
-  "fotoUtama": "foto/1796020397771-desain-tanpa-judul-23-removebg.png",
+  "lokasi": "Desa Lenggahjaya - Cabangbungin Bekasi",
+  "logo": "foto/1797002763314-file-0000000079148211b2f15eb25.png",
+  "fotoUtama": "foto/1797002798471-file-0000000009088207b19de6519.png",
   "profil": {
     "sejarah": "Peternakan memiliki peluang untuk mendukung ketersediaan pangan serta menjadi sumber pendapatan masyarakat. Namun, peternak skala kecil sering menghadapi tantangan berupa fluktuasi harga pakan, keterbatasan modal kerja, akses bahan baku, pemasaran hasil produksi, dan keterbatasan informasi teknis.\nMelalui pembentukan Asosiasi Peternak  Mandiri, Lenggahjaya peternak diharapkan dapat mengembangkan kerja sama yang saling menguntungkan. Kegiatan kelompok tidak hanya berorientasi pada pengajuan bantuan, tetapi juga membangun aktivitas ekonomi yang dapat berjalan secara mandiri.\n",
     "visi": "•\tMenjadi wadah koordinasi dan peningkatan kapasitas peternak.\n•\tMendorong pembelian kebutuhan produksi secara kolektif.\n•\tMengembangkan pemasaran hasil peternakan secara terorganisasi.\n•\tMeningkatkan akses informasi, pelatihan, dan pendampingan.\n•\tMendorong kemitraan dan pengembangan usaha kelompok secara bertahap.",
