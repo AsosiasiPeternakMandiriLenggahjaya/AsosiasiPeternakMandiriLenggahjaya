@@ -160,6 +160,21 @@ const SITE = {
   ],
   "kegiatan": [
     {
+      "judul": "Rapat 1 Anggota dan Audiens Dengan Pemerintah Desa Lenggahjaya ",
+      "tanggal": "2026-12-12",
+      "deskripsi": "Pada Rapat 1 Anggota APML memaparkan Visi dan misi juga KERANGKA kerja Tahun 2027,pada kesempatan ini pula Audiens dengan Pemerintah Desa Lenggahjaya.\nHASIL DISKUSI DAN ARAHAN PEMERINTAH DESA LENGGAHJAYA TERHADAP APML\nDalam diskusi bersama Pemerintah Desa Lenggahjaya, yang diwakili oleh Sekretaris Desa (Sekdes) Saadih, disampaikan apresiasi dan rasa bangga atas hadirnya APML (Asosiasi Peternak Mandiri Lenggahjaya) sebagai kelompok penggerak pertama di Desa Lenggahjaya yang berfokus pada pengembangan dan pemberdayaan peternak mandiri.\nPemerintah Desa menyambut baik terbentuknya APML dan berharap organisasi ini dapat menjadi wadah pemersatu, penggerak, serta sarana peningkatan kesejahteraan para peternak di lingkungan desa.\nAdapun beberapa arahan dan dukungan yang disampaikan dalam diskusi tersebut meliputi:\nDukungan terhadap APML sebagai wadah organisasi dan kelompok penggerak peternak mandiri di Desa Lenggahjaya.\nSemangat berorganisasi, dengan membangun kekompakan, kebersamaan, dan rasa tanggung jawab seluruh anggota.\nPeningkatan pengetahuan dan keterampilan melalui pembinaan, pelatihan, serta pendampingan di bidang peternakan.\nPenguatan struktur organisasi agar tata kelola dan administrasi APML dapat berjalan lebih baik dan profesional.\nPengurusan legalitas organisasi sebagai langkah memperkuat kelembagaan dan memberikan kepastian hukum bagi APML.\nPengenalan dan publikasi organisasi melalui forum minggon tingkat kecamatan agar keberadaan APML semakin dikenal.\nPeluang sinergi dengan Koperasi Merah Putih sebagai salah satu upaya membuka ruang kerja sama dan mendukung perekonomian masyarakat.\nHARAPAN DAN KOMITMEN APML\nBerbagai arahan dan dukungan tersebut menjadi motivasi bagi seluruh pengurus dan anggota APML untuk terus berbenah, memperkuat kelembagaan, serta membangun kerja sama dengan pemerintah desa dan berbagai pihak terkait.\nAPML berharap kehadirannya tidak hanya menjadi wadah berkumpulnya para peternak, tetapi juga mampu menjadi motor penggerak kemajuan sektor peternakan, membuka peluang usaha, menciptakan kemandirian ekonomi, dan meningkatkan kesejahteraan masyarakat Desa Lenggahjaya.\n\"Langkah pertama telah dimulai. Dengan kebersamaan, dukungan pemerintah desa, dan semangat seluruh anggota, APML berkomitmen untuk tumbuh dan membawa perubahan positif bagi dunia peternakan Desa Lenggahjaya.\"\nAPML – Bersatu, Bergerak, Mandiri, dan Sejahtera.",
+      "galeri": [
+        "foto/1797153037147-img-20261212-wa0002.jpg",
+        "foto/1797153063697-img-20261212-wa0008.jpg",
+        "foto/1797153080434-img-20261212-wa0006.jpg",
+        "foto/1797153096339-img-20261212-213327.jpg",
+        "foto/1797153110363-img-20261212-213300.jpg",
+        "foto/1797153129791-img-20261212-213308.jpg",
+        "foto/1797153148015-img-20261212-213254.jpg",
+        "foto/1797153191467-img-20261212-213258.jpg"
+      ]
+    },
+    {
       "judul": "Pengurusan Administrasi Ke Desa Lenggahjaya ",
       "tanggal": "2026-12-09",
       "deskripsi": "Pengurus Asosiasi Peternak Mandiri Lenggahjaya (APML) dalam Hal ini Bapak Heri selaku Ketua, Bapak Anton Hartono Bendahara  dan Bapak Egi Setiawan Humas APML melaksanakan kunjungan ke Kantor Desa Lenggahjaya dalam rangka koordinasi dan pengurusan administrasi organisasi. Kegiatan ini bertujuan untuk menjalin komunikasi dan sinergi dengan Pemerintah Desa, Rombongan APML  Diterima Oleh Bapak Saadih selaku Sekretaris Desa Lenggahjaya.dalam Kesempatan ini pihak Dari APML menyampaikan informasi terkait keberadaan dan program kerja APML, serta memperkuat hubungan kelembagaan dalam mendukung pengembangan sektor peternakan dan pemberdayaan peternak di Desa Lenggahjaya.\nTujuan kegiatan: Mewujudkan koordinasi yang baik antara APML dan Pemerintah Desa Lenggahjaya demi kemajuan peternak lokal.",
@@ -200,6 +215,12 @@ const SITE = {
       "judul": "Musyawarah Pembentukan Pengurus",
       "deskripsi": "musyawarah pembentukan organisasi dan memilih pengurus periode 2026-2029",
       "foto": "",
+      "galeri": []
+    },
+    {
+      "judul": "",
+      "tanggal": "2026-12-13",
+      "deskripsi": "",
       "galeri": []
     }
   ],
