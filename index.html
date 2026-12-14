@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Asosiasi Peternak Mandiri Lenggahjaya</title>
+<meta name="robots" content="noimageindex">
 <meta name="description" content="Profil, anggota, kegiatan, portofolio, dan program kerja Asosiasi Peternak Mandiri Lenggahjaya.">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🐄</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,7 +19,8 @@
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:70px}
 body{font-family:var(--fb);color:var(--teks);background:var(--putih);line-height:1.65;font-size:1.05rem}
-img{max-width:100%;display:block}
+img{max-width:100%;display:block;pointer-events:none;-webkit-user-drag:none}
+img,video,.gth,.lbimg{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
 a{color:inherit}
 :focus-visible{outline:3px solid var(--jerami);outline-offset:2px}
 h1,h2,h3{font-family:var(--fd);line-height:1.15;color:var(--hijau)}
@@ -75,14 +77,13 @@ h3.sub{font-size:1.3rem;margin:36px 0 14px}
 .linimasa time{color:var(--redup);font-size:.95rem}
 .linimasa h3{font-size:1.25rem;margin:2px 0 6px}
 .galeri{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin-top:12px;max-width:640px}
-.galeri a{display:block;aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:var(--garis)}
-.galeri img{width:100%;height:100%;object-fit:cover;transition:transform .2s}
-.galeri a:hover img{transform:scale(1.05)}
+.gth{display:block;width:100%;aspect-ratio:4/3;border:0;padding:0;border-radius:6px;background:var(--garis) center/cover no-repeat;cursor:zoom-in;transition:transform .2s}
+.gth:hover{transform:scale(1.03)}
 .vid{margin-top:12px;max-width:640px;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#000}
 .vid iframe,.vid video{width:100%;height:100%;border:0;display:block;object-fit:contain}
 dialog.lb{border:0;background:transparent;max-width:96vw;max-height:96vh;padding:0;overflow:visible}
 dialog.lb::backdrop{background:rgba(20,28,16,.9)}
-dialog.lb img{max-width:96vw;max-height:84vh;border-radius:6px;display:block;margin:0 auto}
+.lbimg{width:min(96vw,1000px);height:80vh;background:center/contain no-repeat;border-radius:6px}
 dialog.lb .tombol{display:block;margin:12px auto 0;border:0;font:inherit;font-weight:600;cursor:pointer}
 
 /* kartu portofolio */
@@ -213,7 +214,7 @@ footer{background:var(--tanah);color:#d9d3c9;padding:28px 0;text-align:center;fo
 </main>
 
 <footer><div class="wrap" id="footer"></div></footer>
-<dialog class="lb" id="lb" aria-label="Foto kegiatan"><img alt=""><button type="button" class="tombol">Tutup</button></dialog>
+<dialog class="lb" id="lb" aria-label="Foto"><div class="lbimg" role="img" aria-label="Foto"></div><button type="button" class="tombol">Tutup</button></dialog>
 
 <script>
 (function(){
@@ -246,12 +247,12 @@ function main(){
   $("anggotaList").innerHTML=daftar(SITE.anggota,orang("ternak"),"Daftar anggota belum diisi.");
 
   var gal=function(k){var a=(k.galeri||[]).slice();if(k.foto&&a.indexOf(k.foto)<0)a.unshift(k.foto);
-    return a.length?'<div class="galeri">'+a.map(function(s,i){return '<a href="'+esc(s)+'" data-lb><img src="'+esc(s)+'" alt="Foto '+(i+1)+' kegiatan '+esc(k.judul)+'" loading="lazy"></a>'}).join("")+'</div>':""};
+    return a.length?'<div class="galeri">'+a.map(function(s,i){return '<button type="button" class="gth" data-bg="'+esc(s)+'" data-lb="'+esc(s)+'" aria-label="Perbesar foto '+(i+1)+': '+esc(k.judul)+'"></button>'}).join("")+'</div>':""};
   var vid=function(k){var a=k.video||[];if(typeof a==="string")a=[a];
     return a.filter(Boolean).map(function(u){
       var m=String(u).match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:[^#]*&)?v=|shorts\/|embed\/|live\/))([\w-]{11})/);
       if(m)return '<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/'+m[1]+'" title="Video kegiatan '+esc(k.judul)+'" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>';
-      if(/\.(mp4|webm|ogg)(\?|$)/i.test(u)&&/^(https?:\/\/|video\/|foto\/)/.test(u))return '<div class="vid"><video controls preload="metadata" playsinline src="'+esc(u)+'"></video></div>';
+      if(/\.(mp4|webm|ogg)(\?|$)/i.test(u)&&/^(https?:\/\/|video\/|foto\/)/.test(u))return '<div class="vid"><video controls controlsList="nodownload noremoteplayback" disablePictureInPicture preload="metadata" playsinline src="'+esc(u)+'"></video></div>';
       if(/^https?:\/\//.test(u))return '<p><a href="'+esc(u)+'" target="_blank" rel="noopener">Tonton video ↗</a></p>';
       return ""}).join("")};
   var keg=(SITE.kegiatan||[]).slice().sort(function(a,b){return String(b.tanggal).localeCompare(String(a.tanggal))});
@@ -274,9 +275,19 @@ function main(){
   if(K.facebook)t+='<a class="tombol" href="'+esc(K.facebook)+'" target="_blank" rel="noopener">Facebook</a>';
   $("tautan").innerHTML=t;
   var lb=$("lb");
-  document.addEventListener("click",function(e){var a=e.target.closest("a[data-lb]");
-    if(a&&lb.showModal){e.preventDefault();var im=lb.querySelector("img");im.src=a.href;im.alt=a.querySelector("img").alt;lb.showModal()}});
+  var setbg=function(el,s){el.style.backgroundImage="url("+JSON.stringify(s)+")"};
+  var els=document.querySelectorAll("[data-bg]");
+  if("IntersectionObserver" in window){
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){setbg(x.target,x.target.dataset.bg);io.unobserve(x.target)}})},{rootMargin:"200px"});
+    els.forEach(function(el){io.observe(el)});
+  }else els.forEach(function(el){setbg(el,el.dataset.bg)});
+  document.addEventListener("click",function(e){var b=e.target.closest("[data-lb]");
+    if(b&&lb.showModal){var im=lb.querySelector(".lbimg");setbg(im,b.dataset.lb);im.setAttribute("aria-label",(b.getAttribute("aria-label")||"Foto").replace("Perbesar ",""));lb.showModal()}});
   lb.addEventListener("click",function(){lb.close()});
+  /* Hambatan unduh: blokir menu klik-kanan/tekan-lama pada media */
+  document.addEventListener("contextmenu",function(e){
+    if(e.target.closest&&e.target.closest(".galeri,.vid,.lbimg,.hero-foto,.kartu .gambar,.avatar,.brand"))e.preventDefault()});
+  document.addEventListener("dragstart",function(e){if(e.target.closest&&e.target.closest("img,video"))e.preventDefault()});
   $("footer").textContent="© "+new Date().getFullYear()+" "+SITE.nama+". "+(SITE.lokasi||"");
 }
 /* Muat data.js dengan penanda waktu agar browser selalu mengambil versi terbaru */
