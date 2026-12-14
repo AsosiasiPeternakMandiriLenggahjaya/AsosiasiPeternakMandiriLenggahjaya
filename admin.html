@@ -148,7 +148,9 @@ var S=[
   {k:"programKerja",l:"Program kerja",t:"list",ti:"judul",f:[
     {k:"judul",l:"Nama program"},{k:"waktu",l:"Waktu pelaksanaan"},
     {k:"status",l:"Status",t:"sel",o:["Direncanakan","Berjalan","Selesai"],d:"Direncanakan"},
-    {k:"deskripsi",l:"Deskripsi",t:"area"}]}]},
+    {k:"deskripsi",l:"Deskripsi",t:"area"},
+    {k:"galeri",l:"Foto program",t:"imgs",h:"Boleh lebih dari satu foto. Foto pertama tampil paling depan."},
+    {k:"video",l:"Video program",t:"strs",vid:true,h:"Tempel link YouTube (disarankan untuk video besar), atau unggah file MP4/WebM maksimal 20 MB."}]}]},
  {id:"kontak",l:"Kontak",f:[
   {k:"kontak.alamat",l:"Alamat",t:"area"},
   {k:"kontak.whatsapp",l:"Nomor WhatsApp",h:"Awali 62, tanpa 0 dan tanpa spasi. Contoh: 6281234567890"},
@@ -280,7 +282,7 @@ function normalize(){
  D.profil=D.profil||{};D.profil.misi=D.profil.misi||[];D.profil.angka=D.profil.angka||[];
  ["pengurus","anggota","kegiatan","portofolio","programKerja"].forEach(function(k){D[k]=D[k]||[]});
  D.kontak=D.kontak||{};
- D.kegiatan.forEach(function(k){if(!Array.isArray(k.galeri))k.galeri=[];if(!Array.isArray(k.video))k.video=k.video?[k.video]:[];if(k.foto){if(k.galeri.indexOf(k.foto)<0)k.galeri.unshift(k.foto);delete k.foto}})}
+ ["kegiatan","programKerja"].forEach(function(n){D[n].forEach(function(k){if(!Array.isArray(k.galeri))k.galeri=[];if(!Array.isArray(k.video))k.video=k.video?[k.video]:[];if(k.foto){if(k.galeri.indexOf(k.foto)<0)k.galeri.unshift(k.foto);delete k.foto}})})}
 $("#login").addEventListener("submit",async function(ev){
  ev.preventDefault();$("#lerr").textContent="";
  cfg={o:$("#o").value.trim(),r:$("#r").value.trim(),b:$("#b").value.trim()||"main",t:$("#t").value.trim()};
