@@ -73,6 +73,8 @@ Token adalah "kunci" agar dashboard boleh mengubah repository Anda.
 2. Pilih tab (Umum, Profil, Pengurus, Anggota, Kegiatan, Portofolio, Program Kerja, Kontak) lalu ubah isinya.
 3. Tombol **+ Tambah** menambah item baru. Tombol ↑ ↓ mengubah urutan, ✕ menghapus.
 4. Foto: klik **Pilih foto**. Foto otomatis dikecilkan dan diunggah ke folder `foto/`. Di tab **Kegiatan**, tiap kegiatan bisa punya beberapa foto: klik **+ Tambah foto** (boleh pilih banyak sekaligus), geser urutannya dengan ← →, hapus dengan ✕. Di situs, foto kegiatan tampil sebagai kotak kecil yang bisa diklik untuk memperbesar.
+   - Video: di tab **Kegiatan** dan **Program Kerja** ada bagian **Video**, begitu pula **Foto** (tab Program Kerja memakai cara yang sama dengan Kegiatan).
+   - Cara memasang video: Cara terbaik untuk video besar adalah unggah ke YouTube, lalu klik **+ Tambah link video** dan tempel linknya. Untuk video pendek, klik **Unggah file video** (format MP4 atau WebM, maksimal 20 MB). File video besar membuat repository cepat penuh, jadi pakai YouTube bila memungkinkan.
 5. Klik **Simpan perubahan**. Tunggu 1–2 menit, lalu muat ulang situs.
 
 ## Keamanan
@@ -82,3 +84,9 @@ Token adalah "kunci" agar dashboard boleh mengubah repository Anda.
 - Jangan centang "Ingat di perangkat ini" di komputer umum.
 - Untuk pengurus lain yang ikut mengelola: tambahkan sebagai Collaborator di repository (Settings → Collaborators), lalu masing-masing membuat token sendiri.
 - Saat pertama kali menyimpan dari dashboard, komentar panduan di bagian atas `data.js` akan hilang. Isi situs tidak terpengaruh.
+
+## Perlindungan media (foto dan video)
+
+Situs sudah dipasang hambatan agar foto dan video tidak mudah diunduh: klik kanan dan tekan-lama dinonaktifkan pada media, foto tidak bisa diseret, foto kegiatan tidak punya tautan langsung, video tidak punya tombol unduh, dan foto tidak diindeks Google Images.
+
+Batasannya: ini hanya menghalangi pengunjung biasa. Semua yang bisa dilihat di layar tetap bisa diambil lewat tangkapan layar atau alat pengembang browser. Selain itu, repository GitHub yang publik juga menampilkan isi folder `foto/` dan `video/` kepada siapa saja yang membukanya. Jangan mengunggah media yang benar-benar rahasia ke situs ini.
