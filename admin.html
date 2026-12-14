@@ -50,7 +50,7 @@ h3{font-size:1.15rem;margin-bottom:10px}
 .ch{display:flex;gap:8px;align-items:center;padding:10px 14px;border-bottom:1px solid var(--g);background:#f8fbf3;border-radius:8px 8px 0 0}
 .ch b{margin-right:auto;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .cg{padding:14px 14px 0;display:grid;grid-template-columns:1fr 1fr;gap:0 16px}
-.cg .fl:has(textarea),.cg .fl:has(.img),.cg .fl:has(.gal){grid-column:1/-1}
+.cg .fl:has(textarea),.cg .fl:has(.img),.cg .fl:has(.gal),.cg .fl:has(.row){grid-column:1/-1}
 .row{display:flex;gap:6px;align-items:center;margin-top:6px}
 .ctl{display:flex;gap:4px;flex:none}
 .ctl button{border:1px solid #b9c5aa;background:#fff;border-radius:6px;min-width:34px;height:34px;cursor:pointer;font:inherit;color:var(--h)}
@@ -138,7 +138,8 @@ var S=[
   {k:"kegiatan",l:"Kegiatan",t:"list",ti:"judul",f:[
     {k:"judul",l:"Nama kegiatan"},{k:"tanggal",l:"Tanggal",t:"date"},
     {k:"deskripsi",l:"Deskripsi",t:"area"},
-    {k:"galeri",l:"Foto kegiatan",t:"imgs",h:"Boleh lebih dari satu foto. Foto pertama tampil paling depan."}]}]},
+    {k:"galeri",l:"Foto kegiatan",t:"imgs",h:"Boleh lebih dari satu foto. Foto pertama tampil paling depan."},
+    {k:"video",l:"Video kegiatan",t:"strs",vid:true,h:"Tempel link YouTube (disarankan untuk video besar), atau unggah file MP4/WebM maksimal 20 MB."}]}]},
  {id:"portofolio",l:"Portofolio",f:[
   {k:"portofolio",l:"Portofolio",t:"list",ti:"judul",f:[
     {k:"judul",l:"Judul"},{k:"tahun",l:"Tahun"},
@@ -192,7 +193,7 @@ function field(f,base){
  if(t==="imgs"){a=v||[];
   return '<div class="fl">'+esc(f.l)+(a.length?'<div class="gal">'+a.map(function(x,i){return '<div class="gi"><img src="'+esc(prev[x]||x)+'" alt="">'+ctl(p,i,a.length,true)+'</div>'}).join("")+'</div>':'<div class="kosong" style="margin-top:6px">Belum ada foto.</div>')+'<label class="btn s ghost">+ Tambah foto<input type="file" accept="image/jpeg,image/png,image/webp" multiple hidden data-imgs="'+p+'"></label>'+(f.h?"<small>"+esc(f.h)+"</small>":"")+'</div>'}
  if(t==="strs"){a=v||[];
-  return '<div class="fl">'+esc(f.l)+a.map(function(x,i){return '<div class="row"><input data-p="'+p+'.'+i+'" value="'+esc(x)+'">'+ctl(p,i,a.length)+'</div>'}).join("")+'<div style="margin-top:10px"><button type="button" class="btn s ghost" data-act="add" data-kind="str" data-p="'+p+'">+ Tambah poin</button></div></div>'}
+  return '<div class="fl">'+esc(f.l)+a.map(function(x,i){return '<div class="row"><input data-p="'+p+'.'+i+'"'+(f.vid?' placeholder="Link YouTube atau alamat file video"':"")+' value="'+esc(x)+'">'+ctl(p,i,a.length)+'</div>'}).join("")+'<div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="btn s ghost" data-act="add" data-kind="str" data-p="'+p+'">'+(f.vid?"+ Tambah link video":"+ Tambah poin")+'</button>'+(f.vid?'<label class="btn s ghost">Unggah file video<input type="file" accept="video/mp4,video/webm" hidden data-vid="'+p+'"></label>':"")+'</div>'+(f.vid&&f.h?"<small>"+esc(f.h)+"</small>":"")+'</div>'}
  if(t==="list"){a=v||[];LF[p]=f;
   return '<div class="fl"><h3>'+esc(f.l)+'<span class="cnt">'+a.length+'</span></h3>'+(a.length?a.map(function(it,i){
     return '<div class="card"><div class="ch"><b>'+esc(it[f.ti]||"(belum diisi)")+'</b>'+ctl(p,i,a.length)+'</div><div class="cg">'+f.f.map(function(g){return field(g,p+"."+i)}).join("")+'</div></div>'}).join(""):'<p class="kosong">Belum ada data.</p>')+'<button type="button" class="btn" data-act="add" data-kind="obj" data-p="'+p+'">+ Tambah</button></div>'}
@@ -217,7 +218,7 @@ document.addEventListener("click",function(e){
  else{a=get(D,p);if(!a){a=[];set(D,p,a)}
   if(act==="add"){
    if(b.dataset.kind==="str")a.push("");
-   else{var o={};LF[p].f.forEach(function(g){o[g.k]=g.t==="imgs"?[]:g.t==="date"?new Date().toISOString().slice(0,10):(g.d!==undefined?g.d:"")});a.push(o)}}
+   else{var o={};LF[p].f.forEach(function(g){o[g.k]=g.t==="imgs"||g.t==="strs"?[]:g.t==="date"?new Date().toISOString().slice(0,10):(g.d!==undefined?g.d:"")});a.push(o)}}
   else if(act==="del"){if(!confirm("Hapus item ini?"))return;a.splice(i,1)}
   else{var j=act==="up"?i-1:i+1;if(j<0||j>=a.length)return;var x=a[i];a[i]=a[j];a[j]=x}}
  dirty=true;render()});
@@ -225,7 +226,7 @@ $("#panel").addEventListener("change",function(e){
  var d=e.target.dataset||{},f=e.target.files;
  if(e.target.type!=="file"||!f||!f.length)return;
  var list=Array.from(f);e.target.value="";
- if(d.img)upimg([list[0]],d.img,false);else if(d.imgs)upimg(list,d.imgs,true)});
+ if(d.img)upimg([list[0]],d.img,false);else if(d.imgs)upimg(list,d.imgs,true);else if(d.vid)upvid(list[0],d.vid)});
 
 async function pushimg(file){
  var img=await new Promise(function(res,rej){var i=new Image();i.onload=function(){res(i)};i.onerror=function(){rej(new Error("File bukan gambar yang valid."))};i.src=URL.createObjectURL(file)});
@@ -249,6 +250,20 @@ async function upimg(files,p,multi){
  }catch(e){if(n)render();toast(err(e),"bad")}
  busy=false;stat()}
 
+async function upvid(file,p){
+ if(busy)return;
+ if(!/mp4|webm/.test(file.type)){toast("Gunakan video berformat MP4 atau WebM.","bad");return}
+ if(file.size>20*1024*1024){toast("Video terlalu besar (maks 20 MB). Untuk video besar, unggah ke YouTube lalu tempel linknya.","bad");return}
+ busy=true;stat();toast("Mengunggah video… bisa beberapa menit, jangan tutup halaman.");
+ try{
+  var url=await new Promise(function(res,rej){var r=new FileReader();r.onload=function(){res(r.result)};r.onerror=function(){rej(new Error("Gagal membaca file video."))};r.readAsDataURL(file)});
+  var base=file.name.replace(/\.[^.]+$/,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,30)||"video";
+  var name="video/"+Date.now()+"-"+base+(/webm/.test(file.type)?".webm":".mp4");
+  await gh("PUT",name,{message:"Unggah video (admin)",content:url.split(",")[1],branch:cfg.b});
+  var a=get(D,p);if(!a){a=[];set(D,p,a)}a.push(name);dirty=true;render();
+  toast("Video terunggah. Tekan Simpan perubahan untuk menerapkannya.","ok");
+ }catch(e){toast(err(e),"bad")}
+ busy=false;stat()}
 async function save(){
  if(busy)return;busy=true;stat();toast("Menyimpan…");
  try{
@@ -265,7 +280,7 @@ function normalize(){
  D.profil=D.profil||{};D.profil.misi=D.profil.misi||[];D.profil.angka=D.profil.angka||[];
  ["pengurus","anggota","kegiatan","portofolio","programKerja"].forEach(function(k){D[k]=D[k]||[]});
  D.kontak=D.kontak||{};
- D.kegiatan.forEach(function(k){if(!Array.isArray(k.galeri))k.galeri=[];if(k.foto){if(k.galeri.indexOf(k.foto)<0)k.galeri.unshift(k.foto);delete k.foto}})}
+ D.kegiatan.forEach(function(k){if(!Array.isArray(k.galeri))k.galeri=[];if(!Array.isArray(k.video))k.video=k.video?[k.video]:[];if(k.foto){if(k.galeri.indexOf(k.foto)<0)k.galeri.unshift(k.foto);delete k.foto}})}
 $("#login").addEventListener("submit",async function(ev){
  ev.preventDefault();$("#lerr").textContent="";
  cfg={o:$("#o").value.trim(),r:$("#r").value.trim(),b:$("#b").value.trim()||"main",t:$("#t").value.trim()};
