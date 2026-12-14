@@ -99,6 +99,7 @@ dialog.lb .tombol{display:block;margin:12px auto 0;border:0;font:inherit;font-we
 .prog{background:#fff;border:1px solid var(--garis);border-left:6px solid var(--hijau2);border-radius:6px;padding:16px 20px;display:grid;grid-template-columns:1fr auto;gap:4px 16px}
 .prog h3{font-size:1.15rem}
 .prog p{grid-column:1/2}
+.prog .media{grid-column:1/-1}
 .prog .waktu{color:var(--redup);font-size:.95rem}
 .status{align-self:start;font-weight:600;font-size:.85rem;padding:3px 12px;border-radius:99px;background:var(--rumput);border:1px solid var(--hijau2);color:var(--hijau)}
 .status.berjalan{background:var(--jerami);border-color:var(--jerami);color:var(--tanah)}
@@ -263,7 +264,7 @@ function main(){
   $("programList").innerHTML=daftar(SITE.programKerja,function(g){
     var s=String(g.status||"").toLowerCase().replace(/[^a-z]/g,"");
     var cls=s==="berjalan"||s==="selesai"?s:"";
-    return '<article class="prog '+cls+'"><h3>'+esc(g.judul)+'</h3><span class="status '+cls+'">'+esc(g.status)+'</span><p>'+esc(g.deskripsi)+'</p><span class="waktu">'+esc(g.waktu)+'</span></article>'},"Program kerja belum diisi.");
+    return '<article class="prog '+cls+'"><h3>'+esc(g.judul)+'</h3><span class="status '+cls+'">'+esc(g.status)+'</span><p>'+esc(g.deskripsi)+'</p><span class="waktu">'+esc(g.waktu)+'</span>'+((gal(g)+vid(g))?'<div class="media">'+gal(g)+vid(g)+'</div>':'')+'</article>'},"Program kerja belum diisi.");
 
   var K=SITE.kontak,t="";
   $("alamat").textContent=K.alamat||"";
