@@ -189,11 +189,11 @@ function field(f,base){
  if(t==="area")return '<label class="fl">'+esc(f.l)+'<textarea rows="4" data-p="'+p+'">'+esc(v)+'</textarea>'+h+'</label>';
  if(t==="sel")return '<label class="fl">'+esc(f.l)+'<select data-p="'+p+'">'+f.o.map(function(o){return '<option'+(o===v?" selected":"")+'>'+esc(o)+'</option>'}).join("")+'</select></label>';
  if(t==="img"){var src=v?(prev[v]||v):"";
-  return '<div class="fl">'+esc(f.l)+'<div class="img">'+(src?'<img src="'+esc(src)+'" alt="">':'<span>Belum ada foto</span>')+'<div><label class="btn s ghost">'+(v?"Ganti foto":"Pilih foto")+'<input type="file" accept="image/jpeg,image/png,image/webp" hidden data-img="'+p+'"></label>'+(v?'<button type="button" class="btn s ghost" data-act="rmimg" data-p="'+p+'">Hapus</button>':"")+'</div></div></div>'}
+  return '<div class="fl">'+esc(f.l)+'<div class="img">'+(src?'<img src="'+esc(src)+'" alt="">':'<span>Belum ada foto</span>')+'<div><label class="btn s ghost">'+(v?"Ganti foto":"Pilih foto")+'<input type="file" accept="image/*" hidden data-img="'+p+'"></label>'+(v?'<button type="button" class="btn s ghost" data-act="rmimg" data-p="'+p+'">Hapus</button>':"")+'</div></div></div>'}
  if(t==="imgs"){a=v||[];
-  return '<div class="fl">'+esc(f.l)+(a.length?'<div class="gal">'+a.map(function(x,i){return '<div class="gi"><img src="'+esc(prev[x]||x)+'" alt="">'+ctl(p,i,a.length,true)+'</div>'}).join("")+'</div>':'<div class="kosong" style="margin-top:6px">Belum ada foto.</div>')+'<label class="btn s ghost">+ Tambah foto<input type="file" accept="image/jpeg,image/png,image/webp" multiple hidden data-imgs="'+p+'"></label>'+(f.h?"<small>"+esc(f.h)+"</small>":"")+'</div>'}
+  return '<div class="fl">'+esc(f.l)+(a.length?'<div class="gal">'+a.map(function(x,i){return '<div class="gi"><img src="'+esc(prev[x]||x)+'" alt="">'+ctl(p,i,a.length,true)+'</div>'}).join("")+'</div>':'<div class="kosong" style="margin-top:6px">Belum ada foto.</div>')+'<label class="btn s ghost">+ Tambah foto<input type="file" accept="image/*" multiple hidden data-imgs="'+p+'"></label>'+(f.h?"<small>"+esc(f.h)+"</small>":"")+'</div>'}
  if(t==="strs"){a=v||[];
-  return '<div class="fl">'+esc(f.l)+a.map(function(x,i){return '<div class="row"><input data-p="'+p+'.'+i+'"'+(f.vid?' placeholder="Link YouTube atau alamat file video"':"")+' value="'+esc(x)+'">'+ctl(p,i,a.length)+'</div>'}).join("")+'<div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="btn s ghost" data-act="add" data-kind="str" data-p="'+p+'">'+(f.vid?"+ Tambah link video":"+ Tambah poin")+'</button>'+(f.vid?'<label class="btn s ghost">Unggah file video<input type="file" accept="video/mp4,video/webm" hidden data-vid="'+p+'"></label>':"")+'</div>'+(f.vid&&f.h?"<small>"+esc(f.h)+"</small>":"")+'</div>'}
+  return '<div class="fl">'+esc(f.l)+a.map(function(x,i){return '<div class="row"><input data-p="'+p+'.'+i+'"'+(f.vid?' placeholder="Link YouTube atau alamat file video"':"")+' value="'+esc(x)+'">'+ctl(p,i,a.length)+'</div>'}).join("")+'<div style="margin-top:10px;display:flex;gap:8px;flex-wrap:wrap"><button type="button" class="btn s ghost" data-act="add" data-kind="str" data-p="'+p+'">'+(f.vid?"+ Tambah link video":"+ Tambah poin")+'</button>'+(f.vid?'<label class="btn s ghost">Unggah file video<input type="file" accept="video/*" hidden data-vid="'+p+'"></label>':"")+'</div>'+(f.vid&&f.h?"<small>"+esc(f.h)+"</small>":"")+'</div>'}
  if(t==="list"){a=v||[];LF[p]=f;
   return '<div class="fl"><h3>'+esc(f.l)+'<span class="cnt">'+a.length+'</span></h3>'+(a.length?a.map(function(it,i){
     return '<div class="card"><div class="ch"><b>'+esc(it[f.ti]||"(belum diisi)")+'</b>'+ctl(p,i,a.length)+'</div><div class="cg">'+f.f.map(function(g){return field(g,p+"."+i)}).join("")+'</div></div>'}).join(""):'<p class="kosong">Belum ada data.</p>')+'<button type="button" class="btn" data-act="add" data-kind="obj" data-p="'+p+'">+ Tambah</button></div>'}
@@ -252,7 +252,7 @@ async function upimg(files,p,multi){
 
 async function upvid(file,p){
  if(busy)return;
- if(!/mp4|webm/.test(file.type)){toast("Gunakan video berformat MP4 atau WebM.","bad");return}
+ if(!/mp4|webm/.test(file.type)){toast("Format video ini belum didukung. Gunakan MP4 atau WebM (video dari kamera HP Android biasanya sudah MP4). Untuk video lain, unggah ke YouTube lalu tempel linknya.","bad");return}
  if(file.size>20*1024*1024){toast("Video terlalu besar (maks 20 MB). Untuk video besar, unggah ke YouTube lalu tempel linknya.","bad");return}
  busy=true;stat();toast("Mengunggah video… bisa beberapa menit, jangan tutup halaman.");
  try{
