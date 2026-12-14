@@ -81,6 +81,16 @@ h3.sub{font-size:1.3rem;margin:36px 0 14px}
 .gth:hover{transform:scale(1.03)}
 .vid{margin-top:12px;max-width:640px;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#000}
 .vid iframe,.vid video{width:100%;height:100%;border:0;display:block;object-fit:contain}
+.vp{position:relative;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.vp video{pointer-events:none}
+.vbig{position:absolute;inset:0 0 46px 0;width:100%;background:transparent;border:0;padding:0;cursor:pointer;color:#fff;font-size:3.4rem;text-shadow:0 2px 10px rgba(0,0,0,.7)}
+.vp.play .vbig{color:transparent;text-shadow:none}
+.vc{position:absolute;left:0;right:0;bottom:0;display:flex;align-items:center;gap:6px;padding:4px 8px;background:linear-gradient(transparent,rgba(0,0,0,.8));color:#fff;font-size:.85rem}
+.vc button{background:none;border:0;color:#fff;font-size:1.15rem;min-width:36px;height:40px;cursor:pointer}
+.vc .vseek{flex:1;min-width:0;accent-color:var(--jerami);padding:0;border:0}
+.vc .vt{white-space:nowrap}
+.vp:fullscreen{max-width:none;aspect-ratio:auto;border-radius:0}
+.vp:-webkit-full-screen{max-width:none;aspect-ratio:auto;border-radius:0}
 dialog.lb{border:0;background:transparent;max-width:96vw;max-height:96vh;padding:0;overflow:visible}
 dialog.lb::backdrop{background:rgba(20,28,16,.9)}
 .lbimg{width:min(96vw,1000px);height:80vh;background:center/contain no-repeat;border-radius:6px}
@@ -251,8 +261,8 @@ function main(){
   var vid=function(k){var a=k.video||[];if(typeof a==="string")a=[a];
     return a.filter(Boolean).map(function(u){
       var m=String(u).match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:[^#]*&)?v=|shorts\/|embed\/|live\/))([\w-]{11})/);
-      if(m)return '<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/'+m[1]+'" title="Video kegiatan '+esc(k.judul)+'" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>';
-      if(/\.(mp4|webm|ogg)(\?|$)/i.test(u)&&/^(https?:\/\/|video\/|foto\/)/.test(u))return '<div class="vid"><video controls controlsList="nodownload noremoteplayback" disablePictureInPicture preload="metadata" playsinline src="'+esc(u)+'"></video></div>';
+      if(m)return '<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/'+m[1]+'?rel=0&modestbranding=1&playsinline=1" title="Video kegiatan '+esc(k.judul)+'" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>';
+      if(/\.(mp4|webm|ogg)(\?|$)/i.test(u)&&/^(https?:\/\/|video\/|foto\/)/.test(u))return '<div class="vid vp"><video controlsList="nodownload noremoteplayback" disablePictureInPicture preload="metadata" playsinline src="'+esc(u)+'#t=0.1"></video><button type="button" class="vbig" aria-label="Putar atau jeda video">▶</button><div class="vc"><button type="button" class="vpp" aria-label="Putar">▶</button><input class="vseek" type="range" min="0" max="1000" value="0" aria-label="Posisi video"><span class="vt">0:00</span><button type="button" class="vmu" aria-label="Bisukan">🔊</button><button type="button" class="vfs" aria-label="Layar penuh">⛶</button></div></div>';
       if(/^https?:\/\//.test(u))return '<p><a href="'+esc(u)+'" target="_blank" rel="noopener">Tonton video ↗</a></p>';
       return ""}).join("")};
   var keg=(SITE.kegiatan||[]).slice().sort(function(a,b){return String(b.tanggal).localeCompare(String(a.tanggal))});
@@ -284,6 +294,23 @@ function main(){
   document.addEventListener("click",function(e){var b=e.target.closest("[data-lb]");
     if(b&&lb.showModal){var im=lb.querySelector(".lbimg");setbg(im,b.dataset.lb);im.setAttribute("aria-label",(b.getAttribute("aria-label")||"Foto").replace("Perbesar ",""));lb.showModal()}});
   lb.addEventListener("click",function(){lb.close()});
+  var fmt=function(s){s=Math.floor(s||0);return Math.floor(s/60)+":"+("0"+s%60).slice(-2)};
+  document.querySelectorAll(".vp").forEach(function(box){
+    var v=box.querySelector("video"),pp=box.querySelector(".vpp"),big=box.querySelector(".vbig"),sk=box.querySelector(".vseek"),tm=box.querySelector(".vt"),mu=box.querySelector(".vmu"),fs=box.querySelector(".vfs");
+    var toggle=function(){if(v.paused){var p=v.play();if(p&&p.catch)p.catch(function(){})}else v.pause()};
+    pp.onclick=toggle;big.onclick=toggle;
+    v.addEventListener("play",function(){box.classList.add("play");pp.textContent="⏸";pp.setAttribute("aria-label","Jeda")});
+    v.addEventListener("pause",function(){box.classList.remove("play");pp.textContent="▶";pp.setAttribute("aria-label","Putar")});
+    v.addEventListener("loadedmetadata",function(){tm.textContent="0:00 / "+fmt(v.duration)});
+    v.addEventListener("timeupdate",function(){if(v.duration)sk.value=Math.round(v.currentTime/v.duration*1000);tm.textContent=fmt(v.currentTime)+" / "+fmt(v.duration)});
+    sk.oninput=function(){if(v.duration)v.currentTime=sk.value/1000*v.duration};
+    mu.onclick=function(){v.muted=!v.muted;mu.textContent=v.muted?"🔇":"🔊";mu.setAttribute("aria-label",v.muted?"Nyalakan suara":"Bisukan")};
+    fs.onclick=function(){
+      if(document.fullscreenElement||document.webkitFullscreenElement){(document.exitFullscreen||document.webkitExitFullscreen).call(document)}
+      else if(box.requestFullscreen)box.requestFullscreen();
+      else if(box.webkitRequestFullscreen)box.webkitRequestFullscreen();
+      else if(v.webkitEnterFullscreen)v.webkitEnterFullscreen()};
+  });
   /* Hambatan unduh: blokir menu klik-kanan/tekan-lama pada media */
   document.addEventListener("contextmenu",function(e){
     if(e.target.closest&&e.target.closest(".galeri,.vid,.lbimg,.hero-foto,.kartu .gambar,.avatar,.brand"))e.preventDefault()});
