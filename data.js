@@ -172,6 +172,9 @@ const SITE = {
         "foto/1797153129791-img-20261212-213308.jpg",
         "foto/1797153148015-img-20261212-213254.jpg",
         "foto/1797153191467-img-20261212-213258.jpg"
+      ],
+      "video": [
+        "video/1797227396459-vid-20261212-wa0009.mp4"
       ]
     },
     {
@@ -182,7 +185,8 @@ const SITE = {
         "foto/1796803846143-img-20261209-wa0001.jpg",
         "foto/1796803860506-img-20261209-wa0003.jpg",
         "foto/1796803868969-img-20261209-wa0000.jpg"
-      ]
+      ],
+      "video": []
     },
     {
       "tanggal": "2026-10-17",
@@ -191,7 +195,8 @@ const SITE = {
       "foto": "",
       "galeri": [
         "foto/1796087819358-img-20261127-215047.jpg"
-      ]
+      ],
+      "video": []
     },
     {
       "judul": "Diskusi Dengan Aparatur Desa Lenggahjaya ",
@@ -201,27 +206,31 @@ const SITE = {
         "foto/1796397350612-img-20261201-wa0035.jpg",
         "foto/1796397417267-img-20261201-wa0032.jpg",
         "foto/1796397430467-img-20261201-wa0034.jpg"
-      ]
+      ],
+      "video": []
     },
     {
       "tanggal": "2026-11-15",
       "judul": "Pelatihan Pembuatan Pakan Fermentasi",
       "deskripsi": "Anggota belajar membuat pakan fermentasi dari limbah pertanian untuk menekan biaya pakan.",
       "foto": "",
-      "galeri": []
+      "galeri": [],
+      "video": []
     },
     {
       "tanggal": "2026-11-27",
       "judul": "Musyawarah Pembentukan Pengurus",
       "deskripsi": "musyawarah pembentukan organisasi dan memilih pengurus periode 2026-2029",
       "foto": "",
-      "galeri": []
+      "galeri": [],
+      "video": []
     },
     {
       "judul": "",
       "tanggal": "2026-12-13",
       "deskripsi": "",
-      "galeri": []
+      "galeri": [],
+      "video": []
     }
   ],
   "portofolio": [
