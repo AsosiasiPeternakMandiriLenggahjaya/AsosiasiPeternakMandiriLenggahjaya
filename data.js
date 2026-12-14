@@ -174,7 +174,8 @@ const SITE = {
         "foto/1797153191467-img-20261212-213258.jpg"
       ],
       "video": [
-        "video/1797227396459-vid-20261212-wa0009.mp4"
+        "video/1797227396459-vid-20261212-wa0009.mp4",
+        "video/1797229073381-vid-20261212-wa0010.mp4"
       ]
     },
     {
@@ -258,31 +259,41 @@ const SITE = {
       "judul": "Kerangka Kerja Tahun 2027",
       "deskripsi": "Pendampingan mencatat biaya dan hasil ternak.",
       "waktu": "2027",
-      "status": "Berjalan"
+      "status": "Berjalan",
+      "galeri": [],
+      "video": []
     },
     {
       "judul": "Pelatihan Rutin Peternak",
       "deskripsi": "Pelatihan setiap triwulan tentang pakan, kesehatan, dan manajemen kandang.",
       "waktu": "Setiap triwulan 2027",
-      "status": "Direncanakan"
+      "status": "Direncanakan",
+      "galeri": [],
+      "video": []
     },
     {
       "judul": "Koperasi Pakan Bersama",
       "deskripsi": "Pembelian pakan secara kolektif agar harga lebih murah bagi anggota.",
       "waktu": "2027",
-      "status": "Direncanakan"
+      "status": "Direncanakan",
+      "galeri": [],
+      "video": []
     },
     {
       "judul": "Pembelian Kolektif DOC Ayam Kampung Ullu ,KUB",
       "waktu": "8 Desember 2026",
       "status": "Direncanakan",
-      "deskripsi": "Budidaya Ayam Kampung Ullu 300 ekor mulai dari Doc sampe masa Panen 45 hari,Dan pemasaran Hasil Panen"
+      "deskripsi": "Budidaya Ayam Kampung Ullu 300 ekor mulai dari Doc sampe masa Panen 45 hari,Dan pemasaran Hasil Panen",
+      "galeri": [],
+      "video": []
     },
     {
       "judul": "Mock up Kandang Contoh",
       "waktu": "Januari 2027",
       "status": "Direncanakan",
-      "deskripsi": "Pembuatan Kandang Contoh untuk di kembangkan Di Anggota "
+      "deskripsi": "Pembuatan Kandang Contoh untuk di kembangkan Di Anggota ",
+      "galeri": [],
+      "video": []
     }
   ],
   "kontak": {
