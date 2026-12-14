@@ -5,7 +5,7 @@ const SITE = {
   "tagline": "Peternak yang kuat dimulai dari kelompok yang saling menopang.",
   "lokasi": "Desa Lenggahjaya - Cabangbungin Bekasi",
   "logo": "foto/1797002763314-file-0000000079148211b2f15eb25.png",
-  "fotoUtama": "foto/1797002798471-file-0000000009088207b19de6519.png",
+  "fotoUtama": "foto/1797236286394-desain-tanpa-judul-2.png",
   "profil": {
     "sejarah": "Peternakan memiliki peluang untuk mendukung ketersediaan pangan serta menjadi sumber pendapatan masyarakat. Namun, peternak skala kecil sering menghadapi tantangan berupa fluktuasi harga pakan, keterbatasan modal kerja, akses bahan baku, pemasaran hasil produksi, dan keterbatasan informasi teknis.\nMelalui pembentukan Asosiasi Peternak  Mandiri, Lenggahjaya peternak diharapkan dapat mengembangkan kerja sama yang saling menguntungkan. Kegiatan kelompok tidak hanya berorientasi pada pengajuan bantuan, tetapi juga membangun aktivitas ekonomi yang dapat berjalan secara mandiri.\n",
     "visi": "•\tMenjadi wadah koordinasi dan peningkatan kapasitas peternak.\n•\tMendorong pembelian kebutuhan produksi secara kolektif.\n•\tMengembangkan pemasaran hasil peternakan secara terorganisasi.\n•\tMeningkatkan akses informasi, pelatihan, dan pendampingan.\n•\tMendorong kemitraan dan pengembangan usaha kelompok secara bertahap.",
@@ -223,13 +223,6 @@ const SITE = {
       "judul": "Musyawarah Pembentukan Pengurus",
       "deskripsi": "musyawarah pembentukan organisasi dan memilih pengurus periode 2026-2029",
       "foto": "",
-      "galeri": [],
-      "video": []
-    },
-    {
-      "judul": "",
-      "tanggal": "2026-12-13",
-      "deskripsi": "",
       "galeri": [],
       "video": []
     }
