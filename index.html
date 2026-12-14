@@ -78,6 +78,8 @@ h3.sub{font-size:1.3rem;margin:36px 0 14px}
 .galeri a{display:block;aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:var(--garis)}
 .galeri img{width:100%;height:100%;object-fit:cover;transition:transform .2s}
 .galeri a:hover img{transform:scale(1.05)}
+.vid{margin-top:12px;max-width:640px;aspect-ratio:16/9;border-radius:6px;overflow:hidden;background:#000}
+.vid iframe,.vid video{width:100%;height:100%;border:0;display:block;object-fit:contain}
 dialog.lb{border:0;background:transparent;max-width:96vw;max-height:96vh;padding:0;overflow:visible}
 dialog.lb::backdrop{background:rgba(20,28,16,.9)}
 dialog.lb img{max-width:96vw;max-height:84vh;border-radius:6px;display:block;margin:0 auto}
@@ -244,9 +246,16 @@ function main(){
 
   var gal=function(k){var a=(k.galeri||[]).slice();if(k.foto&&a.indexOf(k.foto)<0)a.unshift(k.foto);
     return a.length?'<div class="galeri">'+a.map(function(s,i){return '<a href="'+esc(s)+'" data-lb><img src="'+esc(s)+'" alt="Foto '+(i+1)+' kegiatan '+esc(k.judul)+'" loading="lazy"></a>'}).join("")+'</div>':""};
+  var vid=function(k){var a=k.video||[];if(typeof a==="string")a=[a];
+    return a.filter(Boolean).map(function(u){
+      var m=String(u).match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?(?:[^#]*&)?v=|shorts\/|embed\/|live\/))([\w-]{11})/);
+      if(m)return '<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/'+m[1]+'" title="Video kegiatan '+esc(k.judul)+'" loading="lazy" allow="encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>';
+      if(/\.(mp4|webm|ogg)(\?|$)/i.test(u)&&/^(https?:\/\/|video\/|foto\/)/.test(u))return '<div class="vid"><video controls preload="metadata" playsinline src="'+esc(u)+'"></video></div>';
+      if(/^https?:\/\//.test(u))return '<p><a href="'+esc(u)+'" target="_blank" rel="noopener">Tonton video ↗</a></p>';
+      return ""}).join("")};
   var keg=(SITE.kegiatan||[]).slice().sort(function(a,b){return String(b.tanggal).localeCompare(String(a.tanggal))});
   $("kegiatanList").innerHTML=daftar(keg,function(k){
-    return '<li><time datetime="'+esc(k.tanggal)+'">'+tgl(k.tanggal)+'</time><h3>'+esc(k.judul)+'</h3><p>'+esc(k.deskripsi)+'</p>'+gal(k)+'</li>'},"Belum ada kegiatan.");
+    return '<li><time datetime="'+esc(k.tanggal)+'">'+tgl(k.tanggal)+'</time><h3>'+esc(k.judul)+'</h3><p>'+esc(k.deskripsi)+'</p>'+gal(k)+vid(k)+'</li>'},"Belum ada kegiatan.");
 
   $("portoList").innerHTML=daftar(SITE.portofolio,function(p){
     return '<article class="kartu"><div class="gambar">'+(p.foto?foto(p.foto,p.judul):"🌾")+'</div><div class="isi">'+(p.tahun?'<span class="tahun">'+esc(p.tahun)+'</span>':"")+'<h3>'+esc(p.judul)+'</h3><p>'+esc(p.deskripsi)+'</p></div></article>'},"Portofolio belum diisi.");
