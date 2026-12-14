@@ -255,9 +255,9 @@ const SITE = {
   ],
   "programKerja": [
     {
-      "judul": "Pembukuan Sederhana Anggota",
+      "judul": "Kerangka Kerja Tahun 2027",
       "deskripsi": "Pendampingan mencatat biaya dan hasil ternak.",
-      "waktu": "2026",
+      "waktu": "2027",
       "status": "Berjalan"
     },
     {
@@ -273,7 +273,7 @@ const SITE = {
       "status": "Direncanakan"
     },
     {
-      "judul": "Pembelian Kolektif DOC Ayam Kampung Ullu",
+      "judul": "Pembelian Kolektif DOC Ayam Kampung Ullu ,KUB",
       "waktu": "8 Desember 2026",
       "status": "Direncanakan",
       "deskripsi": "Budidaya Ayam Kampung Ullu 300 ekor mulai dari Doc sampe masa Panen 45 hari,Dan pemasaran Hasil Panen"
