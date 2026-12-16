@@ -335,6 +335,11 @@ const SITE = {
       "judul": "AD/ART",
       "keterangan": "",
       "berkas": "dokumen/1797400803321-paket-pendirian-asosiasi-peternak-mandir.pdf"
+    },
+    {
+      "judul": "Pedoman Kerja Tahun 2027",
+      "keterangan": "",
+      "berkas": "dokumen/1797408293879-pedoman-apml-fungsi-pengurus-dan-program.pdf"
     }
   ],
   "pendaftaran": {
