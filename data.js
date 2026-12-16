@@ -38,47 +38,56 @@ const SITE = {
     {
       "nama": "Sadih M Farhan ",
       "jabatan": "Dewan Pembina",
-      "foto": ""
+      "foto": "",
+      "kelompok": "Pengurus Inti"
     },
     {
       "nama": "Saadih",
       "jabatan": "Dewan Penasehat ",
-      "foto": ""
+      "foto": "",
+      "kelompok": "Pengurus Inti"
     },
     {
       "nama": "Heri",
       "jabatan": "Ketua Umum",
-      "foto": "foto/1796012972262-img-20261129-wa0040.jpg"
+      "foto": "foto/1796012972262-img-20261129-wa0040.jpg",
+      "kelompok": "Pengurus Inti"
     },
     {
       "nama": "Ropih Ayani",
       "jabatan": "Wakil Ketua Umum",
-      "foto": "foto/1796015618220-img-20261129-wa0037.jpg"
+      "foto": "foto/1796015618220-img-20261129-wa0037.jpg",
+      "kelompok": "Pengurus Inti"
     },
     {
       "nama": "Didit Apriandi ",
       "jabatan": "Sekretaris Jenderal & SDM",
-      "foto": "foto/1796015676882-img-20261129-180711.jpg"
+      "foto": "foto/1796015676882-img-20261129-180711.jpg",
+      "kelompok": "Pengurus Inti"
     },
     {
       "nama": "Anton Hartono ",
       "jabatan": "Bendahara Umum ",
-      "foto": "foto/1796015842059-img-20261129-wa0000.jpg"
+      "foto": "foto/1796015842059-img-20261129-wa0000.jpg",
+      "kelompok": "Pengurus Inti"
     },
     {
       "nama": "Egi Setiawan",
       "jabatan": "Kordinator Bidang  Humas & Unggas",
-      "foto": "foto/1796113498135-img-20261201-152347.jpg"
+      "foto": "foto/1796113498135-img-20261201-152347.jpg",
+      "kelompok": "Pengurus Inti"
     },
     {
       "nama": "Tatang",
       "jabatan": "Kordinator Bidang Sarana & Pengadaan Pakan",
-      "foto": "foto/1796088074865-img-20261129-wa0016.jpg"
+      "foto": "foto/1796088074865-img-20261129-wa0016.jpg",
+      "kelompok": "Pengurus Inti"
     },
     {
       "nama": "M.Roya",
       "jabatan": "Kordinator Bidang Ruminansia ( Sapi,Kambing, )",
-      "foto": "foto/1796088087512-img-20261129-wa0007.jpg"
+      "foto": "foto/1796088087512-img-20261129-wa0007.jpg",
+      "kelompok": "Pengurus Inti"
     }
   ],
   "anggota": [
@@ -295,5 +304,20 @@ const SITE = {
     "email": "apmlenggahjaya@gmail.com",
     "instagram": "apmlenggahjaya ",
     "facebook": "https://www.facebook.com/profile.php?id=61597025437317"
-  }
+  },
+  "komoditas": [],
+  "kemitraan": [],
+  "informasi": [],
+  "berita": [],
+  "unduhan": [
+    {
+      "judul": "AD/ART",
+      "keterangan": "",
+      "berkas": "dokumen/1797400803321-paket-pendirian-asosiasi-peternak-mandir.pdf"
+    }
+  ],
+  "pendaftaran": {
+    "syarat": []
+  },
+  "peta": {}
 };
