@@ -21,10 +21,6 @@ const SITE = {
     ],
     "angka": [
       {
-        "label": "2026",
-        "nilai": "2026"
-      },
-      {
         "label": "Populasi Ternak",
         "nilai": "1000+"
       },
