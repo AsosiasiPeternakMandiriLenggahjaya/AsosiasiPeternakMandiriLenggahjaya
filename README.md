@@ -87,6 +87,19 @@ Token adalah "kunci" agar dashboard boleh mengubah repository Anda.
 
 ## Perlindungan media (foto dan video)
 
-Situs sudah dipasang hambatan agar foto dan video tidak mudah diunduh: klik kanan dan tekan-lama dinonaktifkan pada media, foto tidak bisa diseret, foto kegiatan tidak punya tautan langsung, video tidak punya tombol unduh, dan foto tidak diindeks Google Images.
+Situs sudah dipasang hambatan agar foto dan video tidak mudah diunduh: klik kanan dan tekan-lama dinonaktifkan pada media, foto tidak bisa diseret, foto kegiatan tidak punya tautan langsung, video file memakai kontrol sendiri tanpa menu bawaan browser (tidak ada tombol unduh), dan foto tidak diindeks Google Images.
 
 Batasannya: ini hanya menghalangi pengunjung biasa. Semua yang bisa dilihat di layar tetap bisa diambil lewat tangkapan layar atau alat pengembang browser. Selain itu, repository GitHub yang publik juga menampilkan isi folder `foto/` dan `video/` kepada siapa saja yang membukanya. Jangan mengunggah media yang benar-benar rahasia ke situs ini.
+
+---
+
+# Menu dan bagian situs
+
+Beranda, Profil, Organisasi, Anggota, Komoditas, Program Kerja, Kegiatan, Kemitraan, Informasi (bantuan dan berita), Portofolio, Unduhan, dan Kontak. Semuanya bisa diisi lewat dashboard admin pada tab dengan nama yang sama.
+
+- **Organisasi:** tiap orang dikelompokkan sebagai Pembina & Penasehat, Pengurus Inti, atau Kepala Bidang.
+- **Anggota:** ada kotak "Ingin bergabung?" dengan persyaratan. Tombolnya mengarah ke Google Form jika diisi, atau ke WhatsApp jika dikosongkan.
+- **Komoditas:** setiap bidang usaha punya kartu sendiri. Peta potensi muncul jika kode sematan Google Maps diisi.
+- **Kemitraan:** tampilkan hanya mitra yang sudah setuju namanya ditampilkan.
+- **Unduhan:** dokumen (PDF, Word, Excel) bisa diunggah lewat dashboard, maksimal 15 MB, atau ditautkan dari Google Drive. Semua orang bisa mengunduhnya, karena repository bersifat publik.
+- **Statistik** di bawah foto utama: jumlah anggota dan komoditas dihitung otomatis. Angka lain diisi di tab Profil.
