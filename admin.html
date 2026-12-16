@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Admin – APM Lenggahjaya</title>
+<title>Admin – APML</title>
 <style>
 :root{--h:#1d4a2c;--h2:#2f6b42;--j:#e4b33d;--r:#f1f5ea;--g:#d5dec8;--t:#26301f;--m:#5c6853;--bad:#a63a2b}
 *{box-sizing:border-box;margin:0}
@@ -114,10 +114,11 @@ var D=null,sha="",cfg={},dirty=false,busy=false,tab="umum",prev={},LF={};
 var HEAD="/* File ini dibuat oleh halaman admin. Boleh juga diedit manual. */\n";
 
 /* ---- struktur isian ---- */
+var IMGH="Boleh lebih dari satu foto. Foto pertama tampil paling depan.",VIDH="Tempel link YouTube (disarankan untuk video besar), atau unggah file MP4/WebM maksimal 20 MB.";
 var S=[
  {id:"umum",l:"Umum",f:[
   {k:"nama",l:"Nama asosiasi"},
-  {k:"singkatan",l:"Nama singkat",h:"Tampil di menu atas."},
+  {k:"singkatan",l:"Nama singkat",h:"Tampil di menu atas. Gunakan APML."},
   {k:"tagline",l:"Kalimat pembuka",t:"area"},
   {k:"lokasi",l:"Lokasi",h:"Tampil di bagian bawah halaman."},
   {k:"logo",l:"Logo",t:"img"},
@@ -126,36 +127,65 @@ var S=[
   {k:"profil.sejarah",l:"Sejarah",t:"area"},
   {k:"profil.visi",l:"Visi",t:"area"},
   {k:"profil.misi",l:"Misi",t:"strs"},
-  {k:"profil.angka",l:"Angka ringkas",t:"list",ti:"label",f:[
-    {k:"label",l:"Keterangan",h:"Contoh: Tahun berdiri"},{k:"nilai",l:"Angka",h:"Contoh: 2020"}]}]},
- {id:"pengurus",l:"Pengurus",f:[
-  {k:"pengurus",l:"Pengurus",t:"list",ti:"nama",f:[
-    {k:"nama",l:"Nama"},{k:"jabatan",l:"Jabatan"},{k:"foto",l:"Foto",t:"img"}]}]},
+  {k:"profil.angka",l:"Statistik (tampil di bawah foto utama)",t:"list",ti:"label",f:[
+    {k:"label",l:"Keterangan",h:"Contoh: Populasi ternak"},{k:"nilai",l:"Angka",h:"Contoh: 350+"}]}]},
+ {id:"pengurus",l:"Organisasi",f:[
+  {k:"pengurus",l:"Struktur organisasi",t:"list",ti:"nama",f:[
+    {k:"nama",l:"Nama"},{k:"jabatan",l:"Jabatan",h:"Contoh: Ketua, Bendahara, Kepala Bidang Humas"},
+    {k:"kelompok",l:"Kelompok",t:"sel",o:["Pengurus Inti","Pembina & Penasehat","Kepala Bidang"],d:"Pengurus Inti"},
+    {k:"foto",l:"Foto",t:"img"}]}]},
  {id:"anggota",l:"Anggota",f:[
   {k:"anggota",l:"Anggota",t:"list",ti:"nama",f:[
-    {k:"nama",l:"Nama"},{k:"ternak",l:"Jenis ternak"},{k:"foto",l:"Foto",t:"img"}]}]},
- {id:"kegiatan",l:"Kegiatan",f:[
-  {k:"kegiatan",l:"Kegiatan",t:"list",ti:"judul",f:[
-    {k:"judul",l:"Nama kegiatan"},{k:"tanggal",l:"Tanggal",t:"date"},
-    {k:"deskripsi",l:"Deskripsi",t:"area"},
-    {k:"galeri",l:"Foto kegiatan",t:"imgs",h:"Boleh lebih dari satu foto. Foto pertama tampil paling depan."},
-    {k:"video",l:"Video kegiatan",t:"strs",vid:true,h:"Tempel link YouTube (disarankan untuk video besar), atau unggah file MP4/WebM maksimal 20 MB."}]}]},
- {id:"portofolio",l:"Portofolio",f:[
-  {k:"portofolio",l:"Portofolio",t:"list",ti:"judul",f:[
-    {k:"judul",l:"Judul"},{k:"tahun",l:"Tahun"},
-    {k:"deskripsi",l:"Deskripsi",t:"area"},{k:"foto",l:"Foto",t:"img"}]}]},
+    {k:"nama",l:"Nama"},{k:"ternak",l:"Jenis ternak"},{k:"foto",l:"Foto",t:"img"}]},
+  {k:"pendaftaran.keterangan",l:"Ajakan bergabung",t:"area"},
+  {k:"pendaftaran.syarat",l:"Persyaratan anggota",t:"strs"},
+  {k:"pendaftaran.tautan",l:"Tautan formulir pendaftaran",h:"Contoh: link Google Form. Jika dikosongkan, tombol mengarah ke WhatsApp."}]},
+ {id:"komoditas",l:"Komoditas",f:[
+  {k:"komoditas",l:"Komoditas",t:"list",ti:"nama",f:[
+    {k:"nama",l:"Nama komoditas"},{k:"populasi",l:"Populasi atau jumlah",h:"Contoh: 500 ekor"},
+    {k:"deskripsi",l:"Deskripsi",t:"area"},{k:"foto",l:"Foto",t:"img"}]},
+  {k:"peta.keterangan",l:"Keterangan peta potensi",t:"area"},
+  {k:"peta.embed",l:"Kode sematan Google Maps",t:"area",h:"Di Google Maps: Bagikan → Sematkan peta → Salin HTML, lalu tempel di sini."}]},
  {id:"program",l:"Program Kerja",f:[
   {k:"programKerja",l:"Program kerja",t:"list",ti:"judul",f:[
     {k:"judul",l:"Nama program"},{k:"waktu",l:"Waktu pelaksanaan"},
     {k:"status",l:"Status",t:"sel",o:["Direncanakan","Berjalan","Selesai"],d:"Direncanakan"},
     {k:"deskripsi",l:"Deskripsi",t:"area"},
-    {k:"galeri",l:"Foto program",t:"imgs",h:"Boleh lebih dari satu foto. Foto pertama tampil paling depan."},
-    {k:"video",l:"Video program",t:"strs",vid:true,h:"Tempel link YouTube (disarankan untuk video besar), atau unggah file MP4/WebM maksimal 20 MB."}]}]},
+    {k:"galeri",l:"Foto program",t:"imgs",h:IMGH},
+    {k:"video",l:"Video program",t:"strs",vid:true,h:VIDH}]}]},
+ {id:"kegiatan",l:"Kegiatan",f:[
+  {k:"kegiatan",l:"Kegiatan",t:"list",ti:"judul",f:[
+    {k:"judul",l:"Nama kegiatan"},{k:"tanggal",l:"Tanggal",t:"date"},
+    {k:"deskripsi",l:"Deskripsi",t:"area"},
+    {k:"galeri",l:"Foto kegiatan",t:"imgs",h:IMGH},
+    {k:"video",l:"Video kegiatan",t:"strs",vid:true,h:VIDH}]}]},
+ {id:"kemitraan",l:"Kemitraan",f:[
+  {k:"kemitraan",l:"Mitra dan instansi",t:"list",ti:"nama",f:[
+    {k:"nama",l:"Nama mitra",h:"Tampilkan hanya mitra yang sudah menyetujui."},
+    {k:"jenis",l:"Jenis",t:"sel",o:["Pemerintah","Perusahaan","Supplier pakan","Offtaker / pembeli","Lembaga lain"],d:"Pemerintah"},
+    {k:"deskripsi",l:"Bentuk kerja sama",t:"area"},{k:"logo",l:"Logo",t:"img"}]}]},
+ {id:"informasi",l:"Informasi",f:[
+  {k:"informasi",l:"Informasi dan bantuan",t:"list",ti:"judul",f:[
+    {k:"judul",l:"Judul"},
+    {k:"kategori",l:"Kategori",t:"sel",o:["Bantuan bibit","Bantuan pakan","Program pemerintah","Pelatihan","Pengajuan proposal","Lainnya"],d:"Bantuan bibit"},
+    {k:"deskripsi",l:"Deskripsi",t:"area"},{k:"tautan",l:"Tautan selengkapnya",h:"Alamat lengkap diawali https://. Boleh dikosongkan."}]},
+  {k:"berita",l:"Berita dan artikel",t:"list",ti:"judul",f:[
+    {k:"judul",l:"Judul"},{k:"tanggal",l:"Tanggal",t:"date"},
+    {k:"ringkasan",l:"Ringkasan",t:"area"},{k:"isi",l:"Isi lengkap",t:"area"},{k:"foto",l:"Foto",t:"img"}]}]},
+ {id:"portofolio",l:"Portofolio",f:[
+  {k:"portofolio",l:"Portofolio",t:"list",ti:"judul",f:[
+    {k:"judul",l:"Judul"},{k:"tahun",l:"Tahun"},
+    {k:"deskripsi",l:"Deskripsi",t:"area"},{k:"foto",l:"Foto",t:"img"}]}]},
+ {id:"unduhan",l:"Unduhan",f:[
+  {k:"unduhan",l:"Dokumen",t:"list",ti:"judul",f:[
+    {k:"judul",l:"Nama dokumen",h:"Contoh: AD/ART, SK Kepengurusan, Formulir Pendaftaran"},
+    {k:"keterangan",l:"Keterangan",t:"area"},
+    {k:"berkas",l:"Berkas",t:"doc",h:"Unggah PDF/Word/Excel (maks. 15 MB) atau tempel tautan Google Drive. Berkas dapat diunduh siapa saja."}]}]},
  {id:"kontak",l:"Kontak",f:[
   {k:"kontak.alamat",l:"Alamat",t:"area"},
   {k:"kontak.whatsapp",l:"Nomor WhatsApp",h:"Awali 62, tanpa 0 dan tanpa spasi. Contoh: 6281234567890"},
   {k:"kontak.email",l:"Email"},
-  {k:"kontak.instagram",l:"Instagram",h:"Tanpa @. Contoh: apm.lenggahjaya"},
+  {k:"kontak.instagram",l:"Instagram",h:"Tanpa @. Contoh: apml.lenggahjaya"},
   {k:"kontak.facebook",l:"Alamat halaman Facebook",h:"Alamat lengkap, diawali https://"}]}
 ];
 
@@ -192,6 +222,7 @@ function field(f,base){
  if(t==="sel")return '<label class="fl">'+esc(f.l)+'<select data-p="'+p+'">'+f.o.map(function(o){return '<option'+(o===v?" selected":"")+'>'+esc(o)+'</option>'}).join("")+'</select></label>';
  if(t==="img"){var src=v?(prev[v]||v):"";
   return '<div class="fl">'+esc(f.l)+'<div class="img">'+(src?'<img src="'+esc(src)+'" alt="">':'<span>Belum ada foto</span>')+'<div><label class="btn s ghost">'+(v?"Ganti foto":"Pilih foto")+'<input type="file" accept="image/*" hidden data-img="'+p+'"></label>'+(v?'<button type="button" class="btn s ghost" data-act="rmimg" data-p="'+p+'">Hapus</button>':"")+'</div></div></div>'}
+ if(t==="doc")return '<div class="fl">'+esc(f.l)+'<div class="row"><input data-p="'+p+'" value="'+esc(v)+'" placeholder="Alamat berkas atau tautan Google Drive"><label class="btn s ghost">Unggah<input type="file" accept=".pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.jpg,.jpeg,.png" hidden data-doc="'+p+'"></label></div>'+h+'</div>';
  if(t==="imgs"){a=v||[];
   return '<div class="fl">'+esc(f.l)+(a.length?'<div class="gal">'+a.map(function(x,i){return '<div class="gi"><img src="'+esc(prev[x]||x)+'" alt="">'+ctl(p,i,a.length,true)+'</div>'}).join("")+'</div>':'<div class="kosong" style="margin-top:6px">Belum ada foto.</div>')+'<label class="btn s ghost">+ Tambah foto<input type="file" accept="image/*" multiple hidden data-imgs="'+p+'"></label>'+(f.h?"<small>"+esc(f.h)+"</small>":"")+'</div>'}
  if(t==="strs"){a=v||[];
@@ -228,7 +259,7 @@ $("#panel").addEventListener("change",function(e){
  var d=e.target.dataset||{},f=e.target.files;
  if(e.target.type!=="file"||!f||!f.length)return;
  var list=Array.from(f);e.target.value="";
- if(d.img)upimg([list[0]],d.img,false);else if(d.imgs)upimg(list,d.imgs,true);else if(d.vid)upvid(list[0],d.vid)});
+ if(d.img)upimg([list[0]],d.img,false);else if(d.imgs)upimg(list,d.imgs,true);else if(d.vid)upvid(list[0],d.vid);else if(d.doc)updoc(list[0],d.doc)});
 
 async function pushimg(file){
  var img=await new Promise(function(res,rej){var i=new Image();i.onload=function(){res(i)};i.onerror=function(){rej(new Error("File bukan gambar yang valid."))};i.src=URL.createObjectURL(file)});
@@ -266,6 +297,20 @@ async function upvid(file,p){
   toast("Video terunggah. Tekan Simpan perubahan untuk menerapkannya.","ok");
  }catch(e){toast(err(e),"bad")}
  busy=false;stat()}
+async function updoc(file,p){
+ if(busy)return;
+ var m=file.name.match(/\.[a-z0-9]{2,5}$/i),ext=m?m[0].toLowerCase():"";
+ if(!/^\.(pdf|docx?|xlsx?|pptx?|jpe?g|png)$/.test(ext)){toast("Format berkas tidak didukung. Gunakan PDF, Word, Excel, PowerPoint, atau gambar.","bad");return}
+ if(file.size>15*1024*1024){toast("Berkas terlalu besar (maks. 15 MB). Unggah ke Google Drive lalu tempel tautannya.","bad");return}
+ busy=true;stat();toast("Mengunggah berkas…");
+ try{
+  var url=await new Promise(function(res,rej){var r=new FileReader();r.onload=function(){res(r.result)};r.onerror=function(){rej(new Error("Gagal membaca berkas."))};r.readAsDataURL(file)});
+  var base=file.name.replace(/\.[^.]+$/,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,40)||"dokumen";
+  var name="dokumen/"+Date.now()+"-"+base+ext;
+  await gh("PUT",name,{message:"Unggah dokumen (admin)",content:url.split(",")[1],branch:cfg.b});
+  set(D,p,name);dirty=true;render();toast("Berkas terunggah. Tekan Simpan perubahan untuk menerapkannya.","ok");
+ }catch(e){toast(err(e),"bad")}
+ busy=false;stat()}
 async function save(){
  if(busy)return;busy=true;stat();toast("Menyimpan…");
  try{
@@ -282,6 +327,9 @@ function normalize(){
  D.profil=D.profil||{};D.profil.misi=D.profil.misi||[];D.profil.angka=D.profil.angka||[];
  ["pengurus","anggota","kegiatan","portofolio","programKerja"].forEach(function(k){D[k]=D[k]||[]});
  D.kontak=D.kontak||{};
+ ["komoditas","kemitraan","informasi","berita","unduhan"].forEach(function(k){D[k]=D[k]||[]});
+ D.pendaftaran=D.pendaftaran||{};D.pendaftaran.syarat=D.pendaftaran.syarat||[];D.peta=D.peta||{};
+ D.pengurus.forEach(function(p){if(!p.kelompok)p.kelompok="Pengurus Inti"});
  ["kegiatan","programKerja"].forEach(function(n){D[n].forEach(function(k){if(!Array.isArray(k.galeri))k.galeri=[];if(!Array.isArray(k.video))k.video=k.video?[k.video]:[];if(k.foto){if(k.galeri.indexOf(k.foto)<0)k.galeri.unshift(k.foto);delete k.foto}})})}
 $("#login").addEventListener("submit",async function(ev){
  ev.preventDefault();$("#lerr").textContent="";
