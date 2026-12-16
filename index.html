@@ -147,6 +147,12 @@ nav a{font-size:.88rem;padding:6px 8px}
 .peta iframe{width:100%;height:100%;border:0}
 details{margin-top:8px}summary{cursor:pointer;color:var(--hijau);font-weight:600}
 .prog .tombol{align-self:start;padding:6px 16px}
+.hero video.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-touch-callout:none}
+.hero.vbg::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,52,30,.9),rgba(18,52,30,.55));z-index:0}
+.hero.vbg .wrap{position:relative;z-index:1}
+.hero.vbg::after{z-index:1}
+.hero.sf .hero-foto{display:none}
+.hero.sf .wrap{grid-template-columns:1fr}
 .kosong{color:var(--redup);font-style:italic}
 @media(max-width:760px){
   .hero .wrap,.dua{grid-template-columns:1fr}
@@ -290,6 +296,18 @@ function main(){
   if(K.facebook)t+='<a class="tombol" href="'+esc(K.facebook)+'" target="_blank" rel="noopener">Facebook</a>';
   $("tautan").innerHTML=t;
   var safe=function(u){u=String(u||"").trim();return /^(https?:\/\/|[\w][\w\-\/.%]*$)/i.test(u)?u:""};
+  /* Video latar beranda: otomatis putar, bisu, mengulang */
+  var VB=safe(SITE.videoLatar),hero=document.querySelector(".hero");
+  var rm=window.matchMedia&&matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if(VB&&hero&&!rm){
+    var hv=document.createElement("video");
+    hv.className="bg";hv.src=VB;hv.muted=true;hv.defaultMuted=true;hv.loop=true;hv.autoplay=true;hv.playsInline=true;
+    hv.setAttribute("playsinline","");hv.setAttribute("muted","");hv.setAttribute("aria-hidden","true");hv.tabIndex=-1;
+    hv.setAttribute("disablepictureinpicture","");hv.setAttribute("controlslist","nodownload noremoteplayback");hv.preload="auto";
+    hero.insertBefore(hv,hero.firstChild);hero.classList.add("vbg");if(!SITE.fotoUtama)hero.classList.add("sf");
+    var go=function(){var p=hv.play();if(p&&p.catch)p.catch(function(){})};go();
+    if("IntersectionObserver" in window)new IntersectionObserver(function(en){en[0].isIntersecting?go():hv.pause()}).observe(hero);
+  }
   var grp=["Pembina & Penasehat","Pengurus Inti","Kepala Bidang"];
   $("organ").innerHTML=grp.map(function(g){
     var a=(SITE.pengurus||[]).filter(function(p){return (grp.indexOf(p.kelompok)<0?"Pengurus Inti":p.kelompok)===g});
@@ -349,7 +367,7 @@ function main(){
   });
   /* Hambatan unduh: blokir menu klik-kanan/tekan-lama pada media */
   document.addEventListener("contextmenu",function(e){
-    if(e.target.closest&&e.target.closest(".galeri,.vid,.lbimg,.hero-foto,.kartu .gambar,.avatar,.brand"))e.preventDefault()});
+    if(e.target.closest&&e.target.closest(".galeri,.vid,.lbimg,.hero-foto,.kartu .gambar,.avatar,.brand,.hero.vbg"))e.preventDefault()});
   document.addEventListener("dragstart",function(e){if(e.target.closest&&e.target.closest("img,video"))e.preventDefault()});
   $("footer").textContent="© "+new Date().getFullYear()+" "+SITE.nama+". "+(SITE.lokasi||"");
 }
