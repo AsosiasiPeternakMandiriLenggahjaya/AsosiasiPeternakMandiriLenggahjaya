@@ -319,5 +319,6 @@ const SITE = {
   "pendaftaran": {
     "syarat": []
   },
-  "peta": {}
+  "peta": {},
+  "videoLatar": "video/1797401624803-snapsave-app-2550632368747750-.mp4"
 };
