@@ -305,7 +305,14 @@ const SITE = {
     "instagram": "apmlenggahjaya ",
     "facebook": "https://www.facebook.com/profile.php?id=61597025437317"
   },
-  "komoditas": [],
+  "komoditas": [
+    {
+      "nama": "Ayam KUB",
+      "populasi": "500",
+      "deskripsi": "**AYAM KUB (Kampung Unggul Balitbangtan)**\n\nAyam KUB merupakan jenis ayam kampung unggul hasil pengembangan Badan Litbang Pertanian yang memiliki potensi produktivitas telur lebih tinggi dibandingkan ayam kampung biasa. Ayam KUB dikembangkan sebagai komoditas unggulan peternakan rakyat karena memiliki pertumbuhan yang baik, kemampuan adaptasi terhadap lingkungan, serta potensi produksi telur dan daging yang bernilai ekonomis.\n\nMelalui pengembangan komoditas Ayam KUB, APML (Asosiasi Peternak Mandiri Lenggahjaya) berkomitmen mendorong peningkatan produktivitas peternak, penguatan usaha peternakan mandiri, penyediaan sumber protein hewani, serta meningkatkan pendapatan dan kesejahteraan anggota melalui pengelolaan peternakan yang berkelanjutan.",
+      "foto": ""
+    }
+  ],
   "kemitraan": [],
   "informasi": [],
   "berita": [],
@@ -319,6 +326,9 @@ const SITE = {
   "pendaftaran": {
     "syarat": []
   },
-  "peta": {},
+  "peta": {
+    "keterangan": "",
+    "embed": "https://maps.app.goo.gl/XFwxNxhoimfJ7Wac6"
+  },
   "videoLatar": "video/1797401624803-snapsave-app-2550632368747750-.mp4"
 };
