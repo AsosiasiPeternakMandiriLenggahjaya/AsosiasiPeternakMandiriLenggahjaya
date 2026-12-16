@@ -122,7 +122,8 @@ var S=[
   {k:"tagline",l:"Kalimat pembuka",t:"area"},
   {k:"lokasi",l:"Lokasi",h:"Tampil di bagian bawah halaman."},
   {k:"logo",l:"Logo",t:"img"},
-  {k:"fotoUtama",l:"Foto utama di bagian atas",t:"img"}]},
+  {k:"fotoUtama",l:"Foto utama di bagian atas",t:"img"},
+  {k:"videoLatar",l:"Video latar beranda",t:"vid1",h:"Diputar otomatis, tanpa suara, dan berulang di belakang bagian atas halaman. Gunakan video pendek (10–20 detik), MP4, maksimal 20 MB; idealnya di bawah 8 MB agar cepat dimuat. Kosongkan untuk tanpa video."}]},
  {id:"profil",l:"Profil",f:[
   {k:"profil.sejarah",l:"Sejarah",t:"area"},
   {k:"profil.visi",l:"Visi",t:"area"},
@@ -222,6 +223,7 @@ function field(f,base){
  if(t==="sel")return '<label class="fl">'+esc(f.l)+'<select data-p="'+p+'">'+f.o.map(function(o){return '<option'+(o===v?" selected":"")+'>'+esc(o)+'</option>'}).join("")+'</select></label>';
  if(t==="img"){var src=v?(prev[v]||v):"";
   return '<div class="fl">'+esc(f.l)+'<div class="img">'+(src?'<img src="'+esc(src)+'" alt="">':'<span>Belum ada foto</span>')+'<div><label class="btn s ghost">'+(v?"Ganti foto":"Pilih foto")+'<input type="file" accept="image/*" hidden data-img="'+p+'"></label>'+(v?'<button type="button" class="btn s ghost" data-act="rmimg" data-p="'+p+'">Hapus</button>':"")+'</div></div></div>'}
+ if(t==="vid1")return '<div class="fl">'+esc(f.l)+'<div class="row"><input data-p="'+p+'" value="'+esc(v)+'" placeholder="Belum ada video"><label class="btn s ghost">Unggah video<input type="file" accept="video/*" hidden data-vid1="'+p+'"></label></div>'+h+'</div>';
  if(t==="doc")return '<div class="fl">'+esc(f.l)+'<div class="row"><input data-p="'+p+'" value="'+esc(v)+'" placeholder="Alamat berkas atau tautan Google Drive"><label class="btn s ghost">Unggah<input type="file" accept=".pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.jpg,.jpeg,.png" hidden data-doc="'+p+'"></label></div>'+h+'</div>';
  if(t==="imgs"){a=v||[];
   return '<div class="fl">'+esc(f.l)+(a.length?'<div class="gal">'+a.map(function(x,i){return '<div class="gi"><img src="'+esc(prev[x]||x)+'" alt="">'+ctl(p,i,a.length,true)+'</div>'}).join("")+'</div>':'<div class="kosong" style="margin-top:6px">Belum ada foto.</div>')+'<label class="btn s ghost">+ Tambah foto<input type="file" accept="image/*" multiple hidden data-imgs="'+p+'"></label>'+(f.h?"<small>"+esc(f.h)+"</small>":"")+'</div>'}
@@ -259,7 +261,7 @@ $("#panel").addEventListener("change",function(e){
  var d=e.target.dataset||{},f=e.target.files;
  if(e.target.type!=="file"||!f||!f.length)return;
  var list=Array.from(f);e.target.value="";
- if(d.img)upimg([list[0]],d.img,false);else if(d.imgs)upimg(list,d.imgs,true);else if(d.vid)upvid(list[0],d.vid);else if(d.doc)updoc(list[0],d.doc)});
+ if(d.img)upimg([list[0]],d.img,false);else if(d.imgs)upimg(list,d.imgs,true);else if(d.vid)upvid(list[0],d.vid);else if(d.doc)updoc(list[0],d.doc);else if(d.vid1)upvid(list[0],d.vid1,true)});
 
 async function pushimg(file){
  var img=await new Promise(function(res,rej){var i=new Image();i.onload=function(){res(i)};i.onerror=function(){rej(new Error("File bukan gambar yang valid."))};i.src=URL.createObjectURL(file)});
@@ -283,7 +285,7 @@ async function upimg(files,p,multi){
  }catch(e){if(n)render();toast(err(e),"bad")}
  busy=false;stat()}
 
-async function upvid(file,p){
+async function upvid(file,p,one){
  if(busy)return;
  if(!/mp4|webm/.test(file.type)){toast("Format video ini belum didukung. Gunakan MP4 atau WebM (video dari kamera HP Android biasanya sudah MP4). Untuk video lain, unggah ke YouTube lalu tempel linknya.","bad");return}
  if(file.size>20*1024*1024){toast("Video terlalu besar (maks 20 MB). Untuk video besar, unggah ke YouTube lalu tempel linknya.","bad");return}
@@ -293,7 +295,7 @@ async function upvid(file,p){
   var base=file.name.replace(/\.[^.]+$/,"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,30)||"video";
   var name="video/"+Date.now()+"-"+base+(/webm/.test(file.type)?".webm":".mp4");
   await gh("PUT",name,{message:"Unggah video (admin)",content:url.split(",")[1],branch:cfg.b});
-  var a=get(D,p);if(!a){a=[];set(D,p,a)}a.push(name);dirty=true;render();
+  if(one)set(D,p,name);else{var a=get(D,p);if(!a){a=[];set(D,p,a)}a.push(name)}dirty=true;render();
   toast("Video terunggah. Tekan Simpan perubahan untuk menerapkannya.","ok");
  }catch(e){toast(err(e),"bad")}
  busy=false;stat()}
