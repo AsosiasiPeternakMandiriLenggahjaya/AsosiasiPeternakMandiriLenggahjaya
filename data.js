@@ -340,6 +340,11 @@ const SITE = {
       "judul": "Pedoman Kerja Tahun 2027",
       "keterangan": "",
       "berkas": "dokumen/1797408293879-pedoman-apml-fungsi-pengurus-dan-program.pdf"
+    },
+    {
+      "judul": "SK Kepala Desa Lenggahjaya ",
+      "keterangan": "SK Kepala Desa Lenggahjaya dan Sk Domisil APML",
+      "berkas": "dokumen/1797472958378-camscanner-17-12-2026-08-58.pdf"
     }
   ],
   "pendaftaran": {
