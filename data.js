@@ -40,7 +40,7 @@ const SITE = {
     {
       "nama": "Saadih",
       "jabatan": "Dewan Penasehat ",
-      "foto": "",
+      "foto": "foto/1797478135923-file-00000000f15c81f897669d94b.png",
       "kelompok": "Pembina & Penasehat"
     },
     {
@@ -83,19 +83,25 @@ const SITE = {
       "nama": "Bambang Hemawan",
       "jabatan": "Kepala Bidang Sarana dan Prasarana",
       "kelompok": "Kepala Bidang",
-      "foto": ""
+      "foto": "foto/1797478171954-img-20261205-wa0033.jpg"
     },
     {
       "nama": "Imam Darmawan",
       "jabatan": "Wakil Kepala Bidang Sarana dan Prasarana",
       "kelompok": "Kepala Bidang",
-      "foto": ""
+      "foto": "foto/1797478193635-img-20261201-wa0009.jpg"
+    },
+    {
+      "nama": "Sugeng Prayitno ",
+      "jabatan": "Kepala Bidang Pemasaran dan Kemitraan ",
+      "kelompok": "Kepala Bidang",
+      "foto": "foto/1797478354838-img-20261129-wa0004.jpg"
     },
     {
       "nama": "Yusuf Permana ",
       "jabatan": "Kepala Bidang Bio Security dan Kesehatan Hewan",
       "kelompok": "Kepala Bidang",
-      "foto": ""
+      "foto": "foto/1797478215162-img-20261129-wa0031.jpg"
     },
     {
       "nama": "M.Roya",
@@ -107,19 +113,19 @@ const SITE = {
       "nama": "Ujang Kelana",
       "jabatan": "Kepala Bidang Unggas",
       "kelompok": "Kepala Bidang",
-      "foto": ""
+      "foto": "foto/1797478234460-img-20261204-wa0013.jpg"
     },
     {
       "nama": "Nanu Permana ",
       "jabatan": "Kepala Bidang  Budidaya Jangkrik",
       "kelompok": "Kepala Bidang",
-      "foto": ""
+      "foto": "foto/1797478263111-img-20261129-wa0010.jpg"
     },
     {
       "nama": "Asnan Kardiman",
       "jabatan": "Kepala Bidang Perikanan Air Tawar",
       "kelompok": "Kepala Bidang",
-      "foto": ""
+      "foto": "foto/1797478300078-img-20261129-wa0003.jpg"
     }
   ],
   "anggota": [
