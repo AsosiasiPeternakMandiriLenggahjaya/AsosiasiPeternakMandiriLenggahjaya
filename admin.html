@@ -177,11 +177,11 @@ var S=[
   {k:"portofolio",l:"Portofolio",t:"list",ti:"judul",f:[
     {k:"judul",l:"Judul"},{k:"tahun",l:"Tahun"},
     {k:"deskripsi",l:"Deskripsi",t:"area"},{k:"foto",l:"Foto",t:"img"}]}]},
- {id:"unduhan",l:"Unduhan",f:[
-  {k:"unduhan",l:"Dokumen",t:"list",ti:"judul",f:[
-    {k:"judul",l:"Nama dokumen",h:"Contoh: AD/ART, SK Kepengurusan, Formulir Pendaftaran"},
+ {id:"unduhan",l:"Dokumen",f:[
+  {k:"unduhan",l:"Dokumen (hanya baca)",t:"list",ti:"judul",f:[
+    {k:"judul",l:"Nama dokumen",h:"Contoh: AD/ART, SK Kepengurusan, Profil Organisasi"},
     {k:"keterangan",l:"Keterangan",t:"area"},
-    {k:"berkas",l:"Berkas",t:"doc",h:"Unggah PDF/Word/Excel (maks. 15 MB) atau tempel tautan Google Drive. Berkas dapat diunduh siapa saja."}]}]},
+    {k:"berkas",l:"Berkas",t:"doc",h:"Disarankan: tempel tautan Google Drive. Di Drive, buka Bagikan → Setelan, lalu matikan opsi unduh, cetak, dan salin untuk penonton. Alternatif: unggah PDF (maks. 15 MB). PDF yang diunggah tampil sebagai pembaca tanpa tombol unduh, tetapi berkasnya tetap tersimpan di repository publik."}]}]},
  {id:"kontak",l:"Kontak",f:[
   {k:"kontak.alamat",l:"Alamat",t:"area"},
   {k:"kontak.whatsapp",l:"Nomor WhatsApp",h:"Awali 62, tanpa 0 dan tanpa spasi. Contoh: 6281234567890"},
@@ -224,7 +224,7 @@ function field(f,base){
  if(t==="img"){var src=v?(prev[v]||v):"";
   return '<div class="fl">'+esc(f.l)+'<div class="img">'+(src?'<img src="'+esc(src)+'" alt="">':'<span>Belum ada foto</span>')+'<div><label class="btn s ghost">'+(v?"Ganti foto":"Pilih foto")+'<input type="file" accept="image/*" hidden data-img="'+p+'"></label>'+(v?'<button type="button" class="btn s ghost" data-act="rmimg" data-p="'+p+'">Hapus</button>':"")+'</div></div></div>'}
  if(t==="vid1")return '<div class="fl">'+esc(f.l)+'<div class="row"><input data-p="'+p+'" value="'+esc(v)+'" placeholder="Belum ada video"><label class="btn s ghost">Unggah video<input type="file" accept="video/*" hidden data-vid1="'+p+'"></label></div>'+h+'</div>';
- if(t==="doc")return '<div class="fl">'+esc(f.l)+'<div class="row"><input data-p="'+p+'" value="'+esc(v)+'" placeholder="Alamat berkas atau tautan Google Drive"><label class="btn s ghost">Unggah<input type="file" accept=".pdf,.doc,.docx,.xls,.xlsx,.ppt,.pptx,.jpg,.jpeg,.png" hidden data-doc="'+p+'"></label></div>'+h+'</div>';
+ if(t==="doc")return '<div class="fl">'+esc(f.l)+'<div class="row"><input data-p="'+p+'" value="'+esc(v)+'" placeholder="Alamat berkas atau tautan Google Drive"><label class="btn s ghost">Unggah<input type="file" accept=".pdf" hidden data-doc="'+p+'"></label></div>'+h+'</div>';
  if(t==="imgs"){a=v||[];
   return '<div class="fl">'+esc(f.l)+(a.length?'<div class="gal">'+a.map(function(x,i){return '<div class="gi"><img src="'+esc(prev[x]||x)+'" alt="">'+ctl(p,i,a.length,true)+'</div>'}).join("")+'</div>':'<div class="kosong" style="margin-top:6px">Belum ada foto.</div>')+'<label class="btn s ghost">+ Tambah foto<input type="file" accept="image/*" multiple hidden data-imgs="'+p+'"></label>'+(f.h?"<small>"+esc(f.h)+"</small>":"")+'</div>'}
  if(t==="strs"){a=v||[];
@@ -302,7 +302,7 @@ async function upvid(file,p,one){
 async function updoc(file,p){
  if(busy)return;
  var m=file.name.match(/\.[a-z0-9]{2,5}$/i),ext=m?m[0].toLowerCase():"";
- if(!/^\.(pdf|docx?|xlsx?|pptx?|jpe?g|png)$/.test(ext)){toast("Format berkas tidak didukung. Gunakan PDF, Word, Excel, PowerPoint, atau gambar.","bad");return}
+ if(ext!==".pdf"){toast("Hanya berkas PDF yang bisa dibaca di situs. Ubah dokumen ke PDF, atau tempel tautan Google Drive.","bad");return}
  if(file.size>15*1024*1024){toast("Berkas terlalu besar (maks. 15 MB). Unggah ke Google Drive lalu tempel tautannya.","bad");return}
  busy=true;stat();toast("Mengunggah berkas…");
  try{
