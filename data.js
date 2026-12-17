@@ -316,15 +316,33 @@ const SITE = {
     },
     {
       "nama": "Ayam Petelur Elba",
-      "populasi": "100",
+      "populasi": "+ 100",
       "deskripsi": "AYAM PETELUR ELBA\n\nAyam Elba merupakan salah satu jenis ayam lokal unggul yang dikembangkan untuk menghasilkan telur dengan potensi produktivitas yang baik. Ayam ini memiliki kemampuan adaptasi terhadap lingkungan pemeliharaan, sehingga berpotensi dikembangkan oleh peternak rakyat sebagai usaha peternakan produktif dan berkelanjutan.\n\nKomoditas ayam petelur Elba diarahkan pada kegiatan pembibitan, pemeliharaan indukan, produksi telur konsumsi, serta pengembangan populasi melalui sistem budidaya yang terencana. Dengan manajemen pakan, kesehatan ternak, dan tata kelola kandang yang baik, ayam Elba dapat menjadi salah satu sumber pendapatan bagi peternak.\n\nMelalui pengembangan komoditas ini, APML (Asosiasi Peternak Mandiri Lenggahjaya) berkomitmen mendorong diversifikasi usaha peternakan unggas, meningkatkan kemandirian peternak, memperkuat ketersediaan pangan hewani, serta membuka peluang ekonomi bagi masyarakat setempat.",
       "foto": ""
     },
     {
       "nama": "Bebek Petelur",
       "populasi": "1000+",
-      "deskripsi": "",
+      "deskripsi": "Bebek petelur merupakan salah satu komoditas unggulan Asosiasi Peternak Mandiri Lenggahjaya (APML) yang dikembangkan untuk menghasilkan telur bebek berkualitas secara berkelanjutan. Kegiatan usaha meliputi pemeliharaan bebek petelur, pengelolaan pakan, kesehatan ternak, serta peningkatan produktivitas dan kualitas telur.\n\nSaat ini, APML memiliki potensi pengembangan populasi sekitar 500 ekor bebek petelur yang diarahkan untuk memenuhi kebutuhan pasar telur bebek segar maupun produk olahan seperti telur asin.\n\nMelalui pengembangan komoditas ini, APML berkomitmen mendorong kemandirian peternak, meningkatkan pendapatan anggota, memperkuat ketahanan pangan, serta membuka peluang kemitraan dan pemasaran hasil peternakan di wilayah Kabupaten Bekasi dan sekitarnya.\n\nKategori Komoditas: Peternakan – Bebek Petelur\nPotensi Populasi: 500 ekor\nProduk Utama: Telur bebek segar dan telur asin\nWilayah Pengembangan: Desa Lenggahjaya, Kecamatan Cabangbungin, Kabupaten Bekasi.",
       "foto": "foto/1797474027514-img-20261206-172422.jpg"
+    },
+    {
+      "nama": "Kambing / Domba",
+      "populasi": "+ 50",
+      "deskripsi": "ambing dan domba merupakan salah satu komoditas peternakan yang dikembangkan oleh Asosiasi Peternak Mandiri Lenggahjaya (APML) sebagai bagian dari upaya meningkatkan potensi ekonomi peternakan masyarakat. Kegiatan usaha meliputi pembibitan, pemeliharaan, penggemukan, pengelolaan pakan, serta peningkatan kesehatan dan produktivitas ternak.\n\nSaat ini, APML memiliki potensi populasi lebih dari 10 ekor kambing dan domba yang menjadi bagian dari pengembangan usaha peternakan anggota.\n\nKomoditas ini memiliki peluang pasar yang cukup baik untuk memenuhi kebutuhan daging, hewan kurban, aqiqah, serta kebutuhan masyarakat lainnya. Melalui pengembangan sektor kambing dan domba, APML berupaya meningkatkan pendapatan peternak, memperluas jaringan pemasaran, membangun kemitraan usaha, dan mendorong kemandirian peternakan di wilayah Kabupaten Bekasi.\n\nKategori Komoditas: Peternakan – Kambing dan Domba\nPotensi Populasi: 10+ ekor\nJenis Usaha: Pembibitan, pembesaran, dan penggemukan\nProduk Utama: Kambing dan domba hidup\nPotensi Pasar: Daging, aqiqah, dan hewan kurban\nWilayah Pengembangan: Desa Lenggahjaya, Kecamatan Cabangbungin, Kabupaten Bekasi.",
+      "foto": ""
+    },
+    {
+      "nama": "Budidaya Jangkrik",
+      "populasi": "+ 2000",
+      "deskripsi": "Budidaya jangkrik merupakan salah satu sektor usaha potensial yang dikembangkan oleh Asosiasi Peternak Mandiri Lenggahjaya (APML) sebagai upaya diversifikasi usaha peternakan dan peningkatan ekonomi anggota. Kegiatan budidaya meliputi pembibitan, penetasan telur, pembesaran, pengelolaan pakan, pemeliharaan lingkungan kandang, hingga proses panen.\n\nJangkrik memiliki nilai ekonomis dan peluang pasar yang cukup menjanjikan, terutama sebagai pakan alami untuk burung kicau, ikan, reptil, serta berbagai kebutuhan usaha peternakan lainnya.\n\nMelalui pengembangan komoditas jangkrik, APML berupaya menciptakan peluang usaha produktif dengan modal yang relatif terjangkau, siklus budidaya yang relatif singkat, serta potensi pemasaran yang luas. Pengembangan ini diharapkan dapat menjadi sumber pendapatan tambahan bagi anggota sekaligus memperkuat sektor peternakan mandiri di wilayah Kabupaten Bekasi.\n\nKategori Komoditas: Peternakan – Budidaya Jangkrik\nJenis Usaha: Pembibitan, penetasan, pembesaran, dan panen\nProduk Utama: Jangkrik hidup dan telur jangkrik\nPotensi Pasar: Pakan burung, ikan, dan reptil\nWilayah Pengembangan: Desa Lenggahjaya, Kecamatan Cabangbungin, Kabupaten Bekasi.",
+      "foto": ""
+    },
+    {
+      "nama": "Budidaya Lele",
+      "populasi": "",
+      "deskripsi": "Budidaya pembesaran ikan lele merupakan salah satu sektor usaha perikanan air tawar yang dikembangkan oleh Asosiasi Peternak Mandiri Lenggahjaya (APML) sebagai upaya diversifikasi usaha dan peningkatan ekonomi anggota. Kegiatan budidaya meliputi penebaran benih, pengelolaan kolam, pemberian pakan, pengendalian kualitas air, pemantauan kesehatan ikan, hingga proses pemanenan.\n\nIkan lele memiliki nilai ekonomis dan peluang pasar yang cukup baik karena permintaannya relatif stabil serta banyak dibutuhkan oleh rumah tangga, pedagang ikan, warung pecel lele, rumah makan, dan pelaku usaha kuliner.\n\nMelalui pengembangan komoditas ini, APML berupaya mendorong kemandirian usaha perikanan anggota, meningkatkan produksi ikan konsumsi, membuka peluang kemitraan pemasaran, serta mendukung ketahanan pangan masyarakat di wilayah Kabupaten Bekasi dan sekitarnya.\n\nKategori Komoditas: Perikanan – Budidaya Air Tawar\nJenis Usaha: Pembesaran ikan lele\nKegiatan Utama: Penebaran benih, pemeliharaan, pembesaran, dan panen\nProduk Utama: Ikan lele konsumsi\nPotensi Pasar: Pedagang ikan, pasar tradisional, warung pecel lele, dan rumah makan\nWilayah Pengembangan: Desa Lenggahjaya, Kecamatan Cabangbungin, Kabupaten Bekasi.",
+      "foto": ""
     }
   ],
   "kemitraan": [],
