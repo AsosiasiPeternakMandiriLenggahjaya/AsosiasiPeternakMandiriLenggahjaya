@@ -306,13 +306,13 @@ const SITE = {
       "nama": "Ayam KUB",
       "populasi": "500",
       "deskripsi": "AYAM KUB (Kampung Unggul Balitbangtan)\n\nAyam KUB merupakan jenis ayam kampung unggul hasil pengembangan Badan Litbang Pertanian yang memiliki potensi produktivitas telur lebih tinggi dibandingkan ayam kampung biasa. Ayam KUB dikembangkan sebagai komoditas unggulan peternakan rakyat karena memiliki pertumbuhan yang baik, kemampuan adaptasi terhadap lingkungan, serta potensi produksi telur dan daging yang bernilai ekonomis.\n\nMelalui pengembangan komoditas Ayam KUB, APML (Asosiasi Peternak Mandiri Lenggahjaya) berkomitmen mendorong peningkatan produktivitas peternak, penguatan usaha peternakan mandiri, penyediaan sumber protein hewani, serta meningkatkan pendapatan dan kesejahteraan anggota melalui pengelolaan peternakan yang berkelanjutan.",
-      "foto": ""
+      "foto": "foto/1797473715017-img-20261203-233909.jpg"
     },
     {
       "nama": "Ayam Petelur Hy-Line Brown",
       "populasi": "500",
       "deskripsi": "AYAM PETELUR HY-LINE BROWN\n\nHy-Line Brown merupakan salah satu strain ayam petelur komersial unggulan yang dikenal memiliki kemampuan produksi telur tinggi, kualitas telur yang baik, serta tingkat adaptasi yang baik terhadap sistem pemeliharaan intensif.\n\nKomoditas ini dikembangkan untuk menghasilkan telur konsumsi secara berkelanjutan dengan memperhatikan manajemen pemeliharaan, kualitas pakan, kesehatan ternak, dan biosecurity kandang.\n\nMelalui pengembangan ayam petelur Hy-Line Brown, APML (Asosiasi Peternak Mandiri Lenggahjaya) berupaya meningkatkan produktivitas peternak lokal, memperkuat ketersediaan telur konsumsi, membuka peluang usaha peternakan, serta meningkatkan pendapatan dan kesejahteraan anggota.\n\nKomoditas ini menjadi salah satu sektor unggulan APML dalam mendukung ketahanan pangan dan penguatan ekonomi peternakan masyarakat.",
-      "foto": ""
+      "foto": "foto/1797473749505-img-20261214-wa0009.jpg"
     },
     {
       "nama": "Ayam Petelur Elba",
