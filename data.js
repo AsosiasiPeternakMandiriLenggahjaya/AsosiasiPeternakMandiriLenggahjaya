@@ -316,7 +316,7 @@ const SITE = {
     {
       "judul": "Pembelian Kolektif DOC Ayam Kampung Ullu ,KUB",
       "waktu": "8 Desember 2026",
-      "status": "Direncanakan",
+      "status": "Berjalan",
       "deskripsi": "Budidaya Ayam Kampung Ullu 300 ekor mulai dari Doc sampe masa Panen 45 hari,Dan pemasaran Hasil Panen",
       "galeri": [],
       "video": []
