@@ -343,7 +343,7 @@ const SITE = {
     },
     {
       "judul": "SK Kepala Desa Lenggahjaya ",
-      "keterangan": "SK Kepala Desa Lenggahjaya dan Sk Domisil APML",
+      "keterangan": "SK Kepala Desa Lenggahjaya dan Sk Domisil ",
       "berkas": "dokumen/1797472958378-camscanner-17-12-2026-08-58.pdf"
     }
   ],
