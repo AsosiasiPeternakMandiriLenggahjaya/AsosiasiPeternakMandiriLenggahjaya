@@ -34,7 +34,7 @@ const SITE = {
     {
       "nama": "Sadih M Farhan ",
       "jabatan": "Dewan Pembina",
-      "foto": "",
+      "foto": "foto/1797478775445-file-00000000d3748211a7429d82f.png",
       "kelompok": "Pembina & Penasehat"
     },
     {
