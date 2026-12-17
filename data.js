@@ -324,7 +324,7 @@ const SITE = {
       "nama": "Bebek Petelur",
       "populasi": "1000+",
       "deskripsi": "",
-      "foto": ""
+      "foto": "foto/1797474027514-img-20261206-172422.jpg"
     }
   ],
   "kemitraan": [],
