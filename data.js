@@ -35,13 +35,13 @@ const SITE = {
       "nama": "Sadih M Farhan ",
       "jabatan": "Dewan Pembina",
       "foto": "",
-      "kelompok": "Pengurus Inti"
+      "kelompok": "Pembina & Penasehat"
     },
     {
       "nama": "Saadih",
       "jabatan": "Dewan Penasehat ",
       "foto": "",
-      "kelompok": "Pengurus Inti"
+      "kelompok": "Pembina & Penasehat"
     },
     {
       "nama": "Heri",
@@ -69,21 +69,57 @@ const SITE = {
     },
     {
       "nama": "Egi Setiawan",
-      "jabatan": "Kordinator Bidang  Humas & Unggas",
+      "jabatan": "Kepala  Bidang  Humas ",
       "foto": "foto/1796113498135-img-20261201-152347.jpg",
-      "kelompok": "Pengurus Inti"
+      "kelompok": "Kepala Bidang"
     },
     {
       "nama": "Tatang",
-      "jabatan": "Kordinator Bidang Sarana & Pengadaan Pakan",
+      "jabatan": "Kepala Bidang Pengadaan Pakan",
       "foto": "foto/1796088074865-img-20261129-wa0016.jpg",
-      "kelompok": "Pengurus Inti"
+      "kelompok": "Kepala Bidang"
+    },
+    {
+      "nama": "Bambang Hemawan",
+      "jabatan": "Kepala Bidang Sarana dan Prasarana",
+      "kelompok": "Kepala Bidang",
+      "foto": ""
+    },
+    {
+      "nama": "Imam Darmawan",
+      "jabatan": "Wakil Kepala Bidang Sarana dan Prasarana",
+      "kelompok": "Kepala Bidang",
+      "foto": ""
+    },
+    {
+      "nama": "Yusuf Permana ",
+      "jabatan": "Kepala Bidang Bio Security dan Kesehatan Hewan",
+      "kelompok": "Kepala Bidang",
+      "foto": ""
     },
     {
       "nama": "M.Roya",
-      "jabatan": "Kordinator Bidang Ruminansia ( Sapi,Kambing, )",
+      "jabatan": "Kepala Bidang Ruminansia ( Sapi,Kambing, )",
       "foto": "foto/1796088087512-img-20261129-wa0007.jpg",
-      "kelompok": "Pengurus Inti"
+      "kelompok": "Kepala Bidang"
+    },
+    {
+      "nama": "Ujang Kelana",
+      "jabatan": "Kepala Bidang Unggas",
+      "kelompok": "Kepala Bidang",
+      "foto": ""
+    },
+    {
+      "nama": "Nanu Permana ",
+      "jabatan": "Kepala Bidang  Budidaya Jangkrik",
+      "kelompok": "Kepala Bidang",
+      "foto": ""
+    },
+    {
+      "nama": "Asnan Kardiman",
+      "jabatan": "Kepala Bidang Perikanan Air Tawar",
+      "kelompok": "Kepala Bidang",
+      "foto": ""
     }
   ],
   "anggota": [
