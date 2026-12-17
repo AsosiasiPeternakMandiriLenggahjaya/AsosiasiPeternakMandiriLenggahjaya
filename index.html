@@ -147,6 +147,16 @@ nav a{font-size:.88rem;padding:6px 8px}
 .peta iframe{width:100%;height:100%;border:0}
 details{margin-top:8px}summary{cursor:pointer;color:var(--hijau);font-weight:600}
 .prog .tombol{align-self:start;padding:6px 16px}
+.prog button.tombol,dialog.rd .tombol{border:0;font:inherit;font-weight:600;cursor:pointer}
+dialog.rd{width:min(960px,96vw);height:92vh;border:0;border-radius:8px;padding:0;overflow:hidden}
+dialog.rd[open]{display:flex;flex-direction:column}
+dialog.rd::backdrop{background:rgba(20,28,16,.9)}
+.rdh{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 14px;background:var(--hijau);color:#fff}
+.rdh .tombol{padding:6px 16px}
+.rdb{flex:1;overflow:auto;background:#e9eee2;padding:8px;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none}
+.rdb.fr{padding:0;overflow:hidden}
+.rdb iframe{width:100%;height:100%;border:0}
+@media print{#unduhan,dialog.rd{display:none!important}}
 .hero video.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none;-webkit-touch-callout:none}
 .hero.vbg::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(18,52,30,.9),rgba(18,52,30,.55));z-index:0}
 .hero.vbg .wrap{position:relative;z-index:1}
@@ -172,7 +182,7 @@ details{margin-top:8px}summary{cursor:pointer;color:var(--hijau);font-weight:600
         <li><a href="#atas">Beranda</a></li><li><a href="#profil">Profil</a></li><li><a href="#organisasi">Organisasi</a></li>
         <li><a href="#anggota">Anggota</a></li><li><a href="#komoditas">Komoditas</a></li><li><a href="#program">Program Kerja</a></li>
         <li><a href="#kegiatan">Kegiatan</a></li><li><a href="#kemitraan">Kemitraan</a></li><li><a href="#informasi">Informasi</a></li>
-        <li><a href="#portofolio">Portofolio</a></li><li><a href="#unduhan">Unduhan</a></li><li><a href="#kontak">Kontak</a></li>
+        <li><a href="#portofolio">Portofolio</a></li><li><a href="#unduhan">Dokumen</a></li><li><a href="#kontak">Kontak</a></li>
       </ul>
     </nav>
   </div>
@@ -229,13 +239,14 @@ details{margin-top:8px}summary{cursor:pointer;color:var(--hijau);font-weight:600
   <section id="portofolio"><div class="wrap"><h2>Portofolio</h2><p class="lead">Hasil kerja dan capaian asosiasi.</p>
     <div class="kartu-grid" id="portoList"></div></div></section>
 
-  <section id="unduhan"><div class="wrap"><h2>Unduhan Dokumen</h2><p class="lead">Dokumen organisasi yang dapat diunduh.</p>
+  <section id="unduhan"><div class="wrap"><h2>Dokumen Organisasi</h2><p class="lead">Dokumen dapat dibaca langsung di halaman ini dan tidak disediakan untuk diunduh.</p>
     <div class="program" id="unduhList"></div></div></section>
 
   <section id="kontak" class="kontak"><div class="wrap"><h2>Kontak</h2><p id="alamat"></p><div id="tautan"></div></div></section>
 </main>
 
 <footer><div class="wrap" id="footer"></div></footer>
+<dialog class="rd" id="rd" aria-label="Pembaca dokumen"><div class="rdh"><b class="rdt"></b><button type="button" class="tombol rdx">Tutup</button></div><div class="rdb"></div></dialog>
 <dialog class="lb" id="lb" aria-label="Foto"><div class="lbimg" role="img" aria-label="Foto"></div><button type="button" class="tombol">Tutup</button></dialog>
 
 <script>
@@ -331,8 +342,36 @@ function main(){
   var BR=(SITE.berita||[]).slice().sort(function(a,b){return String(b.tanggal).localeCompare(String(a.tanggal))});
   $("beritaList").innerHTML=daftar(BR,function(b){
     return '<article class="kartu"><div class="gambar">'+(b.foto?foto(b.foto,b.judul):"📰")+'</div><div class="isi"><span class="tahun">'+tgl(b.tanggal)+'</span><h3>'+esc(b.judul)+'</h3><p>'+esc(b.ringkasan)+'</p>'+(b.isi?'<details><summary>Baca selengkapnya</summary><p>'+esc(b.isi).replace(/\n/g,"<br>")+'</p></details>':"")+'</div></article>'},"Belum ada berita.");
-  $("unduhList").innerHTML=daftar(SITE.unduhan,function(u){var l=safe(u.berkas);
-    return '<article class="prog"><h3>'+esc(u.judul)+'</h3>'+(l?'<a class="tombol" href="'+esc(l)+'" target="_blank" rel="noopener" download>Unduh</a>':'<span class="status">Segera</span>')+'<p>'+esc(u.keterangan)+'</p></article>'},"Belum ada dokumen.");
+  var kind=function(l){var s=String(l),m=s.match(/drive\.google\.com\/file\/d\/([\w-]+)/)||s.match(/drive\.google\.com\/open\?id=([\w-]+)/);
+    if(m)return {t:"fr",u:"https://drive.google.com/file/d/"+m[1]+"/preview"};
+    m=s.match(/docs\.google\.com\/(document|spreadsheets|presentation)\/d\/([\w-]+)/);
+    if(m)return {t:"fr",u:"https://docs.google.com/"+m[1]+"/d/"+m[2]+"/preview"};
+    return /\.pdf(\?|#|$)/i.test(s)?{t:"pdf",u:s}:{t:"ext",u:s}};
+  $("unduhList").innerHTML=daftar(SITE.unduhan,function(u,i){var l=safe(u.berkas),k=l&&kind(l);
+    return '<article class="prog"><h3>'+esc(u.judul)+'</h3>'+(!l?'<span class="status">Segera</span>':k.t==="ext"?'<a class="tombol" href="'+esc(l)+'" target="_blank" rel="noopener">Buka ↗</a>':'<button type="button" class="tombol" data-baca="'+i+'">Baca dokumen</button>')+'<p>'+esc(u.keterangan)+'</p></article>'},"Belum ada dokumen.");
+  var pdfLib=null;
+  var loadPdf=function(){return pdfLib||(pdfLib=new Promise(function(res,rej){
+    var s=document.createElement("script"),base="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/";
+    s.src=base+"pdf.min.js";
+    s.onload=function(){pdfjsLib.GlobalWorkerOptions.workerSrc=URL.createObjectURL(new Blob(['importScripts("'+base+'pdf.worker.min.js");'],{type:"text/javascript"}));res(pdfjsLib)};
+    s.onerror=rej;document.head.appendChild(s)}))};
+  var bacaPdf=async function(url,box){
+    var lib=await loadPdf(),doc=await lib.getDocument({url:url}).promise;box.innerHTML="";
+    for(var i=1;i<=doc.numPages;i++){
+      var pg=await doc.getPage(i),w=box.clientWidth-16||600,sc=w/pg.getViewport({scale:1}).width;
+      var vp=pg.getViewport({scale:sc*Math.min(window.devicePixelRatio||1,2)}),c=document.createElement("canvas");
+      c.width=vp.width;c.height=vp.height;c.style.cssText="width:100%;display:block;margin-bottom:8px;background:#fff";
+      box.appendChild(c);await pg.render({canvasContext:c.getContext("2d"),viewport:vp}).promise}};
+  var rd=$("rd"),rb=rd.querySelector(".rdb");
+  var open=function(){if(rd.showModal)rd.showModal();else rd.setAttribute("open","")};
+  document.addEventListener("click",function(e){var b=e.target.closest("[data-baca]");if(!b)return;
+    var u=SITE.unduhan[+b.dataset.baca],k=kind(safe(u.berkas));
+    rd.querySelector(".rdt").textContent=u.judul;rb.innerHTML="";rb.classList.toggle("fr",k.t==="fr");
+    if(k.t==="fr"){var f=document.createElement("iframe");f.src=k.u;f.title=u.judul;rb.appendChild(f);open()}
+    else{rb.innerHTML='<p class="kosong" style="padding:16px">Memuat dokumen…</p>';open();
+      bacaPdf(new URL(k.u,location.href).href,rb).catch(function(){rb.innerHTML='<p class="kosong" style="padding:16px">Dokumen tidak dapat dimuat. Coba lagi nanti.</p>'})}});
+  rd.querySelector(".rdx").addEventListener("click",function(){rd.close()});
+  rd.addEventListener("close",function(){rb.innerHTML=""});
 
   var mb=$("menuBtn"),mn=$("menu");
   mb.addEventListener("click",function(){var o=mn.classList.toggle("buka");mb.setAttribute("aria-expanded",o)});
@@ -367,7 +406,7 @@ function main(){
   });
   /* Hambatan unduh: blokir menu klik-kanan/tekan-lama pada media */
   document.addEventListener("contextmenu",function(e){
-    if(e.target.closest&&e.target.closest(".galeri,.vid,.lbimg,.hero-foto,.kartu .gambar,.avatar,.brand,.hero.vbg"))e.preventDefault()});
+    if(e.target.closest&&e.target.closest(".galeri,.vid,.lbimg,.hero-foto,.kartu .gambar,.avatar,.brand,.hero.vbg,.rdb"))e.preventDefault()});
   document.addEventListener("dragstart",function(e){if(e.target.closest&&e.target.closest("img,video"))e.preventDefault()});
   $("footer").textContent="© "+new Date().getFullYear()+" "+SITE.nama+". "+(SITE.lokasi||"");
 }
