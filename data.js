@@ -381,7 +381,14 @@ const SITE = {
       "foto": ""
     }
   ],
-  "kemitraan": [],
+  "kemitraan": [
+    {
+      "nama": "Shaka PS",
+      "jenis": "Perusahaan",
+      "deskripsi": "Penyediaan  DOC dan Pembelian Hasil Panen Anggota",
+      "logo": ""
+    }
+  ],
   "informasi": [],
   "berita": [],
   "unduhan": [
