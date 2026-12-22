@@ -360,7 +360,7 @@ const SITE = {
       "nama": "Ayam Petelur Elba",
       "populasi": "+ 100",
       "deskripsi": "AYAM PETELUR ELBA\n\nAyam Elba merupakan salah satu jenis ayam lokal unggul yang dikembangkan untuk menghasilkan telur dengan potensi produktivitas yang baik. Ayam ini memiliki kemampuan adaptasi terhadap lingkungan pemeliharaan, sehingga berpotensi dikembangkan oleh peternak rakyat sebagai usaha peternakan produktif dan berkelanjutan.\n\nKomoditas ayam petelur Elba diarahkan pada kegiatan pembibitan, pemeliharaan indukan, produksi telur konsumsi, serta pengembangan populasi melalui sistem budidaya yang terencana. Dengan manajemen pakan, kesehatan ternak, dan tata kelola kandang yang baik, ayam Elba dapat menjadi salah satu sumber pendapatan bagi peternak.\n\nMelalui pengembangan komoditas ini, APML (Asosiasi Peternak Mandiri Lenggahjaya) berkomitmen mendorong diversifikasi usaha peternakan unggas, meningkatkan kemandirian peternak, memperkuat ketersediaan pangan hewani, serta membuka peluang ekonomi bagi masyarakat setempat.",
-      "foto": ""
+      "foto": "foto/1797918509100-img-20261219-202132.jpg"
     },
     {
       "nama": "Bebek Petelur",
@@ -372,7 +372,7 @@ const SITE = {
       "nama": "Kambing / Domba",
       "populasi": "+ 50",
       "deskripsi": "ambing dan domba merupakan salah satu komoditas peternakan yang dikembangkan oleh Asosiasi Peternak Mandiri Lenggahjaya (APML) sebagai bagian dari upaya meningkatkan potensi ekonomi peternakan masyarakat. Kegiatan usaha meliputi pembibitan, pemeliharaan, penggemukan, pengelolaan pakan, serta peningkatan kesehatan dan produktivitas ternak.\n\nSaat ini, APML memiliki potensi populasi lebih dari 10 ekor kambing dan domba yang menjadi bagian dari pengembangan usaha peternakan anggota.\n\nKomoditas ini memiliki peluang pasar yang cukup baik untuk memenuhi kebutuhan daging, hewan kurban, aqiqah, serta kebutuhan masyarakat lainnya. Melalui pengembangan sektor kambing dan domba, APML berupaya meningkatkan pendapatan peternak, memperluas jaringan pemasaran, membangun kemitraan usaha, dan mendorong kemandirian peternakan di wilayah Kabupaten Bekasi.\n\nKategori Komoditas: Peternakan – Kambing dan Domba\nPotensi Populasi: 10+ ekor\nJenis Usaha: Pembibitan, pembesaran, dan penggemukan\nProduk Utama: Kambing dan domba hidup\nPotensi Pasar: Daging, aqiqah, dan hewan kurban\nWilayah Pengembangan: Desa Lenggahjaya, Kecamatan Cabangbungin, Kabupaten Bekasi.",
-      "foto": ""
+      "foto": "foto/1797918484565-img-20261214-wa0014.jpg"
     },
     {
       "nama": "Budidaya Jangkrik",
