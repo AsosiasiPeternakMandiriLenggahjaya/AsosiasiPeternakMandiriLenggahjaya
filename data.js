@@ -207,6 +207,23 @@ const SITE = {
   ],
   "kegiatan": [
     {
+      "judul": "Audiens dan Silahturahmi Ke BPP Cabangbungin ",
+      "tanggal": "2026-12-22",
+      "deskripsi": "AUDIENSI APML KE BPP KECAMATAN CABANGBUNGIN\nAsosiasi Peternak Mandiri Lenggahjaya (APML) melaksanakan audiensi dan silaturahmi dengan Balai Penyuluhan Pertanian (BPP) Kecamatan Cabangbungin sebagai langkah membangun komunikasi, koordinasi, serta sinergi dalam pengembangan sektor peternakan di wilayah Desa Rombongan APML di terima Oleh Ibu Markanah Ameli dan Bapak Naman dari pihak BPP\nDalam pertemuan ini, APML menyampaikan potensi dan kondisi peternakan anggota, sekaligus berdiskusi mengenai peluang pembinaan, pendampingan teknis, penguatan kelembagaan kelompok, serta akses terhadap program pemberdayaan dan bantuan pemerintah di bidang peternakan.\nAPML berharap melalui pertemuan ini terjalin kolaborasi yang berkelanjutan antara organisasi peternak dengan penyuluh pertanian, sehingga potensi peternakan lokal dapat berkembang lebih optimal, produktif, dan memberikan manfaat ekonomi bagi masyarakat.dari Pihak BPP menjelaskan Syarat-Syarat Kelembagaan Untuk bisa Masuk Ke Sistem SIMLUHTAN pertanian \nAPML – Bersama Peternak, Membangun Kemandirian dan Kesejahteraan.\n#APML #PeternakMandiri #BPPCabangbungin #PeternakanBekasi #PemberdayaanPeternak",
+      "galeri": [
+        "foto/1797920854253-img-20261222-wa0004.jpg",
+        "foto/1797920862794-img-20261222-wa0005.jpg",
+        "foto/1797920878290-img-20261222-wa0006.jpg",
+        "foto/1797920896241-img-20261222-wa0007.jpg",
+        "foto/1797920905280-img-20261222-wa0008.jpg",
+        "foto/1797920913457-img-20261222-wa0012.jpg"
+      ],
+      "video": [
+        "",
+        "video/1797921013856-vid-20261222-wa0015.mp4"
+      ]
+    },
+    {
       "judul": "Rapat 1 Anggota dan Audiens Dengan Pemerintah Desa Lenggahjaya ",
       "tanggal": "2026-12-12",
       "deskripsi": "Pada Rapat 1 Anggota APML memaparkan Visi dan misi juga KERANGKA kerja Tahun 2027,pada kesempatan ini pula Audiens dengan Pemerintah Desa Lenggahjaya.\nHASIL DISKUSI DAN ARAHAN PEMERINTAH DESA LENGGAHJAYA TERHADAP APML\nDalam diskusi bersama Pemerintah Desa Lenggahjaya, yang diwakili oleh Sekretaris Desa (Sekdes) Saadih, disampaikan apresiasi dan rasa bangga atas hadirnya APML (Asosiasi Peternak Mandiri Lenggahjaya) sebagai kelompok penggerak pertama di Desa Lenggahjaya yang berfokus pada pengembangan dan pemberdayaan peternak mandiri.\nPemerintah Desa menyambut baik terbentuknya APML dan berharap organisasi ini dapat menjadi wadah pemersatu, penggerak, serta sarana peningkatan kesejahteraan para peternak di lingkungan desa.\nAdapun beberapa arahan dan dukungan yang disampaikan dalam diskusi tersebut meliputi:\nDukungan terhadap APML sebagai wadah organisasi dan kelompok penggerak peternak mandiri di Desa Lenggahjaya.\nSemangat berorganisasi, dengan membangun kekompakan, kebersamaan, dan rasa tanggung jawab seluruh anggota.\nPeningkatan pengetahuan dan keterampilan melalui pembinaan, pelatihan, serta pendampingan di bidang peternakan.\nPenguatan struktur organisasi agar tata kelola dan administrasi APML dapat berjalan lebih baik dan profesional.\nPengurusan legalitas organisasi sebagai langkah memperkuat kelembagaan dan memberikan kepastian hukum bagi APML.\nPengenalan dan publikasi organisasi melalui forum minggon tingkat kecamatan agar keberadaan APML semakin dikenal.\nPeluang sinergi dengan Koperasi Merah Putih sebagai salah satu upaya membuka ruang kerja sama dan mendukung perekonomian masyarakat.\nHARAPAN DAN KOMITMEN APML\nBerbagai arahan dan dukungan tersebut menjadi motivasi bagi seluruh pengurus dan anggota APML untuk terus berbenah, memperkuat kelembagaan, serta membangun kerja sama dengan pemerintah desa dan berbagai pihak terkait.\nAPML berharap kehadirannya tidak hanya menjadi wadah berkumpulnya para peternak, tetapi juga mampu menjadi motor penggerak kemajuan sektor peternakan, membuka peluang usaha, menciptakan kemandirian ekonomi, dan meningkatkan kesejahteraan masyarakat Desa Lenggahjaya.\n\"Langkah pertama telah dimulai. Dengan kebersamaan, dukungan pemerintah desa, dan semangat seluruh anggota, APML berkomitmen untuk tumbuh dan membawa perubahan positif bagi dunia peternakan Desa Lenggahjaya.\"\nAPML – Bersatu, Bergerak, Mandiri, dan Sejahtera.",
@@ -272,23 +289,6 @@ const SITE = {
       "foto": "",
       "galeri": [],
       "video": []
-    },
-    {
-      "judul": "Audiens dan Silahturahmi Ke BPP Cabangbungin ",
-      "tanggal": "2026-12-22",
-      "deskripsi": "AUDIENSI APML KE BPP KECAMATAN CABANGBUNGIN\nAsosiasi Peternak Mandiri Lenggahjaya (APML) melaksanakan audiensi dan silaturahmi dengan Balai Penyuluhan Pertanian (BPP) Kecamatan Cabangbungin sebagai langkah membangun komunikasi, koordinasi, serta sinergi dalam pengembangan sektor peternakan di wilayah Desa Rombongan APML di terima Oleh Ibu Markanah Ameli dan Bapak Naman dari pihak BPP\nDalam pertemuan ini, APML menyampaikan potensi dan kondisi peternakan anggota, sekaligus berdiskusi mengenai peluang pembinaan, pendampingan teknis, penguatan kelembagaan kelompok, serta akses terhadap program pemberdayaan dan bantuan pemerintah di bidang peternakan.\nAPML berharap melalui pertemuan ini terjalin kolaborasi yang berkelanjutan antara organisasi peternak dengan penyuluh pertanian, sehingga potensi peternakan lokal dapat berkembang lebih optimal, produktif, dan memberikan manfaat ekonomi bagi masyarakat.dari Pihak BPP menjelaskan Syarat-Syarat Kelembagaan Untuk bisa Masuk Ke Sistem SIMLUHTAN pertanian \nAPML – Bersama Peternak, Membangun Kemandirian dan Kesejahteraan.\n#APML #PeternakMandiri #BPPCabangbungin #PeternakanBekasi #PemberdayaanPeternak",
-      "galeri": [
-        "foto/1797920854253-img-20261222-wa0004.jpg",
-        "foto/1797920862794-img-20261222-wa0005.jpg",
-        "foto/1797920878290-img-20261222-wa0006.jpg",
-        "foto/1797920896241-img-20261222-wa0007.jpg",
-        "foto/1797920905280-img-20261222-wa0008.jpg",
-        "foto/1797920913457-img-20261222-wa0012.jpg"
-      ],
-      "video": [
-        "",
-        "video/1797921013856-vid-20261222-wa0015.mp4"
-      ]
     }
   ],
   "portofolio": [
