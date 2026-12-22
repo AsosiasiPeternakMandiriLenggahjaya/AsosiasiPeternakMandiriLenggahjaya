@@ -272,6 +272,23 @@ const SITE = {
       "foto": "",
       "galeri": [],
       "video": []
+    },
+    {
+      "judul": "Audiens dan Silahturahmi Ke BPP Cabangbungin ",
+      "tanggal": "2026-12-22",
+      "deskripsi": "AUDIENSI APML KE BPP KECAMATAN CABANGBUNGIN\nAsosiasi Peternak Mandiri Lenggahjaya (APML) melaksanakan audiensi dan silaturahmi dengan Balai Penyuluhan Pertanian (BPP) Kecamatan Cabangbungin sebagai langkah membangun komunikasi, koordinasi, serta sinergi dalam pengembangan sektor peternakan di wilayah Desa Lenggahjaya.\nDalam pertemuan ini, APML menyampaikan potensi dan kondisi peternakan anggota, sekaligus berdiskusi mengenai peluang pembinaan, pendampingan teknis, penguatan kelembagaan kelompok, serta akses terhadap program pemberdayaan dan bantuan pemerintah di bidang peternakan.\nAPML berharap melalui pertemuan ini terjalin kolaborasi yang berkelanjutan antara organisasi peternak dengan penyuluh pertanian, sehingga potensi peternakan lokal dapat berkembang lebih optimal, produktif, dan memberikan manfaat ekonomi bagi masyarakat.\nAPML – Bersama Peternak, Membangun Kemandirian dan Kesejahteraan.\n#APML #PeternakMandiri #BPPCabangbungin #PeternakanBekasi #PemberdayaanPeternak",
+      "galeri": [
+        "foto/1797920854253-img-20261222-wa0004.jpg",
+        "foto/1797920862794-img-20261222-wa0005.jpg",
+        "foto/1797920878290-img-20261222-wa0006.jpg",
+        "foto/1797920896241-img-20261222-wa0007.jpg",
+        "foto/1797920905280-img-20261222-wa0008.jpg",
+        "foto/1797920913457-img-20261222-wa0012.jpg"
+      ],
+      "video": [
+        "",
+        "video/1797921013856-vid-20261222-wa0015.mp4"
+      ]
     }
   ],
   "portofolio": [
