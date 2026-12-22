@@ -147,6 +147,21 @@ const SITE = {
   ],
   "kegiatan": [
     {
+      "judul": "musyawarah Pembentukan Sub Organisasi APML",
+      "tanggal": "2026-12-22",
+      "deskripsi": "Sub Organisasi APML.\n1.kelompok Ternak Ruminansia ( Kambing dan Domba ) MANDIRI LENGGAHJAYA \n2.Kelompok Ternak Unggas MANDIRI SEJAHTERA LENGGAHJAYA \n3.Pokdakan MINA TANGGUH LENGGAHJAYA ( IKAN air Tawar )",
+      "galeri": [
+        "foto/1797960114448-img-20261222-wa0034.jpg",
+        "foto/1797960127471-img-20261222-wa0035.jpg",
+        "foto/1797960136511-img-20261222-wa0036.jpg",
+        "foto/1797960145731-img-20261222-wa0037.jpg",
+        "foto/1797960154085-img-20261222-wa0038.jpg"
+      ],
+      "video": [
+        "video/1797959992564-vid-20261222-wa0033.mp4"
+      ]
+    },
+    {
       "judul": "Audiens dan Silahturahmi Ke BPP Cabangbungin ",
       "tanggal": "2026-12-22",
       "deskripsi": "AUDIENSI APML KE BPP KECAMATAN CABANGBUNGIN\nAsosiasi Peternak Mandiri Lenggahjaya (APML) melaksanakan audiensi dan silaturahmi dengan Balai Penyuluhan Pertanian (BPP) Kecamatan Cabangbungin sebagai langkah membangun komunikasi, koordinasi, serta sinergi dalam pengembangan sektor peternakan di wilayah Desa Rombongan APML di terima Oleh Ibu Markanah Ameli dan Bapak Naman dari pihak BPP\nDalam pertemuan ini, APML menyampaikan potensi dan kondisi peternakan anggota, sekaligus berdiskusi mengenai peluang pembinaan, pendampingan teknis, penguatan kelembagaan kelompok, serta akses terhadap program pemberdayaan dan bantuan pemerintah di bidang peternakan.\nAPML berharap melalui pertemuan ini terjalin kolaborasi yang berkelanjutan antara organisasi peternak dengan penyuluh pertanian, sehingga potensi peternakan lokal dapat berkembang lebih optimal, produktif, dan memberikan manfaat ekonomi bagi masyarakat.dari Pihak BPP menjelaskan Syarat-Syarat Kelembagaan Untuk bisa Masuk Ke Sistem SIMLUHTAN pertanian \nAPML – Bersama Peternak, Membangun Kemandirian dan Kesejahteraan.\n#APML #PeternakMandiri #BPPCabangbungin #PeternakanBekasi #PemberdayaanPeternak",
@@ -215,17 +230,17 @@ const SITE = {
       "video": []
     },
     {
-      "tanggal": "2026-11-15",
-      "judul": "Pelatihan Pembuatan Pakan Fermentasi",
-      "deskripsi": "Anggota belajar membuat pakan fermentasi dari limbah pertanian untuk menekan biaya pakan.",
+      "tanggal": "2026-11-27",
+      "judul": "Musyawarah Pembentukan Pengurus",
+      "deskripsi": "musyawarah pembentukan organisasi dan memilih pengurus periode 2026-2029",
       "foto": "",
       "galeri": [],
       "video": []
     },
     {
-      "tanggal": "2026-11-27",
-      "judul": "Musyawarah Pembentukan Pengurus",
-      "deskripsi": "musyawarah pembentukan organisasi dan memilih pengurus periode 2026-2029",
+      "tanggal": "2026-11-15",
+      "judul": "Pelatihan Pembuatan Pakan Fermentasi",
+      "deskripsi": "Anggota belajar membuat pakan fermentasi dari limbah pertanian untuk menekan biaya pakan.",
       "foto": "",
       "galeri": [],
       "video": []
