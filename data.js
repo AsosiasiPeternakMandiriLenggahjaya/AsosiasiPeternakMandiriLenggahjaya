@@ -130,18 +130,18 @@ const SITE = {
   ],
   "anggota": [
     {
-      "nama": "Kelompok Ternak Mandiri Lenggahjaya ",
-      "ternak": "Ruminansia ( Kambing Dan Domba )",
+      "nama": "Kelompok Ternak Mandiri Lenggahjaya - 15 Anggota ",
+      "ternak": "Ruminansia ( Kambing Dan Domba ) ",
       "foto": "foto/1797959566803-file-0000000058f0821194fe81257.png"
     },
     {
-      "nama": "Kelompok Ternak Mandiri Sejahtera Lenggahjaya ",
+      "nama": "Kelompok Ternak Mandiri Sejahtera Lenggahjaya -15 Anggota ",
       "ternak": "Unggas ( Ayam Petelur,Bebek petelur,KUB,Elba )",
       "foto": "foto/1797959588271-file-00000000834482119e3c0d2d6.png"
     },
     {
-      "nama": "POkdakan Mina Tangguh Lenggahjaya ",
-      "ternak": "Budidaya Ikan Air Tawar ( lele )",
+      "nama": "POkdakan Mina Tangguh Lenggahjaya - 15 Anggota ",
+      "ternak": "Budidaya Ikan Air Tawar ( lele ) ",
       "foto": "foto/1797959653281-file-00000000c4508211b6b9cf096.png"
     }
   ],
