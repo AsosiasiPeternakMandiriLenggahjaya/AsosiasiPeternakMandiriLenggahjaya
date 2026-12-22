@@ -130,79 +130,19 @@ const SITE = {
   ],
   "anggota": [
     {
-      "nama": "Heri",
-      "ternak": "Bebek Petelur,Ayam KUB & Kambing",
-      "foto": ""
+      "nama": "Kelompok Ternak Mandiri Lenggahjaya ",
+      "ternak": "Ruminansia ( Kambing Dan Domba )",
+      "foto": "foto/1797959566803-file-0000000058f0821194fe81257.png"
     },
     {
-      "nama": "Didit Apriandi",
-      "ternak": "Ayam Petelur & KUB",
-      "foto": ""
+      "nama": "Kelompok Ternak Mandiri Sejahtera Lenggahjaya ",
+      "ternak": "Unggas ( Ayam Petelur,Bebek petelur,KUB,Elba )",
+      "foto": "foto/1797959588271-file-00000000834482119e3c0d2d6.png"
     },
     {
-      "nama": "Ropih Ayani",
-      "ternak": "Ayam kampung KUB",
-      "foto": ""
-    },
-    {
-      "nama": "Anton Hartono",
-      "ternak": "Bebek Petelur",
-      "foto": ""
-    },
-    {
-      "nama": "Egi Setiawan",
-      "ternak": "Bebek Petelur",
-      "foto": ""
-    },
-    {
-      "nama": "Tatang ",
-      "ternak": "Ayam Kampung",
-      "foto": ""
-    },
-    {
-      "nama": "Sugeng Prayitno",
-      "ternak": "Ayam Kampung KUB",
-      "foto": ""
-    },
-    {
-      "nama": "M.Roya",
-      "ternak": "Ayam kampung & kambing",
-      "foto": ""
-    },
-    {
-      "nama": "Asnan Kardiman",
-      "ternak": "Kambing & Bebek Petelur",
-      "foto": ""
-    },
-    {
-      "nama": "Nunu Permana",
-      "ternak": "Ayam Kampung KUB",
-      "foto": ""
-    },
-    {
-      "nama": "Yusuf Permana",
-      "ternak": "Ayam Kampung KUB",
-      "foto": ""
-    },
-    {
-      "nama": "Imam Darmawan ",
-      "ternak": "Ayam Kampung KUB & Jangkrik ",
-      "foto": ""
-    },
-    {
-      "nama": "Ujang Kelana",
-      "ternak": "Ayam Petelur ",
-      "foto": ""
-    },
-    {
-      "nama": "Bambang Hermawan",
-      "ternak": "Ayam Petelur dan Pedaging",
-      "foto": ""
-    },
-    {
-      "nama": "Haryanto ",
-      "ternak": "Kambing",
-      "foto": ""
+      "nama": "POkdakan Mina Tangguh Lenggahjaya ",
+      "ternak": "Budidaya Ikan Air Tawar ( lele )",
+      "foto": "foto/1797959653281-file-00000000c4508211b6b9cf096.png"
     }
   ],
   "kegiatan": [
