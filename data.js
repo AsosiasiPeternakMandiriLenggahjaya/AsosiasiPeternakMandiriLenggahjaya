@@ -147,6 +147,15 @@ const SITE = {
   ],
   "kegiatan": [
     {
+      "judul": "Audiens Dengan Kepala Desa Lenggahjaya Dan Pengukuhan Kelompok Ternak Di bawah APML",
+      "tanggal": "2026-12-23",
+      "deskripsi": "HASIL AUDIENSI\nASOSIASI PETERNAK MANDIRI LENGGAHJAYA (APML)\nAgenda: Penguatan Kelembagaan dan Sinergi APML dengan Pemerintah Desa Lenggahjaya.\nPihak yang ditemui: Kepala Desa Lenggahjaya, Bapak Sadih M. Farhan.\n1. Arahan Kepala Desa\nBerdasarkan hasil diskusi, terdapat beberapa arahan utama:\n1. Penguatan kelembagaan APML\nAPML diarahkan untuk memperkuat organisasi dan melengkapi seluruh administrasi kelembagaan hingga memperoleh status badan hukum.\n2. Kemudahan akses ke dinas terkait\nDengan adanya legalitas badan hukum, diharapkan APML lebih mudah membangun koordinasi dan komunikasi dengan Dinas Peternakan dan Dinas Perikanan.\n\n3. Dukungan pemerintah desa\nPemerintah Desa diharapkan dapat memberikan dukungan terhadap pengembangan APML dan tiga kelompok anggota yang telah memperoleh pengukuhan desa.",
+      "galeri": [
+        "foto/1798044941061-img-20261223-202759.jpg"
+      ],
+      "video": []
+    },
+    {
       "judul": "musyawarah Pembentukan Sub Organisasi APML",
       "tanggal": "2026-12-22",
       "deskripsi": "Sub Organisasi APML.\n1.kelompok Ternak Ruminansia ( Kambing dan Domba ) MANDIRI LENGGAHJAYA \n2.Kelompok Ternak Unggas MANDIRI SEJAHTERA LENGGAHJAYA \n3.Pokdakan MINA TANGGUH LENGGAHJAYA ( IKAN air Tawar )",
@@ -164,7 +173,7 @@ const SITE = {
     {
       "judul": "Audiens dan Silahturahmi Ke BPP Cabangbungin ",
       "tanggal": "2026-12-22",
-      "deskripsi": "AUDIENSI APML KE BPP KECAMATAN CABANGBUNGIN\nAsosiasi Peternak Mandiri Lenggahjaya (APML) melaksanakan audiensi dan silaturahmi dengan Balai Penyuluhan Pertanian (BPP) Kecamatan Cabangbungin sebagai langkah membangun komunikasi, koordinasi, serta sinergi dalam pengembangan sektor peternakan di wilayah Desa Rombongan APML di terima Oleh Ibu Markanah Ameli dan Bapak Naman dari pihak BPP\nDalam pertemuan ini, APML menyampaikan potensi dan kondisi peternakan anggota, sekaligus berdiskusi mengenai peluang pembinaan, pendampingan teknis, penguatan kelembagaan kelompok, serta akses terhadap program pemberdayaan dan bantuan pemerintah di bidang peternakan.\nAPML berharap melalui pertemuan ini terjalin kolaborasi yang berkelanjutan antara organisasi peternak dengan penyuluh pertanian, sehingga potensi peternakan lokal dapat berkembang lebih optimal, produktif, dan memberikan manfaat ekonomi bagi masyarakat.dari Pihak BPP menjelaskan Syarat-Syarat Kelembagaan Untuk bisa Masuk Ke Sistem SIMLUHTAN pertanian \nAPML – Bersama Peternak, Membangun Kemandirian dan Kesejahteraan.\n#APML #PeternakMandiri #BPPCabangbungin #PeternakanBekasi #PemberdayaanPeternak",
+      "deskripsi": "AUDIENSI APML KE BPP KECAMATAN CABANGBUNGIN\nAsosiasi Peternak Mandiri Lenggahjaya (APML) melaksanakan audiensi dan silaturahmi dengan Balai Penyuluhan Pertanian (BPP) Kecamatan Cabangbungin sebagai langkah membangun komunikasi, koordinasi, serta sinergi dalam pengembangan sektor peternakan di wilayah Desa Rombongan APML di terima Oleh Ibu Maskanah Amelia dan Bapak Naman dari pihak BPP\nDalam pertemuan ini, APML menyampaikan potensi dan kondisi peternakan anggota, sekaligus berdiskusi mengenai peluang pembinaan, pendampingan teknis, penguatan kelembagaan kelompok, serta akses terhadap program pemberdayaan dan bantuan pemerintah di bidang peternakan.\nAPML berharap melalui pertemuan ini terjalin kolaborasi yang berkelanjutan antara organisasi peternak dengan penyuluh pertanian, sehingga potensi peternakan lokal dapat berkembang lebih optimal, produktif, dan memberikan manfaat ekonomi bagi masyarakat.dari Pihak BPP menjelaskan Syarat-Syarat Kelembagaan Untuk bisa Masuk Ke Sistem SIMLUHTAN pertanian \nAPML – Bersama Peternak, Membangun Kemandirian dan Kesejahteraan.\n#APML #PeternakMandiri #BPPCabangbungin #PeternakanBekasi #PemberdayaanPeternak",
       "galeri": [
         "foto/1797920854253-img-20261222-wa0004.jpg",
         "foto/1797920862794-img-20261222-wa0005.jpg",
@@ -243,15 +252,6 @@ const SITE = {
       "deskripsi": "Anggota belajar membuat pakan fermentasi dari limbah pertanian untuk menekan biaya pakan.",
       "foto": "",
       "galeri": [],
-      "video": []
-    },
-    {
-      "judul": "Audiens Dengan Kepala Desa Dan Pengukuhan Kelompok Ternak Di bawah APML",
-      "tanggal": "2026-12-23",
-      "deskripsi": "HASIL AUDIENSI\nASOSIASI PETERNAK MANDIRI LENGGAHJAYA (APML)\nAgenda: Penguatan Kelembagaan dan Sinergi APML dengan Pemerintah Desa Lenggahjaya.\nPihak yang ditemui: Kepala Desa Lenggahjaya, Bapak Sadih M. Farhan.\n1. Arahan Kepala Desa\nBerdasarkan hasil diskusi, terdapat beberapa arahan utama:\n1. Penguatan kelembagaan APML\nAPML diarahkan untuk memperkuat organisasi dan melengkapi seluruh administrasi kelembagaan hingga memperoleh status badan hukum.\n2. Kemudahan akses ke dinas terkait\nDengan adanya legalitas badan hukum, diharapkan APML lebih mudah membangun koordinasi dan komunikasi dengan Dinas Peternakan dan Dinas Perikanan.\n\n3. Dukungan pemerintah desa\nPemerintah Desa diharapkan dapat memberikan dukungan terhadap pengembangan APML dan tiga kelompok anggota yang telah memperoleh pengukuhan desa.",
-      "galeri": [
-        "foto/1798044941061-img-20261223-202759.jpg"
-      ],
       "video": []
     }
   ],
