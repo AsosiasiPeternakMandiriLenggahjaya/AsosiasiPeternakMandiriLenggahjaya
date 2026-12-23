@@ -244,6 +244,15 @@ const SITE = {
       "foto": "",
       "galeri": [],
       "video": []
+    },
+    {
+      "judul": "Audiens Dengan Kepala Desa Dan Pengukuhan Kelompok Ternak Di bawah APML",
+      "tanggal": "2026-12-23",
+      "deskripsi": "HASIL AUDIENSI\nASOSIASI PETERNAK MANDIRI LENGGAHJAYA (APML)\nAgenda: Penguatan Kelembagaan dan Sinergi APML dengan Pemerintah Desa Lenggahjaya.\nPihak yang ditemui: Kepala Desa Lenggahjaya, Bapak Sadih M. Farhan.\n1. Arahan Kepala Desa\nBerdasarkan hasil diskusi, terdapat beberapa arahan utama:\n1. Penguatan kelembagaan APML\nAPML diarahkan untuk memperkuat organisasi dan melengkapi seluruh administrasi kelembagaan hingga memperoleh status badan hukum.\n2. Kemudahan akses ke dinas terkait\nDengan adanya legalitas badan hukum, diharapkan APML lebih mudah membangun koordinasi dan komunikasi dengan Dinas Peternakan dan Dinas Perikanan.\n\n3. Dukungan pemerintah desa\nPemerintah Desa diharapkan dapat memberikan dukungan terhadap pengembangan APML dan tiga kelompok anggota yang telah memperoleh pengukuhan desa.",
+      "galeri": [
+        "foto/1798044941061-img-20261223-202759.jpg"
+      ],
+      "video": []
     }
   ],
   "portofolio": [
