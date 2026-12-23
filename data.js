@@ -1,7 +1,7 @@
 /* File ini dibuat oleh halaman admin. Boleh juga diedit manual. */
 const SITE = {
-  "nama": "Asosiasi Peternak Mandiri Lenggahjaya",
-  "singkatan": "APM Lenggahjaya",
+  "nama": "Asosiasi Peternak dan Perikanan Mandiri Lenggahjaya",
+  "singkatan": "APPM Lenggahjaya",
   "tagline": "Peternak yang kuat dimulai dari kelompok yang saling menopang.",
   "lokasi": "Desa Lenggahjaya - Cabangbungin Bekasi",
   "logo": "foto/1797002763314-file-0000000079148211b2f15eb25.png",
