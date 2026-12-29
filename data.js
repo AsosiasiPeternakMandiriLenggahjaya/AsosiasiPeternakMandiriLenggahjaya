@@ -138,12 +138,14 @@ const SITE = {
     {
       "nama": "Kelompok Ternak Mandiri Sejahtera Lenggahjaya -15 Anggota ",
       "ternak": "Unggas ( Ayam Petelur,Bebek petelur,KUB,Elba )",
-      "foto": "foto/1797959588271-file-00000000834482119e3c0d2d6.png"
+      "foto": "foto/1797959588271-file-00000000834482119e3c0d2d6.png",
+      "daftar": "Ketua : Anton Hartono \nSekretaris: Didit Apriandi \nbendahara: Asnan Kardiman \n\nAnggota:\nHeri\nRopih Ahyani\nSugeng Prayitno \nYusuf Permana \n"
     },
     {
       "nama": "POkdakan Mina Tangguh Lenggahjaya - 15 Anggota ",
       "ternak": "Budidaya Ikan Air Tawar ( lele ) ",
-      "foto": "foto/1797959653281-file-00000000c4508211b6b9cf096.png"
+      "foto": "foto/1797959653281-file-00000000c4508211b6b9cf096.png",
+      "daftar": "Ketua : Hasanudin \nSekretaris: Didit Apriandi \nBendahara: Imam Darmawan \n\nAnggota.\n\nRopih Ahyani \nAnton Hartono \n\n\n"
     }
   ],
   "kegiatan": [
