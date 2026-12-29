@@ -136,8 +136,10 @@ var S=[
     {k:"kelompok",l:"Kelompok",t:"sel",o:["Pengurus Inti","Pembina & Penasehat","Kepala Bidang"],d:"Pengurus Inti"},
     {k:"foto",l:"Foto",t:"img"}]}]},
  {id:"anggota",l:"Anggota",f:[
-  {k:"anggota",l:"Anggota",t:"list",ti:"nama",f:[
-    {k:"nama",l:"Nama"},{k:"ternak",l:"Jenis ternak"},{k:"foto",l:"Foto",t:"img"}]},
+  {k:"anggota",l:"Kelompok atau anggota",t:"list",ti:"nama",f:[
+    {k:"nama",l:"Nama kelompok atau anggota",h:"Contoh: Kelompok Ternak Mandiri Lenggahjaya"},{k:"ternak",l:"Jenis ternak atau usaha"},
+    {k:"daftar",l:"Daftar nama anggota",t:"area",r:10,h:"Satu nama per baris. Jika diisi, kartu di situs bisa diklik dan menampilkan nama-nama ini."},
+    {k:"foto",l:"Logo atau foto",t:"img"}]},
   {k:"pendaftaran.keterangan",l:"Ajakan bergabung",t:"area"},
   {k:"pendaftaran.syarat",l:"Persyaratan anggota",t:"strs"},
   {k:"pendaftaran.tautan",l:"Tautan formulir pendaftaran",h:"Contoh: link Google Form. Jika dikosongkan, tombol mengarah ke WhatsApp."}]},
@@ -219,7 +221,7 @@ function ctl(p,i,n,h){return '<span class="ctl"><button type="button" data-act="
 function field(f,base){
  var p=base?base+"."+f.k:f.k,v=get(D,p),t=f.t||"text",h=f.h?"<small>"+esc(f.h)+"</small>":"",a;
  if(t==="text"||t==="date")return '<label class="fl">'+esc(f.l)+'<input type="'+t+'" data-p="'+p+'" value="'+esc(v)+'">'+h+'</label>';
- if(t==="area")return '<label class="fl">'+esc(f.l)+'<textarea rows="4" data-p="'+p+'">'+esc(v)+'</textarea>'+h+'</label>';
+ if(t==="area")return '<label class="fl">'+esc(f.l)+'<textarea rows="'+(f.r||4)+'" data-p="'+p+'">'+esc(v)+'</textarea>'+h+'</label>';
  if(t==="sel")return '<label class="fl">'+esc(f.l)+'<select data-p="'+p+'">'+f.o.map(function(o){return '<option'+(o===v?" selected":"")+'>'+esc(o)+'</option>'}).join("")+'</select></label>';
  if(t==="img"){var src=v?(prev[v]||v):"";
   return '<div class="fl">'+esc(f.l)+'<div class="img">'+(src?'<img src="'+esc(src)+'" alt="">':'<span>Belum ada foto</span>')+'<div><label class="btn s ghost">'+(v?"Ganti foto":"Pilih foto")+'<input type="file" accept="image/*" hidden data-img="'+p+'"></label>'+(v?'<button type="button" class="btn s ghost" data-act="rmimg" data-p="'+p+'">Hapus</button>':"")+'</div></div></div>'}
