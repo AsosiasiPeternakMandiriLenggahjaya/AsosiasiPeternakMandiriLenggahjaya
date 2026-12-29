@@ -133,7 +133,7 @@ const SITE = {
       "nama": "Kelompok Ternak Mandiri Lenggahjaya - 15 Anggota ",
       "ternak": "Ruminansia ( Kambing Dan Domba ) ",
       "foto": "foto/1797959566803-file-0000000058f0821194fe81257.png",
-      "daftar": "tes\ntest"
+      "daftar": "1.Ketua : Heri\n2.Sekretaris : Didit Apriandi \n3.Bendahara : Sugeng Prayitno\n\nAnggota.\n1.Ropih Ayani\n2.Haryanto\n3.Dadi\n4.Anton Hartono"
     },
     {
       "nama": "Kelompok Ternak Mandiri Sejahtera Lenggahjaya -15 Anggota ",
