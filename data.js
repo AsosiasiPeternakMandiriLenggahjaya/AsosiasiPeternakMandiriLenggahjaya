@@ -133,19 +133,19 @@ const SITE = {
       "nama": "Kelompok Ternak Mandiri Lenggahjaya - 15 Anggota ",
       "ternak": "Ruminansia ( Kambing Dan Domba ) ",
       "foto": "foto/1797959566803-file-0000000058f0821194fe81257.png",
-      "daftar": "1.Ketua : Heri\n2.Sekretaris : Didit Apriandi \n3.Bendahara : Sugeng Prayitno\n\nAnggota.\n1.Ropih Ayani\n2.Haryanto\n3.Dadi\n4.Anton Hartono"
+      "daftar": "Ketua : Heri\nSekretaris : Didit Apriandi \nBendahara : Sugeng Prayitno\n\nAnggota.\nRopih Ayani\nHaryanto\nDadi\nAnton Hartono\nKajam Abdul Gani\nM.Roya\nNanu Permana\nSuhendi\nKamili\nAdeng\nSuwarman\nImam Darmawan "
     },
     {
       "nama": "Kelompok Ternak Mandiri Sejahtera Lenggahjaya -15 Anggota ",
       "ternak": "Unggas ( Ayam Petelur,Bebek petelur,KUB,Elba )",
       "foto": "foto/1797959588271-file-00000000834482119e3c0d2d6.png",
-      "daftar": "Ketua : Anton Hartono \nSekretaris: Didit Apriandi \nbendahara: Asnan Kardiman \n\nAnggota:\nHeri\nRopih Ahyani\nSugeng Prayitno \nYusuf Permana \n"
+      "daftar": "Ketua : Anton Hartono \nSekretaris: Didit Apriandi \nbendahara: Asnan Kardiman \n\nAnggota:\nHeri\nRopih Ahyani\nSugeng Prayitno \nYusuf Permana\nKajam Abdul Gani \nUjang Kelana \nTatang \nM.Roya\nNanu Permana \nEgi Setiawan \nMamo\nImam Darmawan \n"
     },
     {
       "nama": "POkdakan Mina Tangguh Lenggahjaya - 15 Anggota ",
       "ternak": "Budidaya Ikan Air Tawar ( lele ) ",
       "foto": "foto/1797959653281-file-00000000c4508211b6b9cf096.png",
-      "daftar": "Ketua : Hasanudin \nSekretaris: Didit Apriandi \nBendahara: Imam Darmawan \n\nAnggota.\n\nRopih Ahyani \nAnton Hartono \n\n\n"
+      "daftar": "Ketua : Hasanudin \nSekretaris: Didit Apriandi \nBendahara: Imam Darmawan \n\nAnggota.\n\nRopih Ahyani \nAnton Hartono \nKalam ilahi \nYusup Permana\nTatang \nM.Roya\nNanu Permana \nSugeng Prayitno \nAsnan Kardiman \nHendro\nUjang Kelana \nSuwarman \nKamili\n\n\n"
     }
   ],
   "kegiatan": [
