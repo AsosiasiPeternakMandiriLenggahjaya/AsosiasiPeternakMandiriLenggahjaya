@@ -76,7 +76,15 @@ h3.sub{font-size:1.3rem;margin:36px 0 14px}
 .avatar{flex:none;width:56px;height:56px;border-radius:50%;background:var(--hijau);color:#fff;display:grid;place-items:center;font-family:var(--fd);font-weight:800;font-size:1.2rem;overflow:hidden}
 .avatar img{width:100%;height:100%;object-fit:cover}
 .orang b{display:block;line-height:1.25}
-.orang small{color:var(--redup)}
+.orang small{display:block;color:var(--redup)}
+button.orang{font:inherit;color:inherit;text-align:left;width:100%;cursor:pointer}
+.orang.klik:hover{border-color:var(--hijau)}
+.lihat{color:var(--hijau)!important;font-weight:600;margin-top:2px}
+dialog.ag{width:min(520px,94vw);border:0;border-radius:8px;padding:0;overflow:hidden}
+dialog.ag::backdrop{background:rgba(20,28,16,.85)}
+dialog.ag .tombol{border:0;font:inherit;font-weight:600;cursor:pointer;padding:6px 16px}
+.agb{padding:14px 20px 20px;max-height:70vh;overflow:auto}
+.agb ol{padding-left:1.6em;margin-top:8px}.agb li{margin-bottom:4px}
 .pengurus .orang{border-color:var(--hijau);border-width:2px}
 .pengurus .avatar{background:var(--jerami);color:var(--tanah)}
 
@@ -246,6 +254,7 @@ dialog.rd::backdrop{background:rgba(20,28,16,.9)}
 </main>
 
 <footer><div class="wrap" id="footer"></div></footer>
+<dialog class="ag" id="ag" aria-label="Daftar anggota"><div class="rdh"><b class="agt"></b><button type="button" class="tombol agx">Tutup</button></div><div class="agb"></div></dialog>
 <dialog class="rd" id="rd" aria-label="Pembaca dokumen"><div class="rdh"><b class="rdt"></b><button type="button" class="tombol rdx">Tutup</button></div><div class="rdb"></div></dialog>
 <dialog class="lb" id="lb" aria-label="Foto"><div class="lbimg" role="img" aria-label="Foto"></div><button type="button" class="tombol">Tutup</button></dialog>
 
@@ -270,13 +279,17 @@ function main(){
   $("sejarah").textContent=P.sejarah;
   $("visi").textContent=P.visi;
   $("misi").innerHTML=P.misi.map(function(m){return "<li>"+esc(m)+"</li>"}).join("");
-  var angka=[{label:"Anggota",nilai:SITE.anggota.length}].concat((SITE.komoditas||[]).length?[{label:"Komoditas",nilai:SITE.komoditas.length}]:[]).concat(P.angka||[]);
+  var nm=function(o){return String(o.daftar||"").split(/\r?\n/).map(function(s){return s.trim()}).filter(Boolean)};
+  var totalA=SITE.anggota.reduce(function(t,o){return t+nm(o).length},0);
+  var angka=[{label:"Kelompok",nilai:SITE.anggota.length}].concat(totalA?[{label:"Anggota",nilai:totalA}]:[]).concat((SITE.komoditas||[]).length?[{label:"Komoditas",nilai:SITE.komoditas.length}]:[]).concat(P.angka||[]);
   $("angka").innerHTML=angka.map(function(a){return "<div><b>"+esc(a.nilai)+"</b><span>"+esc(a.label)+"</span></div>"}).join("");
 
   var orang=function(sub){return function(o){
     return '<div class="orang"><div class="avatar">'+(o.foto?foto(o.foto,o.nama):inisial(o.nama))+'</div><div><b>'+esc(o.nama)+'</b><small>'+esc(o[sub])+'</small></div></div>'}};
-  $("leadAnggota").textContent=SITE.anggota.length+" peternak tergabung dalam "+SITE.nama+".";
-  $("anggotaList").innerHTML=daftar(SITE.anggota,orang("ternak"),"Daftar anggota belum diisi.");
+  $("leadAnggota").textContent=SITE.anggota.length+" kelompok tergabung dalam "+SITE.nama+(totalA?", dengan total "+totalA+" anggota":"")+(totalA?". Klik kelompok untuk melihat nama anggotanya.":".");
+  $("anggotaList").innerHTML=daftar(SITE.anggota,function(o,i){var n=nm(o).length;
+    var inner='<div class="avatar">'+(o.foto?foto(o.foto,o.nama):inisial(o.nama))+'</div><div><b>'+esc(o.nama)+'</b><small>'+esc(o.ternak)+'</small>'+(n?'<small class="lihat">Lihat '+n+' nama anggota ›</small>':"")+'</div>';
+    return n?'<button type="button" class="orang klik" data-ang="'+i+'">'+inner+'</button>':'<div class="orang">'+inner+'</div>'},"Daftar anggota belum diisi.");
 
   var gal=function(k){var a=(k.galeri||[]).slice();if(k.foto&&a.indexOf(k.foto)<0)a.unshift(k.foto);
     return a.length?'<div class="galeri">'+a.map(function(s,i){return '<button type="button" class="gth" data-bg="'+esc(s)+'" data-lb="'+esc(s)+'" aria-label="Perbesar foto '+(i+1)+': '+esc(k.judul)+'"></button>'}).join("")+'</div>':""};
@@ -362,6 +375,14 @@ function main(){
       var vp=pg.getViewport({scale:sc*Math.min(window.devicePixelRatio||1,2)}),c=document.createElement("canvas");
       c.width=vp.width;c.height=vp.height;c.style.cssText="width:100%;display:block;margin-bottom:8px;background:#fff";
       box.appendChild(c);await pg.render({canvasContext:c.getContext("2d"),viewport:vp}).promise}};
+  var ag=$("ag");
+  document.addEventListener("click",function(e){var b=e.target.closest("[data-ang]");if(!b)return;
+    var o=SITE.anggota[+b.dataset.ang],n=nm(o);
+    ag.querySelector(".agt").textContent=o.nama;
+    ag.querySelector(".agb").innerHTML=(o.ternak?"<p>"+esc(o.ternak)+"</p>":"")+"<ol>"+n.map(function(x){return "<li>"+esc(x)+"</li>"}).join("")+"</ol>";
+    if(ag.showModal)ag.showModal();else ag.setAttribute("open","")});
+  ag.querySelector(".agx").addEventListener("click",function(){ag.close()});
+  ag.addEventListener("click",function(e){if(e.target===ag)ag.close()});
   var rd=$("rd"),rb=rd.querySelector(".rdb");
   var open=function(){if(rd.showModal)rd.showModal();else rd.setAttribute("open","")};
   document.addEventListener("click",function(e){var b=e.target.closest("[data-baca]");if(!b)return;
