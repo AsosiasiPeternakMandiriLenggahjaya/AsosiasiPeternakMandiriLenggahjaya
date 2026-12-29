@@ -133,7 +133,7 @@ const SITE = {
       "nama": "Kelompok Ternak Mandiri Lenggahjaya - 15 Anggota ",
       "ternak": "Ruminansia ( Kambing Dan Domba ) ",
       "foto": "foto/1797959566803-file-0000000058f0821194fe81257.png",
-      "daftar": "Ketua : Heri\nSekretaris : Didit Apriandi \nBendahara : Sugeng Prayitno\n\nAnggota.\nRopih Ayani\nHaryanto\nDadi\nAnton Hartono\nKajam Abdul Gani\nM.Roya\nNanu Permana\nSuhendi\nKamili\nAdeng\nSuwarman\nImam Darmawan "
+      "daftar": "Ketua : Heri\nSekretaris : Didit Apriandi \nBendahara : Sugeng Prayitno\n\n\nRopih Ayani\nHaryanto\nDadi\nAnton Hartono\nKajam Abdul Gani\nM.Roya\nNanu Permana\nSuhendi\nKamili\nAdeng\nSuwarman\nImam Darmawan "
     },
     {
       "nama": "Kelompok Ternak Mandiri Sejahtera Lenggahjaya -15 Anggota ",
