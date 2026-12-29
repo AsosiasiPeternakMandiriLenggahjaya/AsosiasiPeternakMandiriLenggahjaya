@@ -132,7 +132,8 @@ const SITE = {
     {
       "nama": "Kelompok Ternak Mandiri Lenggahjaya - 15 Anggota ",
       "ternak": "Ruminansia ( Kambing Dan Domba ) ",
-      "foto": "foto/1797959566803-file-0000000058f0821194fe81257.png"
+      "foto": "foto/1797959566803-file-0000000058f0821194fe81257.png",
+      "daftar": "tes\ntest"
     },
     {
       "nama": "Kelompok Ternak Mandiri Sejahtera Lenggahjaya -15 Anggota ",
