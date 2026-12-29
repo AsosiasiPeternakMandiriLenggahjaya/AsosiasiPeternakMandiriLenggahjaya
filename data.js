@@ -145,7 +145,7 @@ const SITE = {
       "nama": "POkdakan Mina Tangguh Lenggahjaya - 15 Anggota ",
       "ternak": "Budidaya Ikan Air Tawar ( lele ) ",
       "foto": "foto/1797959653281-file-00000000c4508211b6b9cf096.png",
-      "daftar": "Ketua : Hasanudin \nSekretaris: Didit Apriandi \nBendahara: Imam Darmawan\n\nRopih Ahyani \nAnton Hartono \nKalam ilahi \nYusup Permana\nTatang \nM.Roya\nNanu Permana \nSugeng Prayitno \nAsnan Kardiman \nHendro\nUjang Kelana \nSuwarman \nKamili\n\n\n"
+      "daftar": "Ketua : Hasanudin \nSekretaris: Didit Apriandi \nBendahara: Imam Darmawan\n\nRopih Ahyani \nKalam ilahi \nYusup Permana\nTatang \nM.Roya\nNanu Permana \nSugeng Prayitno \nAsnan Kardiman \nHendro\nUjang Kelana \nSuwarman \nKamili\n\n\n"
     }
   ],
   "kegiatan": [
