@@ -373,7 +373,7 @@ const SITE = {
   ],
   "kemitraan": [
     {
-      "nama": "Shaka PS",
+      "nama": "HJF Farm - Shaka PS",
       "jenis": "Perusahaan",
       "deskripsi": "Penyediaan  DOC dan Pembelian Hasil Panen Anggota",
       "logo": ""
