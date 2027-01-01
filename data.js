@@ -376,7 +376,7 @@ const SITE = {
       "nama": "HJF Farm - Shaka PS",
       "jenis": "Perusahaan",
       "deskripsi": "Penyediaan  DOC dan Pembelian Hasil Panen Anggota",
-      "logo": ""
+      "logo": "foto/1798820598179-file-00000000872c82118a508dc37.png"
     }
   ],
   "informasi": [],
